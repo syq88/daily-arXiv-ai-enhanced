@@ -14,10 +14,8 @@ concurrency:
 
 on:
   schedule:
-    # Avoid the hourly peak. Beijing: 10:17, with 11:47 and 14:17 fallbacks.
+    # Run once per day at 10:17 Beijing (02:17 UTC).
     - cron: "17 2 * * *"
-    - cron: "47 3 * * *"
-    - cron: "17 6 * * *"
   workflow_dispatch:
 
 
@@ -35,7 +33,7 @@ jobs:
     outputs:
       should_run: ${{ steps.check.outputs.should_run }}
     steps:
-      - name: Skip scheduled fallbacks after a successful Beijing-day run
+      - name: Skip scheduled crawl after a successful Beijing-day run
         id: check
         uses: actions/github-script@v8
         with:
@@ -66,7 +64,7 @@ jobs:
               core.setOutput('should_run', completed ? 'false' : 'true');
               if (completed) {
                 core.notice('Already completed for Beijing date ' + today +
-                  '; skip scheduled fallback. Run: ' + completed.html_url);
+                  '; skip scheduled crawl. Run: ' + completed.html_url);
               }
             } catch (error) {
               // History lookup failures must not prevent a real crawl.

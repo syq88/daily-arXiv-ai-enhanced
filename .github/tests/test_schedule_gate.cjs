@@ -55,7 +55,7 @@ test('missing earlier success allows a scheduled crawl', async () => {
   assert.equal(result.calls[0].status, 'success');
 });
 
-test('a successful run today skips a scheduled fallback', async () => {
+test('a successful run today skips the scheduled crawl', async () => {
   const result = await evaluate({ runs: [success('2026-10-27T02:17:00Z')] });
   assert.equal(result.outputs.should_run, 'false');
   assert.equal(result.notices.length, 1);
