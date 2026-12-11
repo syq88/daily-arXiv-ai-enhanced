@@ -1,0 +1,887 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules_sha256": "6096f5f60b2d0c73221aaba0adf74bc516c57f1e9ba44bc314bf3db177af10c1",
+  "input_sha256": "04fc08649bd56b517a90c7ae5782b373ee691be15d2ac2270059b52702c7d0d9",
+  "input_count": 196,
+  "kept_count": 173,
+  "excluded_count": 23,
+  "counts_by_reason": {
+    "medical_biological": 16,
+    "agriculture_ecology": 1,
+    "remote_sensing": 4,
+    "industrial_applications": 1,
+    "other_domain_applications": 1
+  },
+  "kept_ids": [
+    "2612.15501",
+    "2612.15574",
+    "2612.15683",
+    "2612.15686",
+    "2612.15692",
+    "2612.15711",
+    "2612.15740",
+    "2612.15742",
+    "2612.15751",
+    "2612.15768",
+    "2612.15776",
+    "2612.15791",
+    "2612.15805",
+    "2612.15866",
+    "2612.15883",
+    "2612.15909",
+    "2612.15910",
+    "2612.15938",
+    "2612.15952",
+    "2612.15958",
+    "2612.15965",
+    "2612.15991",
+    "2612.15996",
+    "2612.16016",
+    "2612.16032",
+    "2612.16033",
+    "2612.16052",
+    "2612.16058",
+    "2612.16073",
+    "2612.16076",
+    "2612.16083",
+    "2612.16092",
+    "2612.16102",
+    "2612.16106",
+    "2612.16110",
+    "2612.16112",
+    "2612.16135",
+    "2612.16139",
+    "2612.16144",
+    "2612.16148",
+    "2612.16158",
+    "2612.16161",
+    "2612.16174",
+    "2612.16199",
+    "2612.16209",
+    "2612.16211",
+    "2612.16212",
+    "2612.16217",
+    "2612.16219",
+    "2612.16237",
+    "2612.16240",
+    "2612.16244",
+    "2612.16246",
+    "2612.16250",
+    "2612.16255",
+    "2612.16259",
+    "2612.16263",
+    "2612.16273",
+    "2612.16296",
+    "2612.16321",
+    "2612.16323",
+    "2612.16326",
+    "2612.16342",
+    "2612.16349",
+    "2612.16368",
+    "2612.16380",
+    "2612.16386",
+    "2612.16394",
+    "2612.16406",
+    "2612.16410",
+    "2612.16412",
+    "2612.16417",
+    "2612.16424",
+    "2612.16430",
+    "2612.16433",
+    "2612.16438",
+    "2612.16444",
+    "2612.16462",
+    "2612.16466",
+    "2612.16476",
+    "2612.16481",
+    "2612.16496",
+    "2612.16508",
+    "2612.16523",
+    "2612.16532",
+    "2612.16541",
+    "2612.16551",
+    "2612.16566",
+    "2612.16572",
+    "2612.16585",
+    "2612.16588",
+    "2612.16593",
+    "2612.16624",
+    "2612.16641",
+    "2612.16660",
+    "2612.16679",
+    "2612.16686",
+    "2612.16687",
+    "2612.16694",
+    "2612.16701",
+    "2612.16716",
+    "2612.16721",
+    "2612.16722",
+    "2612.16726",
+    "2612.16728",
+    "2612.16771",
+    "2612.16780",
+    "2612.16782",
+    "2612.16794",
+    "2612.16796",
+    "2612.16825",
+    "2612.16828",
+    "2612.16838",
+    "2612.16851",
+    "2612.16863",
+    "2612.16873",
+    "2612.16893",
+    "2612.16913",
+    "2612.16918",
+    "2612.16924",
+    "2612.16930",
+    "2612.16931",
+    "2612.16948",
+    "2612.16958",
+    "2612.16972",
+    "2612.16974",
+    "2612.16979",
+    "2612.16990",
+    "2612.16992",
+    "2612.16999",
+    "2612.17010",
+    "2612.17011",
+    "2612.17013",
+    "2612.17050",
+    "2612.17057",
+    "2612.17065",
+    "2612.17098",
+    "2612.17123",
+    "2612.17126",
+    "2612.17128",
+    "2612.17158",
+    "2612.17162",
+    "2612.17174",
+    "2612.17192",
+    "2612.17229",
+    "2612.17232",
+    "2612.17239",
+    "2612.17240",
+    "2612.17246",
+    "2612.17277",
+    "2612.17284",
+    "2612.17285",
+    "2612.17307",
+    "2612.17312",
+    "2612.17323",
+    "2612.17335",
+    "2612.17336",
+    "2612.17342",
+    "2612.17343",
+    "2612.17344",
+    "2612.17345",
+    "2612.17346",
+    "2612.17347",
+    "2612.16143",
+    "2612.16278",
+    "2612.16334",
+    "2612.16436",
+    "2612.16579",
+    "2612.16897",
+    "2612.16904",
+    "2612.16912",
+    "2612.17132",
+    "2612.17163"
+  ],
+  "excluded": [
+    {
+      "id": "2612.15779",
+      "title": "DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.15779",
+        "title": "DynaSlice: Multi-Class 4D Neural SDF Reconstruction from Dynamic Cross Sections",
+        "authors": [
+          "Thomas Walker",
+          "Jõao Paulo Lima",
+          "Diana Aldana",
+          "Oisín Nolan",
+          "Salvatore Esposito",
+          "Tiago Novello"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.GR"
+        ],
+        "summary": "Surface reconstruction from planar cross-sections is a long-standing problem in medical imaging and scientific visualization. Because observations are sparse in both space and time, with no data between slicing planes, 4D reconstruction is underconstrained and susceptible to spurious surfaces, while standard point-cloud and interpolation-based methods often produce laddering artifacts and temporally inconsistent geometry. Recent implicit neural representation (INR) approaches effectively recover static surfaces from sparse slices, but their extension to dynamic, multi-class settings remains unexplored. We propose DynaSlice, an INR framework that reconstructs 4D signed distance fields (SDFs) directly from temporal slices. DynaSlice represents evolving geometry as a single, multichannel 4D neural SDF parameterized by a sinusoidal network (SIREN). Joint optimization across space and time eliminates the need for per-frame fitting and explicit surface correspondences. We show that SIRENs smoothly interpolate across space and time, enabling coherent surface evolution between observations. To stabilize reconstruction in unobserved intervals, we introduce explicit temporal frequency control, which reduces high-frequency temporal oscillations while preserving spatial detail. The multichannel formulation simultaneously reconstructs multiple structures within a unified INR, whose shared parameters capture common spatiotemporal features. Experiments on synthetic and real medical data show that DynaSlice improves geometric accuracy while training orders of magnitude faster than existing approaches.",
+        "comment": "Accepted at WACV 2027,",
+        "abs": "https://arxiv.org/abs/2612.15779",
+        "pdf": "https://arxiv.org/pdf/2612.15779",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.15949",
+      "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+      "exclude": true,
+      "reason": "agriculture_ecology",
+      "label": "农牧业与生态专项应用",
+      "field": "title",
+      "matched_text": "Plant Disease",
+      "paper": {
+        "id": "2612.15949",
+        "title": "FOLIA: A Vision-Language Foundation Model for Plant Disease Image Analysis",
+        "authors": [
+          "Khang Nguyen Quoc",
+          "Trang V. Nguyen",
+          "Luyl-Da Quach",
+          "David Harwath",
+          "Phuong D. Dao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Plant disease diagnosis from leaf images is limited by visual ambiguity, as distinct pathogens often produce near-identical symptoms that single-task vision models cannot resolve. Multimodal vision-language models offer a path forward, but progress remains constrained by scarce annotated datasets and architectures that treat classification, detection, and reasoning as separate problems. In this study, we developed FOLIA (FOundation model for pLant disease Image Analysis), a vision-language foundation model based on a Multimodal Mixture-of-Experts Transformer with Sigmoid-Based Contrastive Learning, designed to leverage large-scale plant pathological image and text data for plant disease detection and management. FOLIA was pretrained on the LeafMD dataset of 268,759 plant leaf images spanning 39 crops and 195 disease and healthy classes, each paired with a plant-pathology text description, using a soft-target sigmoid loss. With minimal or no further fine-tuning, FOLIA was evaluated in 19 settings across 12 independent benchmark datasets, spanning zero-shot multimodal retrieval, few-shot image classification, visual question answering, and object detection, and achieved the best performance in 16 of them. By effectively combining complementary information from plant leaf images and detailed symptom descriptions, FOLIA offers a promising tool for improving diagnostic accuracy and providing deeper insights into disease pathology to support more effective plant disease management.",
+        "comment": "30 pages, 6 figures and 10 tables",
+        "abs": "https://arxiv.org/abs/2612.15949",
+        "pdf": "https://arxiv.org/pdf/2612.15949",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.15988",
+      "title": "STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.15988",
+        "title": "STAVL-MR: Statement Verification Pretraining for Brain MRI Vision-Language Models",
+        "authors": [
+          "Hannah Yun",
+          "Hyunwoong Kim",
+          "Taejin Jeong",
+          "Junhyun Park",
+          "Mingyeong Jeon",
+          "Seongeun Lee",
+          "Jonggwon Park"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Brain magnetic resonance imaging (MRI) reports describe multiple findings in lengthy narratives, where subtle changes in wording can lead to substantially different clinical interpretations. However, existing image-report models exhibit limited sensitivity to these semantic differences. In this paper, we present STAVL-MR (STAtement Verification Pretraining for Brain MRI Vision-Language Models), a two-stage framework that learns clinically meaningful distinctions through statement verification. The first stage jointly trains a report latent block and statement verifier on text alone to verify report statements, single-attribute counterfactuals, and cross-report statements against a report. The second stage employs a multi-sequence MRI encoder to predict report representations under latent alignment and supervision from the verifier, thereby preserving these clinical distinctions in visual features. We further introduce MR-RATE-cFact, a counterfactual zero-shot benchmark for evaluating sensitivity to changes in five clinical attributes: existence, laterality, location, signal, and size. Across multiple datasets, STAVL-MR outperforms baselines in zero-shot and downstream tasks, while analyses show improved sensitivity to subtle changes in clinical meaning. Code is available at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.15988",
+        "pdf": "https://arxiv.org/pdf/2612.15988",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16118",
+      "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.16118",
+        "title": "Towards Trustworthy Change Captioning: A Semantic-Guided Framework for Hallucination Suppression in Remote Sensing Images",
+        "authors": [
+          "Zhongxiang Xie",
+          "Shuangxi Miao",
+          "Pinzhou Guan",
+          "Yelu Zeng",
+          "Wei Su",
+          "Jianxi Huang",
+          "Pedram Ghamisi",
+          "Jón Atli Benediktsson",
+          "Jing Yao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Remote sensing image change captioning (RSICC) aims to describe bi-temporal changes with natural language, but its reliability is often compromised by object hallucination and insufficient direction-aware modeling. Existing methods may generate visually plausible but non-existent entities due to ambiguous overhead imagery, while symmetric change operators provide limited cues for distinguishing appeared from disappeared objects. To address these issues, we propose TrustCC, a reliability-oriented framework that enhances semantic grounding and asymmetric change perception for trustworthy change captioning. Specifically, TrustCC mines scene-level semantic priors from bi-temporal images via a vision-language foundation model (VLM) and grounds them into visual features to alleviate semantic ambiguity. It further introduces a semantic-guided asymmetric change perception operator that decomposes temporal differences into \"addition\" and \"removal\" streams for more explicit transition modeling. A visual-semantic fusion decoder then adaptively integrates cross-modal contexts for caption generation. Crucially, we adapt Caption Hallucination Assessment with Image Relevance (CHAIR) to the RSICC evaluation protocol for reference-based object hallucination assessment, complementing conventional captioning metrics. Extensive experiments on LEVIR-CC and WHU-CDC demonstrate that TrustCC achieves competitive scores of 79.79 and 88.91 on the unified captioning metric $S_m^*$, while reducing instance-level $\\mathrm{CHAIR}_i$ to 8.72% and 10.87%, respectively. Code and weights will be available at this https URL after a possible publication.",
+        "comment": "13 pages, 5 figures, 7 tables",
+        "abs": "https://arxiv.org/abs/2612.16118",
+        "pdf": "https://arxiv.org/pdf/2612.16118",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16177",
+      "title": "Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.16177",
+        "title": "Retrieving Surgical Experience: Video Foundation Models for Similar-Case Robotic Surgical Assistance",
+        "authors": [
+          "Edoardo Fazzari",
+          "Nicola Messina",
+          "Alberto Vignola",
+          "Luca Morgantini",
+          "Fabrizio Falchi",
+          "Simone Crivellaro",
+          "Cesare Stefanini"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.IR"
+        ],
+        "summary": "Video-to-video retrieval in robotic surgery is a challenging yet potentially valuable capability for surgical education, preoperative preparation, and intraoperative decision support. By retrieving relevant segments from previously recorded procedures, surgeons can access reference cases exhibiting similar operative phases, steps, or anatomical situations. However, retrieval from large-scale surgical video archives remains difficult. Existing medical retrieval systems have primarily focused on text-based queries over clinical reports or image-based queries over preoperative imaging, while video-based retrieval remains comparatively underexplored despite video being the primary source of visual information during minimally invasive and robotic procedures. In this work, we present a training-free framework for efficient robotic surgical video retrieval. Our approach leverages foundation video encoders to extract semantic representations of surgical clips and uses FAISS-based similarity search for efficient nearest-neighbor retrieval, enabling real-time querying without task-specific model training. The framework is integrated into \\textbf{SurgiMatch}, a web-based platform that manages surgical videos and their associated feature representations and supports both offline video queries and live-stream-based retrieval. We evaluate the proposed approach on three datasets: two public surgical video datasets, Cholec80 and MultiByPass140, and a private dataset of robotic urological procedures acquired with the daVinci Single-Port system, including prostatectomy and nephrectomy cases. The results demonstrate that foundation video representations enable meaningful retrieval across different surgical procedures and datasets without task-specific training, highlighting the potential of the proposed framework as a generalizable and real-time solution for surgical video retrieval.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16177",
+        "pdf": "https://arxiv.org/pdf/2612.16177",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16282",
+      "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Radiologist",
+      "paper": {
+        "id": "2612.16282",
+        "title": "Validation of Moremi Asabia Agent on the Ethio-CXR Dataset: A Radiologist-Reviewed Diagnostic Accuracy Study",
+        "authors": [
+          "Osman Tanko",
+          "Joshua Opare-Boateng",
+          "Kibrom Haftu",
+          "Ewunate Assaye Kassaw",
+          "Messay Gebrekidan",
+          "Darlington Akogo"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Chest radiographs guide everyday clinical decisions for heart and lung disease, but timely expert interpretation is difficult to access across most health systems worldwide. Multimodal vision-language models can now generate complete narrative reports, but systems developed predominantly on Western hospital data often misinterpret radiographs from regions with different disease patterns, varied imaging equipment, and high rates of healed tuberculosis. Moremi AI is an African-developed multimodal health AI platform; its Asabia module uses vision-language modeling with structured anatomical verification for radiograph interpretation. In this study, we conducted an independent clinical validation of Moremi Asabia using digital chest radiographs from the multicenter Ethio-CXR dataset (Ethiopia) curated by the Tiru-Rad diagnostics research team. Two senior radiologists evaluated generated narrative reports against ground-truth labels across 19 cardiopulmonary findings, with diagnostic accuracy quantified using 95% Wilson score confidence intervals. In the primary clinical radiologist validation, Moremi Asabia demonstrated strong diagnostic agreement with senior radiologists, achieving a pooled diagnostic concordance of 91.2% (92.0% for Reviewer 1, 90.3% for Reviewer 2). For the critical distinction between normal and abnormal radiographs, the model achieved a binary diagnostic accuracy of 96.0% (95% CI: [93.1%, 97.7%]), clinical sensitivity of 93.9% (95% CI: [88.0%, 97.0%]), specificity of 97.3% (95% CI: [93.8%, 98.8%]), and a positive predictive value of 95.6% (95% CI: [90.1%, 98.1%]). An exploratory analysis on enhanced Asabia Beta achieved a 96.7% detection rate across 300 scans.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16282",
+        "pdf": "https://arxiv.org/pdf/2612.16282",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16287",
+      "title": "Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "EEG",
+      "paper": {
+        "id": "2612.16287",
+        "title": "Shared Vision, Simple Decoding: A Strong Brain-to-Image Baseline",
+        "authors": [
+          "Yimeng Zhang",
+          "Jian Wang",
+          "Bing Zhao",
+          "Yan Cui",
+          "Jianqiang Huang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Decoding perceived visual stimuli from non-invasive brain recordings (e.g., EEG and MEG) via image retrieval and reconstruction has progressed rapidly. However, recent methods increasingly rely on complex, task-specific pipelines---incorporating bespoke neural encoders, intricate feature fusion, multimodal auxiliary supervision, and separately trained generative priors. Noting that a single pretrained visual backbone inherently captures hierarchical representations spanning low-level appearance to high-level semantics, we ask a fundamental question: Can the native multi-stage features of a single frozen visual backbone serve as a unified foundation for both neural retrieval and reconstruction? In this paper, we propose a minimalist framework that unifies both tasks around a single frozen visual backbone without requiring separate neural pretraining. Specifically, lightweight temporal readers map brain signals directly into the backbone's four-stage feature spaces. For retrieval, we uniformly aggregate stage-wise cosine similarities and optimize a single symmetric contrastive loss directly over the joint matching scores. For reconstruction, a compact query bridge and a spatial readout translate these features into semantic conditions and spatial latents for a frozen generator, bypassing any diffusion prior. Extensive experiments across standard EEG and MEG benchmarks show that our approach achieves state-of-the-art retrieval and reconstruction performance, establishing a clean, scalable baseline for visual brain decoding.",
+        "comment": "Includes supplementary material",
+        "abs": "https://arxiv.org/abs/2612.16287",
+        "pdf": "https://arxiv.org/pdf/2612.16287",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16298",
+      "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.16298",
+        "title": "Your OOD Monitor Has Seen These Patients: Group Overlap Miscalibrates Deployment Monitors in Medical Imaging",
+        "authors": [
+          "Duc-Vinh Tran",
+          "Quyet-Thang Huynh"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Out-of-distribution (OOD) detectors and conformal monitors for medical AI raise an alarm when a score falls below a threshold, which is set to accept, say, 95% of in-distribution (ID) inputs. On new capsule-endoscopy videos, a Mahalanobis monitor whose threshold should flag 5% of ID frames flags about 37% of them. Its threshold was set on videos the model and score were fitted on. Advice to split by patient usually targets the model. The score leaks as well: a score fitted on training patients ranks them as more typical, even on a frozen foundation model. A fine-tuned backbone adds a second channel, which separates from a placebo on seven of the eight datasets (four development, four additional) where the classifier passes an accuracy gate, five after Bonferroni correction. Across eight development datasets, a Mahalanobis threshold set on seen patients flags 7-37% of ID images from new patients where each contributes many images (except foundation models on brain MRI). On ISIC 2019 the threshold flags too few. Setting the threshold on patients held out of both model and score brings median coverage to 94-96% in all 16 combinations of dataset, backbone and score. On BRACS and Cholec80, two additional datasets, it gives 95% for the models that pass an accuracy gate. A single calibration can fall well short. The 5th percentile over calibration draws is 0.61 for Camelyon17 CNNs and 0.75 for capsule CNNs, and with every video weighted equally capsule coverage is 0.91. The within-patient correlation of alarms predicts this spread to within a factor of about 1.5 when one score serves all splits. Thresholds should be set on patients unseen by both model and score, and their spread across calibration draws and patients should be reported.",
+        "comment": "55 pages. Submitted to MIDL 2027",
+        "abs": "https://arxiv.org/abs/2612.16298",
+        "pdf": "https://arxiv.org/pdf/2612.16298",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16324",
+      "title": "SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "SAR Images",
+      "paper": {
+        "id": "2612.16324",
+        "title": "SAR-2DGS: Resolution-Decoupled 2D Gaussian Surfel Splatting for Explicit 3D Surface Reconstruction from Multi-View SAR Images",
+        "authors": [
+          "Hanhong Xu",
+          "Yuqing Lin",
+          "Xiaolan Qiu",
+          "Rongyan Li",
+          "Hong Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Synthetic aperture radar (SAR) provides reliable all-day, all-weather Earth observations, and reconstructing 3D target shapes from 2D SAR images is important for target interpretation. Beyond traditional coherent techniques such as SAR tomography (TomoSAR), pioneering differentiable rendering methods, including DSR and SAR-GS, have opened an effective path for multi-view SAR target reconstruction. Even so, fixed mesh connectivity restricts DSR on slender structures, whereas volumetric 3D Gaussians in SAR-GS yield discrete scatterer point clouds rather than explicit surface meshes. Because high-frequency radar echoes from target exteriors arise primarily from locally planar facets under parallel radar-ray illumination, we propose SAR-2DGS for explicit 3D surface reconstruction from multi-view SAR images. Specifically, we couple oriented planar 2D Gaussian surfels with exact radar-ray intersection and the mapping and projection algorithm (MPA) to model foreshortening, layover, and shadow occlusion, and apply orthographic depth fusion to extract closed triangle meshes. In addition, we introduce an analytic pixel-integrated Gaussian kernel to define spatial resolution independently of surfel size, matching the physical resolution mechanism of real SAR systems. Forward simulations on canonical cuboids and complex targets across resolutions verify the imaging accuracy of our renderer. On five simulated vehicle targets, SAR-2DGS reconstructs cleaner 3D meshes than both baselines, reducing average Chamfer distance by 70.3% over DSR and 30.2% over SAR-GS (to 5.80 cm) and reaching a surface F1-score of 94.79%, while running 4.3 times faster than SAR-GS. On measured MSTAR T-72 data supervised by segmented target and shadow maps, our method recovers clearer 3D target structures, including a more distinct circular turret and protruding gun barrel, than Extended-DSR and SAR-GS.",
+        "comment": "19 pages, 14 figures, 5 tables",
+        "abs": "https://arxiv.org/abs/2612.16324",
+        "pdf": "https://arxiv.org/pdf/2612.16324",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16332",
+      "title": "When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "lesions",
+      "paper": {
+        "id": "2612.16332",
+        "title": "When Can Pseudo Anomalies Replace Real Ones? The AnomSwap Benchmark for Visual Anomaly Detection and Localization",
+        "authors": [
+          "Baizhi Wang",
+          "Rui Yan",
+          "Shaohua Kevin Zhou"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Real defects and lesions are costly to collect, and the value of using them to train a detector depends on the task it must perform. AnomSwap tests when pseudo anomalies can replace real anomalous examples at a fixed budget, using the same real images to evaluate every condition. Across industrial inspection, CT and endoscopy, many few-shot and multi-sample comparisons show no significant difference in either image-level detection or pixel-level localization. On some datasets, however, replacing real anomalies significantly reduces localization accuracy even when image-level detection shows no significant change. To examine why models respond differently, we also vary the examples used to train a localization head while holding its normal features fixed, and independently vary the references supplied to frozen detectors. With the normal features fixed, real anomalous examples can still improve localization over training with pseudo anomalies. In the frozen detectors tested, real test-image rankings are more sensitive to a change of normal reference than to a change of anomalous reference.",
+        "comment": "Code, evaluation protocols, and paired results are available at this https URL",
+        "abs": "https://arxiv.org/abs/2612.16332",
+        "pdf": "https://arxiv.org/pdf/2612.16332",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16338",
+      "title": "From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.16338",
+        "title": "From Change Captions to Semantic Tags: Multi-Task Change Understanding in Remote Sensing",
+        "authors": [
+          "Asim Kaymak",
+          "Enes Ozelbas",
+          "Ali Can Karaca"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Remote sensing change captions describe temporal differences in natural language, but variations in terminology make their semantic content difficult to compare across datasets. We develop a language-model-assisted caption-to-tag procedure that extracts evidence from reference captions and applies two taxonomy mappings to produce multi-label targets for objects, attributes, and events, with masks for unavailable attributes. The resulting LEVIR-C2T, SECOND-C2T, and WHU-C2T datasets are combined into a unified dataset (LSW-C2T) while preserving their original data splits. Across 15 pretrained visual backbones, we compare independent classifiers with a shared multi-task model that predicts tags directly from image pairs without captions at inference. Task sharing yielded average Macro-F1 gains of 0.56--0.83 percentage points on the individual datasets but no average gain on LSW-C2T. Cross-dataset transfer incurred substantial losses, and unified training improved 9 of 18 task--dataset comparisons. The findings are subject to limitations arising from automatically derived targets, test-based model selection, and single-seed evaluation. The derived datasets provide a common basis for evaluating semantic change tagging, and the unified dataset extends label coverage across the included sources. The dataset and source code will be made publicly available upon journal publication at this https URL.",
+        "comment": "20 Pages; 11 Figures; 6 Tables",
+        "abs": "https://arxiv.org/abs/2612.16338",
+        "pdf": "https://arxiv.org/pdf/2612.16338",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16493",
+      "title": "Label-Efficient Few-Shot Adaptation of Foundation Models",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "Retinal",
+      "paper": {
+        "id": "2612.16493",
+        "title": "Label-Efficient Few-Shot Adaptation of Foundation Models",
+        "authors": [
+          "Anastasiia Rozhyna",
+          "Gábor Márk Somfai",
+          "Henning Müller",
+          "Rui Santos"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Few-shot adaptation of pretrained vision encoders for optical coherence tomography (OCT) classification remains under-researched, particularly when only a few labeled scans are available per disease class. Retinal foundation models provide reusable ophthalmic representations, yet it remains unclear whether low-label OCT classification is better addressed by updating model parameters or by exploiting the geometry of frozen feature spaces. In this work, we evaluate frozen representations of three retinal-domain foundation models (RETFound, VisionFM, UrFound) and two general-purpose vision encoders (ImageNet ViT-B and DINOv2). We compare four adaptation strategies: a nearest-centroid prototype classifier, a linear probe, a k-nearest-neighbour classifier, and last-block fine-tuning. All methods are evaluated on two OCT datasets, OCTDL and OCTID, across few-shot regimes of $k$ $ \\in {1, 2, 4, 8, 16, 32, 64} $ scans per class over ten few-shot episodes per configuration. Averaged across the five encoder and consistently for each of them a nearest-centroid prototype classifier on frozen features is the most label-efficient adaptation strategy on both datasets, with the strongest results obtained using UrFound. These results show that, for few-shot OCT classification, the geometry of frozen pretrained representations is more useful than additional parameter optimization, and that prototype classification provides an accurate, computationally efficient and label-efficient alternative to fine-tuning.",
+        "comment": "3 pages, 1 figure, Accepted at the 13th Ophthalmic Medical Image Analysis Workshop, MICCAI 2026",
+        "abs": "https://arxiv.org/abs/2612.16493",
+        "pdf": "https://arxiv.org/pdf/2612.16493",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16520",
+      "title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Pathology",
+      "paper": {
+        "id": "2612.16520",
+        "title": "Sepia: A Public Framework for Evaluating Pathology Foundation Models on Immunohistochemistry",
+        "authors": [
+          "Alexandre Filiot",
+          "Oskar Thaeter",
+          "Valentin Gaury",
+          "Jean-François Reboud",
+          "Elin Samuelsson",
+          "Debora Castel",
+          "Axel Boulet",
+          "Julia Mestl",
+          "Fabian Stögbauer",
+          "Mélanie Lubrano",
+          "Benoît Schmauch",
+          "Lionel Guillou",
+          "Peter Schüffler"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Immunohistochemistry (IHC) provides essential information for diagnosis and treatment selection, yet pathology foundation models (FMs) are predominantly evaluated on haematoxylin and eosin (H&E) images in current public benchmarks. Their generalisation to IHC therefore remains largely unknown, especially on cellular and tissue-level tasks. We introduce Sepia, an open evaluation framework for FMs on IHC. It brings together 17 public datasets and 4 external test sets spanning 33 markers and 11 organ and tissue groups, organised into 22 evaluation columns across seven task families, from cell detection and segmentation to slide-level clinical endpoints. The framework provides standardised splits, training seeds and bootstrap confidence intervals. Additionally, we introduce a unique paired HER2 dataset for assessing cross-scanner robustness on IHC, evaluating both grading agreement and feature similarity between images scanned using two scanners (AT2 and GT450). We compare 22 FMs and find that the 7 highest-ranked models, and 7 of the 8 most robust, were pretrained on both H&E and IHC. A scanner change alone shifts predicted HER2 grades upward in 16 of 22 models and moves a median 8% of predictions across the HER2-0 vs. HER2-low boundary. Smaller (8-pixel) patches are associated with higher cell-level rankings (p = 0.013). Code, data resources and leaderboard are publicly available at this https URL",
+        "comment": "75 pages (10-page main text and appendices), 38 figures, 14 tables. Code, data resources and leaderboard: this https URL",
+        "abs": "https://arxiv.org/abs/2612.16520",
+        "pdf": "https://arxiv.org/pdf/2612.16520",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16608",
+      "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.16608",
+        "title": "GeoFocus: Reallocating Visual Tokens to Where MLLMs Look for Training-Free Ultra-High-Resolution Remote Sensing VQA",
+        "authors": [
+          "Yuzeng Chen",
+          "Pengyu Dai",
+          "Junjue Wang",
+          "Hongruixuan Chen",
+          "Jian Song",
+          "Junshi Xia",
+          "Naoto Yokoya"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "For multimodal large language models (MLLMs), visual question answering on ultra-high-resolution (UHR) remote sensing images is a challenge not only of resolution but also of how a fixed token budget is allocated, as resizing leaves only a few tokens for tiny evidence and a crop drops the scene around it. A pilot study suggests that the MLLM already knows much of where the evidence lies, yet attention sinks mask this signal, as raw attention peaks in the evidence for only 1.6% of held-out questions against 55.5% for relative attention. Inspired by human perception, which resolves fine detail where the eye fixates while peripheral vision keeps the surrounding scene in view, this work presents an Attention-Guided Geospatial Focusing framework (GeoFocus), which reallocates the token budget toward where the model looks. In GeoFocus, sink-suppressed relative attention divides the question attention by its question-independent default and averages the middle layers into a fixation map of where the model looks. Context-preserving focus warping then gives the fixated regions more of the same budget through a continuous warp that keeps the whole scene in view and its objects in order, and scene-anchored native zoom anchors native detail to its place in this focused view, with confidence arbitrating between their answers. Spending a fixed budget where the model looks, GeoFocus resolves small evidence in fine detail while keeping its geospatial context. Training-free and plug-and-play, GeoFocus achieves leading average accuracy among the compared methods on four UHR remote sensing benchmarks and improves a variety of MLLMs. Code and models will be released at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16608",
+        "pdf": "https://arxiv.org/pdf/2612.16608",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16740",
+      "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.16740",
+        "title": "MEDA: Medical-Oriented Activation Editing for Hallucination Mitigation in Medical Large Vision-Language Model",
+        "authors": [
+          "Tianbo Wang",
+          "Yuqing Ma",
+          "Lingyan Meng",
+          "Zhange Zhang",
+          "Kewei Liao",
+          "Jian Yang",
+          "Simin Li",
+          "Jinyang Guo",
+          "Xianglong Liu"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Despite notable advances in automated medical image interpretation, Medical Large Vision-Language Models (Med-LVLMs) continue to suffer from severe hallucinations, posing critical safety risks in clinical deployment. Editing LVLM activations has shown promise for mitigating hallucination with minimal cost. However, due to the requirements of medical domain expertise, existing methods struggle to capture imaging manifestations and diagnostic principles that are critical for clinical interpretation, thereby limiting their effectiveness. To address these limitations, we propose the first MEDical-oriented Activation Editing (MEDA) method by integrating Query-decisive Manifestation Steering (QMS) and Principle-driven Diagnosis Induction (PDI) to promote Med-LVLM's expertise elicitation. Specifically, QMS retrieves positive query-decisive imaging manifestations as trusted guidance for activation steering, while PDI constructs positive principle-embedded diagnostic prompts to induce expert-like clinical reasoning. Extensive experiments across multiple modalities demonstrate that MEDA efficiently improves the response factuality for both VQA and report generation tasks, achieving up to 10.6\\% improvement on IU-Xray, while exhibiting generalization and few-shot robustness for practical application.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16740",
+        "pdf": "https://arxiv.org/pdf/2612.16740",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16763",
+      "title": "EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Clinical",
+      "paper": {
+        "id": "2612.16763",
+        "title": "EU-Fusion: Conflict-Aware Evidential Fusion with Pixel-Wise Uncertainty for Clinical-Prompt-Guided Fundus Image Enhancement",
+        "authors": [
+          "Qingshan Hou",
+          "Yangyang Liu",
+          "Fan Wu",
+          "Min Xue",
+          "Xuhui Huang",
+          "Meng Wang",
+          "Peng Cao",
+          "Huazhu Fu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Existing fundus image enhancement methods generally produce deterministic outputs and cannot indicate where an enhanced image may be unreliable, especially when image evidence conflicts with clinical-prompt information. We propose EU-Fusion, a clinical-prompt-guided framework that jointly enhances fundus images and estimates pixel-wise predictive uncertainty. A visual branch and a prompt-guided branch each predict Normal--Inverse-Gamma parameters over the mean and variance of pixel intensity, yielding an intensity estimate and a decomposition of predictive uncertainty into epistemic and aleatoric components. A cross-modal affinity module establishes spatial correspondence between visual features and clinical prompts, while an uncertainty-aware bidirectional similarity objective reduces the influence of unreliable cross-modal matches. EU-Fusion then combines the two predictive distributions using precision-weighted fusion and increases the fused uncertainty in regions where the branches disagree. Consequently, cross-modal conflict is retained as an explicit reliability signal rather than being concealed in a deterministic output. Experiments on EyeQ and DeepDRiD show that EU-Fusion outperforms the compared enhancement methods in image quality and downstream diabetic retinopathy grading. Its predicted uncertainty correlates with restoration error and increases under image degradation or prompt-image conflict, providing a spatially resolved indication of enhancement reliability.",
+        "comment": "10 pages, 6 figures, 2 tables",
+        "abs": "https://arxiv.org/abs/2612.16763",
+        "pdf": "https://arxiv.org/pdf/2612.16763",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16849",
+      "title": "Mask-Aligned Class Activation Maps for Brain Tumor MRI: A Controlled Evaluation of Localization, Annotation Cost, and Reliability",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Tumor",
+      "paper": {
+        "id": "2612.16849",
+        "title": "Mask-Aligned Class Activation Maps for Brain Tumor MRI: A Controlled Evaluation of Localization, Annotation Cost, and Reliability",
+        "authors": [
+          "Ha Anh Vu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Brain tumor classifiers trained on the Figshare MRI dataset often report near-perfect accuracy, yet few check where the models look or whether patients overlap between training and test sets. Under patient-wise cross-validation, we evaluate Mask-Aligned CAM (MA-CAM), an energy loss that aligns the class activation map with the dilated tumor mask during training. On MobileNetV3-Large, MA-CAM raised the Pointing Game from 42.4% to 80.6% (chance 6.4%, ceiling 95.1%) with non-inferior Macro-F1. Masks for 10% of patients retained 90% of this gain, bounding boxes all of it, and shifted masks reversed it. Behavioral evidence was weaker: deleting tumor cores lowered confidence only 2.4 points more than for the Baseline, and explanation features did not improve abstention. An overlap audit found that 88.9% of the hash-filtered tumor images of a Kaggle set are copies of Figshare slices; on 373 leakage-free images, MA-CAM raised accuracy from 70.3% to 77.2%.",
+        "comment": "Preprint of an article submitted for consideration in Vietnam Journal of Computer Science (c) 2026 World Scientific Publishing Company [this https URL]",
+        "abs": "https://arxiv.org/abs/2612.16849",
+        "pdf": "https://arxiv.org/pdf/2612.16849",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16943",
+      "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+      "exclude": true,
+      "reason": "industrial_applications",
+      "label": "工业检测与基础设施专项应用",
+      "field": "title",
+      "matched_text": "Industrial Anomaly Detection",
+      "paper": {
+        "id": "2612.16943",
+        "title": "Budgeted Memory Updates and Selective High-Resolution Refinement for Few-Shot Industrial Anomaly Detection",
+        "authors": [
+          "Zicong Chen",
+          "Siyuan Yu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Few-shot industrial inspection must rank an image for rejection and localize defects using only a few normal references. We compare nearest-template difference, official AnomalyDINO, and a resolution-routed variant on six VisA categories. All three methods share the same support filenames at 1, 2, 4, and 8 shots for three seeds. Our variant scores every image at 448 pixels, screens low-score candidates at 224 before updating the 448 memory bank, and replaces maps at 896 only for images flagged by the final 448 score. In the one-shot setting, mean image AUROC is 62.66 for template difference, 94.66 for official AnomalyDINO, and 95.35 for the variant. The variant raises pixel AUROC from 97.67 to 98.46. We compare the 448 scores before and after candidate admission and rescoring. At the fixed one-shot threshold, updates lower the false-positive rate from 48.07% to 26.46% and reduce recall from 94.22% to 90.17%. Five observed errors show which defects the 448 alarm misses and where normal items still trigger 896 maps. Code and experiment details are in our this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16943",
+        "pdf": "https://arxiv.org/pdf/2612.16943",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16963",
+      "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.16963",
+        "title": "MedHorizon-SAGE: Sampling Evidence Units and Grounding Answers for Long Medical Video Understanding",
+        "authors": [
+          "Bodong Du",
+          "Bowen Liu",
+          "Xinpeng Ding",
+          "Xiaomeng Li"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Long medical video QA requires an MLLM to first locate sparse evidence in a full, untrimmed procedure and then ground an answer in it. This search is inherently coarse-to-fine: relevant clinical events are temporally sparse, while subtle findings may be visible in only a few frames within a relevant interval. We present MedHorizon-SAGE, a framework inspired by clinical video review. The SAGE Sampler first localizes question-relevant evidence units and then refines informative frames within each unit. A two-stage curriculum aligns localized findings with medical language and trains answer decisions from those findings; feedback from the frozen evidence-trained MLLM then optimizes the sampler for evidence access and answer utility. On MedHorizon, under identical uniform 64-frame inputs, the curriculum raises accuracy from 35.99% to 45.17%, while removing visual input from the evidence-trained MLLM reduces accuracy to 28.17%. Holding the MLLM fixed, evidence-unit sampling raises annotated evidence hit rate from 40.75% to 69.43% and accuracy from 45.17% to 49.32%. A crossed sampler-MLLM comparison further shows that evidence-guided training amplifies the QA gain from better evidence selection. The complete system establishes the strongest non-oracle result among the evaluated systems, outperforming the strongest closed-source baseline on MedHorizon by 8.22 points.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.16963",
+        "pdf": "https://arxiv.org/pdf/2612.16963",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.16976",
+      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Pathology",
+      "paper": {
+        "id": "2612.16976",
+        "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+        "authors": [
+          "Xinheng Lyu",
+          "Wenting Chen",
+          "Junjie Zhou",
+          "Meidan Ding",
+          "Le Lu",
+          "Sen Yang",
+          "Xiangjian He",
+          "Linlin Shen"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Despite rapid progress in multimodal large language models (MLLMs), their capabilities across the diverse visual examinations and clinical tasks encountered in pathology remain insufficiently characterized. Existing pathology benchmarks often emphasize H&E or report pooled results that obscure modality- and task-specific capabilities. We introduce OmniPathBench, a comprehensive multimodal pathology benchmark comprising 5,662 images and 8,386 open- and closed-ended image-grounded questions. It covers 11 pathology modalities organized into four visual-evidence groups and 15 tasks spanning Perception, Diagnosis, and Clinical Decision Support. To enable scalable construction with continuous quality control, we develop PathVQALoop, a feedback-driven agentic framework that automatically incorporates audit feedback to iteratively improve QA construction. Evaluation of 11 MLLMs and three medical agents shows that Gemini-3.1-Pro achieves the highest overall score of 58.20%. Model rankings vary substantially across modalities and tasks, while all evaluated systems perform better on Perception than on Diagnosis. These findings demonstrate that H&E-centered evaluation and pooled scores alone cannot adequately characterize the pathology capabilities of MLLMs.",
+        "comment": "Accepted at AAAI 2027",
+        "abs": "https://arxiv.org/abs/2612.16976",
+        "pdf": "https://arxiv.org/pdf/2612.16976",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17180",
+      "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.17180",
+        "title": "SEAL: An Auditable Evidence-Bottleneck Pipeline for Surgical Video Question Answering",
+        "authors": [
+          "Naixuan Huang",
+          "Huihui Fang",
+          "Ziyuan Yang",
+          "Si Yong Yeo",
+          "Zhiqi Shen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Surgical scene understanding is essential for training junior surgeons and supporting decision-making in surgical robotics. Advances in multimodal large language models (MLLMs) have driven the development of surgical video question answering (VQA). However, existing methods typically map a video-question pair directly to an answer through a single black-box forward pass, leaving visual evidence selection, evidence auditing, and reasoning hidden within opaque internal representations. Post-hoc explanations may expose plausible evidence after prediction, but they neither verify whether a correct answer is grounded in faithful evidence nor allow audited evidence to guide answer generation. To address this problem, we propose SEAL (Surgical Evidence Auditing pipeLine), an explicit evidence-bottleneck pipeline that decomposes the video-to-answer process into three auditable stages. First, we transform the original visual representations of surgical video clips into structured semantic evidence and task-specialized feature groups. Next, a question-aware evidence auditing module audits this evidence at both the semantic and feature levels, assessing the relevance, reliability, and feature utility of each piece of evidence for the current question and generating an inspectable structure cue. Finally, the VLM generates answers under the joint guidance of the visual clip and the audited structure cue. The structure cue is produced before the answer and directly participates in answer generation. Experiments on CataractVQA and PSI-AVA show that SEAL consistently improves overall performance, outperforming the strongest fine-tuned baselines by up to 7.74 percentage points in Overall Accuracy and 11.48 percentage points in Overall F1, while remaining effective across different answer models and input modalities, demonstrating its applicability to different surgical datasets and question taxonomies.",
+        "comment": "Accepted at AAAI 2027. 17 pages, including appendices",
+        "abs": "https://arxiv.org/abs/2612.17180",
+        "pdf": "https://arxiv.org/pdf/2612.17180",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17201",
+      "title": "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration",
+      "exclude": true,
+      "reason": "other_domain_applications",
+      "label": "其他明确领域应用",
+      "field": "title",
+      "matched_text": "Historical Document",
+      "paper": {
+        "id": "2612.17201",
+        "title": "RealHDR: AIGC-Synthesized Realistic Degradations and Radical-Aware DiTs for Color Historical Document Restoration",
+        "authors": [
+          "Huiguo He",
+          "Ruixiang Ji",
+          "Jiantao Zhang",
+          "Cheng Da",
+          "Changqian Yu",
+          "Lianwen Jin"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Color historical document restoration aims to recover legible content while preserving the original appearance of aged manuscripts. Progress faces two obstacles. On the data side, paired clean and degraded images do not exist, and rule-based synthesis cannot reproduce the diverse color degradations of real documents. On the model side, existing methods fail to exploit the radical-level structure of complex Chinese characters, so their restorations often lack fidelity. To this end, we present RealHDR, a framework that uses AIGC models to synthesize realistic degradations for color historical document restoration. On the data side, AIGC-based Realistic Degradation Synthesis (AIGC-RDS) adds diverse degradations, removes unreliable edits by quality screening, and restores intact-region consistency by damage-preserving color correction, yielding RealDeg-11K with 11,046 training pairs and a 1,000-pair synthetic test set. For the model side, a Radical-Aware Diffusion Transformer (RA-DiT) jointly models degraded-document context, target content, and character structure as in-context visual conditions. Since radical features are character-level and position-agnostic, a Spatially Aligned Radical Encoder (SARE) anchors each IDS-supervised feature to its target-character center, grounding it in the restoration region. We further curate RealHDR-Bench, a real-world benchmark of 340 genuinely damaged crops whose target characters are verified through historical literature. AIGC-RDS reduces FID by 47.7% over rule-based synthesis, and experiments on synthetic and real-world data show that RealHDR sets a new state of the art. Code and dataset resources are available at this https URL.",
+        "comment": "Accepted to AAAI 2027 (extended version with supplementary material)",
+        "abs": "https://arxiv.org/abs/2612.17201",
+        "pdf": "https://arxiv.org/pdf/2612.17201",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17316",
+      "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.17316",
+        "title": "VOLT: 3D Medical Foundation Model for Volumetric Latent Tokenization",
+        "authors": [
+          "Gayatri Deshmukh",
+          "Onkar Susladkar",
+          "Kiet A. Nguyen",
+          "Muntasir Wahed",
+          "Halil Ertugrul Aktas",
+          "Gorkem Durak",
+          "Ismini Lourentzou",
+          "Ulas Bagci"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Medical foundation model (FM) development faces a critical trade-off between semantically aligned multimodal models constrained by paired data and scalable scan-only models with weaker clinical grounding, compounded by volumetric anisotropy and the scarcity of paired scan-text data. To bridge this gap, we introduce VOLT, a 3D medical FM for high-fidelity volumetric tokenization trained through a two-stage report-free pretraining strategy. Stage-1 learns robust through-plane priors through Depth Shuffle reconstruction and discretizes latents into compact codewords using the proposed Additive Binary Spherical Quantization (ABSQ) module. Stage-2 aligns these representations with clinical semantics through patch-consistency matching and distillation from a frozen vision-language teacher pretrained on scan-text pairs, without requiring paired reports for VOLT's own training scans. VOLT yields semantically structured representations that transfer effectively across segmentation, classification, visual question answering (VQA), report generation, and synthetic data generation. Compared with MedVAE, VOLT improves volumetric reconstruction PSNR by 4.19 dB. Under matched downstream protocols with frozen visual encoders, VOLT improves BTCV Dice by 6.30 points, reduces HD95 by 2.47, increases closed-ended VQA accuracy by 1.47 percentage points, and improves report-generation BLEU by 1.65 points.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.17316",
+        "pdf": "https://arxiv.org/pdf/2612.17316",
+        "listing_date": "2026-12-11",
+        "listing_type": "new"
+      }
+    }
+  ]
+}
