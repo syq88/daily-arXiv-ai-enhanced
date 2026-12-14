@@ -1,0 +1,755 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules_sha256": "6096f5f60b2d0c73221aaba0adf74bc516c57f1e9ba44bc314bf3db177af10c1",
+  "input_sha256": "91d30988506fb191b5a58b7aa99faee483cb0ad57951401d0ad9891c2e58c8cd",
+  "input_count": 141,
+  "kept_count": 121,
+  "excluded_count": 20,
+  "counts_by_reason": {
+    "medical_biological": 16,
+    "remote_sensing": 3,
+    "industrial_applications": 1
+  },
+  "kept_ids": [
+    "2612.17566",
+    "2612.17616",
+    "2612.17634",
+    "2612.17656",
+    "2612.17667",
+    "2612.17681",
+    "2612.17691",
+    "2612.17699",
+    "2612.17715",
+    "2612.17735",
+    "2612.17744",
+    "2612.17775",
+    "2612.17785",
+    "2612.17794",
+    "2612.17828",
+    "2612.17836",
+    "2612.17838",
+    "2612.17844",
+    "2612.17862",
+    "2612.17876",
+    "2612.17877",
+    "2612.17882",
+    "2612.17885",
+    "2612.17889",
+    "2612.17893",
+    "2612.17894",
+    "2612.17895",
+    "2612.17896",
+    "2612.17905",
+    "2612.17928",
+    "2612.17929",
+    "2612.17931",
+    "2612.17945",
+    "2612.17964",
+    "2612.17971",
+    "2612.17980",
+    "2612.17983",
+    "2612.17984",
+    "2612.17998",
+    "2612.18026",
+    "2612.18033",
+    "2612.18040",
+    "2612.18041",
+    "2612.18055",
+    "2612.18100",
+    "2612.18122",
+    "2612.18129",
+    "2612.18134",
+    "2612.18155",
+    "2612.18159",
+    "2612.18177",
+    "2612.18182",
+    "2612.18196",
+    "2612.18207",
+    "2612.18211",
+    "2612.18234",
+    "2612.18253",
+    "2612.18270",
+    "2612.18273",
+    "2612.18304",
+    "2612.18322",
+    "2612.18327",
+    "2612.18333",
+    "2612.18338",
+    "2612.18341",
+    "2612.18363",
+    "2612.18375",
+    "2612.18387",
+    "2612.18392",
+    "2612.18394",
+    "2612.18421",
+    "2612.18434",
+    "2612.18449",
+    "2612.18458",
+    "2612.18487",
+    "2612.18495",
+    "2612.18497",
+    "2612.18510",
+    "2612.18513",
+    "2612.18541",
+    "2612.18544",
+    "2612.18553",
+    "2612.18615",
+    "2612.18635",
+    "2612.18659",
+    "2612.18661",
+    "2612.18674",
+    "2612.18683",
+    "2612.18685",
+    "2612.18686",
+    "2612.18687",
+    "2612.18693",
+    "2612.18710",
+    "2612.18731",
+    "2612.18799",
+    "2612.18809",
+    "2612.18818",
+    "2612.18840",
+    "2612.18889",
+    "2612.18891",
+    "2612.18892",
+    "2612.18911",
+    "2612.18922",
+    "2612.18933",
+    "2612.18943",
+    "2612.18985",
+    "2612.18988",
+    "2612.18990",
+    "2612.19012",
+    "2612.19037",
+    "2612.19038",
+    "2612.17745",
+    "2612.17766",
+    "2612.17922",
+    "2612.18007",
+    "2612.18017",
+    "2612.18237",
+    "2612.18396",
+    "2612.18819",
+    "2612.19001",
+    "2612.19034"
+  ],
+  "excluded": [
+    {
+      "id": "2612.17632",
+      "title": "UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "surgical",
+      "paper": {
+        "id": "2612.17632",
+        "title": "UnsupTissueFlow: Motion-guided Unsupervised Soft Tissue Segmentation",
+        "authors": [
+          "Dennis N. Schneider",
+          "Lars Wagner",
+          "Daniel Rueckert",
+          "Dirk Wilhelm"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Understanding anatomical structures in surgical videos is essential for developing autonomous and semi-autonomous surgical systems. In colorectal surgery, the mobilization of the colon requires identifying and following anatomical tissue planes, which can be challenging to distinguish based on visual appearance alone. While existing surgical segmentation approaches predominantly rely on manually annotated training data for anatomical segmentation or resort to instrument segmentation, this work investigates the potential of optical flow for unsupervised soft-tissue segmentation. We propose a motion-guided segmentation pipeline that exploits pixel-wise apparent motion between consecutive laparoscopic video frames to identify tissue regions exhibiting characteristic movement and deformation patterns. The proposed approach is evaluated on two surgical centers. Results demonstrate that optical flow can help delineate anatomical boundaries, with a decrease in HD95 by 5.18 percentage points on unseen centers compared to the state of the art. These findings demonstrate the potential of motion-based unsupervised segmentation for identifying soft-tissue structures in laparoscopic videos and provide a foundation for large-scale motion-based unsupervised surgical scene understanding.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.17632",
+        "pdf": "https://arxiv.org/pdf/2612.17632",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17833",
+      "title": "Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.17833",
+        "title": "Dual-Stream Text-Guided Generation for Paired Radiographs and Segmentation Masks in Low-Data Settings",
+        "authors": [
+          "Xingyue Fu",
+          "Euijoon Ahn",
+          "Michael Fulham",
+          "Jinman Kim"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Multimodal learning has advanced medical image segmentation by leveraging textual descriptions to provide semantic context beyond image appearance. Vision-language segmentation models typically require aligned text-image-mask triplets with costly pixel-level annotations, creating an opportunity for text-guided paired generation from limited data. Existing text-guided generative models synthesize aligned text-image pairs but not aligned pixel-level masks, while text-to-image generators remain difficult to adapt when aligned triplets are scarce. Moreover, existing approaches are not designed to directly construct such triplets for vision-language segmentation. Hence, we propose mmVAR, a multimodal visual autoregressive framework that generates aligned radiograph-mask pairs from text prompts in low-data settings. mmVAR introduces bidirectional dual-stream cross-attention (BDCA), enabling information exchange between image and mask streams during coarse-to-fine autoregressive decoding, promoting consistency between radiographic appearance and mask geometry. mmVAR also employs domain-adaptive continued pretraining (DACP) on large-scale text-image pairs followed by task-adaptive paired fine-tuning (TAFT) on limited triplets. We used MIMIC-CXR for DACP to build radiographic text-to-image priors, followed by TAFT on QaTa-COV19 and the Tufts Dental Database for chest X-ray (CXR) and dental panoramic X-ray (PX) paired generation. We evaluated downstream utility for CXR infection segmentation and foundation model adaptation for PX abnormality segmentation. mmVAR improved generation fidelity, text-image alignment, and downstream segmentation utility over state-of-the-art baselines. These findings establish text-guided paired generation as an effective framework for constructing aligned text-image-mask supervision and advancing vision-language segmentation under limited annotation.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.17833",
+        "pdf": "https://arxiv.org/pdf/2612.17833",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17867",
+      "title": "Clinical Prompt-Guided Region-Adaptive Low-quality Fundus Image Enhancement with Uncertainty-Aware Fusion",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Clinical",
+      "paper": {
+        "id": "2612.17867",
+        "title": "Clinical Prompt-Guided Region-Adaptive Low-quality Fundus Image Enhancement with Uncertainty-Aware Fusion",
+        "authors": [
+          "Qingshan Hou",
+          "Yangyang Liu",
+          "Fan Wu",
+          "Min Xue",
+          "Xuhui Huang",
+          "Meng Wang",
+          "Peng Cao",
+          "Huazhu Fu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Fundus image enhancement plays a fundamental role in reliable computer-aided ophthalmic diagnosis, yet existing methods typically apply a uniform enhancement strategy to the entire image, overlooking the distinct restoration requirements of retinal structure, pathological lesions, and degraded background regions. We propose \\emph{CLinically Aware Region-adaptive Enhancement (CLARE)}, a unified framework that explicitly models these complementary clinical priors through triple dedicated prompts describing retinal structures, pathological lesions, and image degradation. To bridge general vision-language knowledge with fundus-specific semantics, CLARE introduces a Clinical Prompt Adapter (CPA) that adapts a pretrained vision-language encoder to learn clinically discriminative prompt representations. These prompt representations are integrated with visual features through cross-modal attention and translated into region-specific enhancement via prompt-conditioned spatial modulation, producing complementary enhancement maps under different clinical priors. To effectively combine these branch predictions while reducing fusion artifacts, CLARE further incorporates enhancement map consistency regularization and uncertainty-aware hard-region supervision to generate the final enhanced image. Extensive experiments on two public fundus benchmarks demonstrate that CLARE consistently achieves state-of-the-art performance in both image enhancement quality and downstream diabetic retinopathy grading, highlighting the effectiveness of explicitly modeling complementary clinical priors for clinically faithful fundus image enhancement.",
+        "comment": "10 pages, 6 figures, 4 tables",
+        "abs": "https://arxiv.org/abs/2612.17867",
+        "pdf": "https://arxiv.org/pdf/2612.17867",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17881",
+      "title": "From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Clinical",
+      "paper": {
+        "id": "2612.17881",
+        "title": "From Pretext Tasks to Clinical Scores: Investigating Self-Supervised Representation Transfer for Fazekas Score Prediction",
+        "authors": [
+          "Tasneem Nasser",
+          "Roberto Souza",
+          "Naser El-Sheimy"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Self-supervised learning (SSL) reduces reliance on labeled medical imaging data. We investigate domain-specific and general-purpose SSL pretraining for periventricular white matter hyperintensity Fazekas score prediction. Using SwinUNETR adapted to image-level prediction through multi-scale encoder feature aggregation, we compare voxel-level brain age prediction, image inpainting, and their multitask combination against training from scratch under an identical downstream architecture and fine-tuning protocol. Across nine training-set sizes ranging from 15 to 182 subjects, with five independent runs per configuration, multitask pretraining consistently outperforms training from scratch in balanced accuracy, macro-F1, and quadratic weighted kappa, achieving average absolute improvements of 8.30 percentage points, 10.54 percentage points, and 0.182, respectively. It also outperforms single-task image inpainting in balanced accuracy and macro-F1 across seven of the nine training-set sizes and single-task voxel-level brain age prediction across all nine training-set sizes in all three metrics. These findings highlight the benefits of combining domain-specific and general-purpose pretext tasks for downstream prediction, particularly when labeled data are limited. Our code is available on GitHub.",
+        "comment": "14 pages, 3 figures, 4 tables",
+        "abs": "https://arxiv.org/abs/2612.17881",
+        "pdf": "https://arxiv.org/pdf/2612.17881",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.17921",
+      "title": "Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Radiologist",
+      "paper": {
+        "id": "2612.17921",
+        "title": "Dependency-Aware Propagation of Radiologist Corrections in Chest X-Ray Report Generation",
+        "authors": [
+          "Meilu Zhu",
+          "Hang Xu",
+          "Wenbo Lin",
+          "Duanpo Wu",
+          "Yanyu Cheng",
+          "Chenggang Yan",
+          "Axiu Mao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Vision-language models (VLMs) increasingly draft chest radiograph reports that radiologists then correct. A correction, however, is useful only if it reaches every part of the report that depends on it: the impression, the recommendations and downstream documents. We study this problem, which we term correction propagation, and introduce RadRipple, a benchmark of five types of correction, each instantiated in a correct and an incorrect version from the same template. RadRipple follows every correction through the revised report, three follow-up documents and a final report, and scores each layer against pre-specified, radiologist-reviewed rules, using a large language model (LLM) judge validated per layer or, where it fails validation, blinded human raters. Across 836 held-out corrections and three open-weight VLMs, corrections reach the findings and the impression, but the recommendations miss 35-51% of required updates after management-changing omissions. Corrections that the image contradicts are accepted and propagated almost as readily as correct ones. To close this propagation gap, we propose DARE, a training-free, dependency-aware re-derivation of the dependent sections, which more than halves missed updates in all three models (to 13-25%) and significantly reduces them in four additional models. In contrast, image verification, a recently proposed remedy for sycophancy, raises selectivity to at most 0.10 while increasing missed updates, leaving selective acceptance an open problem. Without per-layer validation, the LLM judge would have overestimated propagation of comparison corrections to the recommendations fourfold. Code is available at this https URL.",
+        "comment": "16 pages, 3 figures, 9 tables",
+        "abs": "https://arxiv.org/abs/2612.17921",
+        "pdf": "https://arxiv.org/pdf/2612.17921",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18029",
+      "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "SAR Image",
+      "paper": {
+        "id": "2612.18029",
+        "title": "OmniSAR: A Unified Dataset and Benchmark for Few-Shot SAR Image Classification",
+        "authors": [
+          "Jiyao Qin",
+          "Qiwei Ma",
+          "Junjie Zhu",
+          "Xichuan Zhang",
+          "Ke Yang",
+          "Puhong Duan",
+          "Xudong Kang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Few-shot learning (FSL) offers a way to recognize new categories and adapt to new imaging conditions with only a few labeled examples. However, its development for synthetic aperture radar (SAR) image classification has been significantly limited by the absence of unified, publicly available, and large-scale datasets and benchmarks. According to the previous studies, existing datasets were developed for different target types and tasks, with inconsistent category definitions and evaluation protocols. To fill this gap, we introduce OmniSAR, a dataset comprising 287,190 images from 13 SAR sources, covering 103 fine-grained categories of aircraft, ships, vehicles, and ground objects. These categories are organized into a three-level taxonomy. We assess the value of OmniSAR by evaluating 22 representative methods based on convolutional neural networks (CNNs), pretrained vision transformers (ViTs), and vision-language models under six experimental settings. These settings cover novel-category recognition and transfer across semantic groups, sensors, and radar bands. The experiments indicate that SAR-trained CNNs provide strong baselines, while learned feature separation varies markedly across band settings. Pretrained ViTs are sensitive to support-set size. Class-name text offers no consistent accuracy gains in the evaluated CLIP adaptation methods. We hope that the diversity of OmniSAR and its benchmarks will support further research on few-shot SAR image classification. Code will be released at this https URL.",
+        "comment": "submit to IEEE TRANS",
+        "abs": "https://arxiv.org/abs/2612.18029",
+        "pdf": "https://arxiv.org/pdf/2612.18029",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18150",
+      "title": "Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.18150",
+        "title": "Cross-modal Heterogeneous Privileged Policy Optimization for Medical Image Understanding",
+        "authors": [
+          "Juntao Jiang",
+          "Wenqi Zhong",
+          "Guangyu Guo",
+          "Yiming Huang",
+          "Zhenyu Yi",
+          "Jianwei Xu",
+          "Muxuan Gao",
+          "Xiaobin Hu",
+          "Ling Zhang",
+          "Yong Liu",
+          "Jiangning Zhang",
+          "Zhongwei Qiu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Foundation models for medical imaging now span self-supervised vision, dense supervision, and vision--language learning, offering complementary knowledge about structure, localization, and semantics. Clinical deployment, however, still favors compact vision-only models, and transferring from such heterogeneous teachers jointly is difficult because their modalities, objectives, and representation spaces do not match. We introduce HiPPO, an on-policy distillation framework that transfers heterogeneous multimodal foundation models into a compact vision-only student. Conditioned on the current student state, HiPPO samples candidate representations as binary selections over a unified codebook, scores each in the native space of every applicable teacher via teacher-specific projectors and compatibility functions, and reinforces candidates with stronger group-relative feedback. The selected representations drive position-wise visual distillation from frozen visual foundation models and privileged semantic distillation from a frozen medical vision--language model conditioned on annotation-derived views available only during training. We further establish MedBridge-Bench, spanning case-level disease diagnosis and voxel-level lesion recognition over more than 18{,}000 volumetric CT, MRI, and PET/CT studies. Across these settings, HiPPO improves compact medical vision models and attains competitive performance, while all teachers,privileged inputs, and policy modules are discarded at inference.",
+        "comment": "34 pages, 11 figures",
+        "abs": "https://arxiv.org/abs/2612.18150",
+        "pdf": "https://arxiv.org/pdf/2612.18150",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18156",
+      "title": "MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.18156",
+        "title": "MedITRP: Medical Image-Tabular Role-Conditioned Prompting with Biomedical Vision-Language Models",
+        "authors": [
+          "Yuxuan Wu",
+          "Yusong Xiao",
+          "Jiuyang Su",
+          "Li Xiao",
+          "Yu-Ping Wang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Adapting vision-language models to medical image-tabular classification remains challenging, as conventional textualization may underutilize the inherent semantic structure of clinical metadata. Moreover, enforcing complete cross-modal alignment may suppress modality-specific evidence due to the partial correspondence between medical images and clinical metadata. To address these challenges, we propose a role-conditioned prompting framework for adapting frozen biomedical vision-language models to medical image-tabular learning. Specifically, we introduce grouped structured caption construction, which incorporates group-level semantic guidance into field-value verbalization to facilitate the preservation and exploitation of the inherent structure of clinical metadata. We further develop role-conditioned prompt adaptation, where prompts are dynamically generated according to modality, representation role, and encoder layer to explicitly establish role-specific encoding pathways and promote the differentiation of shared and modality-specific representations. Finally, we propose a complementary evidence integration module that leverages the aggregated shared representation to guide the adaptive fusion of modality-specific information. Extensive experiments on four medical image-tabular tasks show that the proposed framework achieves the highest mean performance among the evaluated unimodal and multimodal methods.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.18156",
+        "pdf": "https://arxiv.org/pdf/2612.18156",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18295",
+      "title": "SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.18295",
+        "title": "SurgAnon: Out-of-Body Detection in Robotic Surgical Video via Gated Multi-Prompt Text Fusion with Temporal Modeling",
+        "authors": [
+          "Suyash Kumar",
+          "S{é}bastien Frey",
+          "Ezem Sura Ekmekci",
+          "Duccio Lalli",
+          "Quentin Rudondy",
+          "Pierre Berthet-Rayne",
+          "Herve Delingette",
+          "Francois Bremond",
+          "Nicholas Ayache"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Out-of-body (OoB) detection identifies frames in which the laparoscopic camera exits the patient. It is a prerequisite for privacypreserving surgical video anonymisation and downstream AI tasks, yet no standardized evaluation protocol exists for the robotic domain under annotation scarcity. We address this gap with three contributions. First, a lightweight timestamp annotation protocol requiring only 15-20 minutes per video, enabling institutions to annotate robotic procedures without per-frame clinical review. Second, a controlled comparative evaluation of 17 da Vinci robotic procedures across 12 procedure types ($\\approx$ 24h 26 min; 5 training, 12 test), on which OoBNet, IODA (zero-shot and supervised), and four ablated variants are all evaluated under identical training conditions. Third, GatedTextFusion-LSTM, a strong baseline that fuses SurgVLP visual embeddings with dynamically gated class-specific text prompts and models the sequence with a stateful LSTM, achieving F1 smooth = 0.9849 and AP = 0.9956 on the held-out test set, outperforming OoBNet supervised (F1 smooth = 0.9390, AP = 0.9572) and IODA supervised (F1 smooth = 0.9663, AP = 0.9883) with 24% fewer parameters compared to IODA. Notably, our model yields only 1 missed (false negative) OoB segment across the 12 test videos, and this residual error occurs at an IB$\\leftrightarrow$OoB transition frame rather than mid-segment inside an out-of-body scene. A semi-supervised extension via LSTM self-training on 15 pseudo-labelled videos further improves AP to 0.9964, demonstrating that the evaluation protocol enables labelefficient research. On the gynaecological procedure, the model achieves perfect segment-level accuracy (zero FP/FN), addressing the heightened privacy sensitivity of such cases for women's health surgery.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.18295",
+        "pdf": "https://arxiv.org/pdf/2612.18295",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18297",
+      "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+      "exclude": true,
+      "reason": "industrial_applications",
+      "label": "工业检测与基础设施专项应用",
+      "field": "title",
+      "matched_text": "Industrial Anomaly Detection",
+      "paper": {
+        "id": "2612.18297",
+        "title": "ViPDA: Harness Pre-trained Visual Priors with Dual-Path Adaptation for Improved VLM Industrial Anomaly Detection",
+        "authors": [
+          "Guangpin Tao",
+          "Kangxin Yin",
+          "Shirong Zou",
+          "Yixuan Wang",
+          "Tong Lu",
+          "Ying Tai"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Vision-language models (VLMs) show great potential for industrial anomaly detection, yet anomaly cues can become less accessible in intermediate multimodal representations, a phenomenon we term visual anomaly-prior dilution. To address this issue, we propose ViPDA, a parameter-efficient framework that explicitly extracts and routes anomaly visual priors within frozen VLMs. ViPDA derives reference-conditioned visual differences between query images and normal references, and aggregates them into compact anomaly queries via Visual Anomaly Retriever (VAR). These priors are delivered through two complementary pathways: Visual Prefix Reasoning (VPR), which injects anomaly cues into selected language-decoder layers for anomaly-aware reasoning, and Visual Residual Decision (VRD), which calibrates answer logits based on visual--option compatibility. We optimize only the lightweight routing modules and keep the VLM backbone frozen. Experiments on MMAD and AnomalyCoT with 10 representative VLMs demonstrate the effectiveness and generality of ViPDA. With an average of 0.682M trainable parameters, ViPDA improves average accuracy over LoRA across in-domain, cross-domain, and cross-benchmark settings. These results demonstrate that explicitly preserving and routing anomaly visual priors provides an effective paradigm for adapting pretrained VLMs to industrial anomaly detection.",
+        "comment": "Accepted for AAAI2027",
+        "abs": "https://arxiv.org/abs/2612.18297",
+        "pdf": "https://arxiv.org/pdf/2612.18297",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18370",
+      "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.18370",
+        "title": "TNI-Seg: Textual Non-Interference for Medical Vision-Language Segmentation under Prompt Interventions (Extended Version)",
+        "authors": [
+          "Fan Zhang",
+          "Shaolin Xin",
+          "Hua Wang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Medical vision-language segmentation uses textual prompts to guide pixel-level prediction, yet many existing methods encode the entire prompt as a unified condition, allowing heterogeneous textual attributes to jointly affect the predicted mask. When the image and annotated target remain fixed, however, changes to diagnostic, uncertainty, severity, or redundant descriptions should not necessarily alter the segmentation boundary, while image-inconsistent text should not override the available visual evidence. To study this problem, we propose TNI-Seg, a framework for textual non-interference under prompt interventions. TNI-Seg first predicts an image-only base mask and then allows independently extracted, rule-based attribute phrases to modify it only through clause-local gated residuals. Counterfactual consistency is imposed on rule-defined mask-invariant edits, while residual-energy suppression is supervised using parser-identified negations. We evaluate clean-prompt segmentation, controlled mask-invariant edits, held-out image-inconsistent prompts, and selected out-of-domain visual shifts across multiple modalities, anatomical sites, and lesion types. The results show that TNI-Seg maintains competitive clean-prompt accuracy, preserves the utility of mask-relevant text, and reduces prediction changes induced by the evaluated mask-invariant and image-inconsistent prompts. This extended version presents additional matched controls, annotation audits, and evaluations of limited target-switching and free-form settings.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.18370",
+        "pdf": "https://arxiv.org/pdf/2612.18370",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18406",
+      "title": "GestaltHeart: Mending a Broken Heart from Fragments That Never Align",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "Clinical",
+      "paper": {
+        "id": "2612.18406",
+        "title": "GestaltHeart: Mending a Broken Heart from Fragments That Never Align",
+        "authors": [
+          "Junjie Cheng",
+          "Linyang Tian",
+          "Naicheng Jiang",
+          "Guangyuan Li",
+          "Lam Ngo",
+          "Yihong Chen",
+          "Mi Chen",
+          "Weidong Guo",
+          "Jiazhen Pan",
+          "Zongwei Zhou",
+          "Wenjia Bai",
+          "Daniel Rueckert",
+          "Pascal Fua",
+          "Jiancheng Yang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Complete patient-specific heart models for simulation require many anatomical structures. Clinical datasets, however, are built for specific applications and annotate only the structures each needs. Public data therefore come as annotation fragments that are never annotated together in a complete case. Naive pooling treats an unannotated structure as background, that is, as absent, whereas it is in fact present but unobserved. Since a case easily reveals its dataset, especially in real data, a model then learns to leave such structures empty instead of learning them. Prior cardiac completion methods avoid the issue by relying on complete cases. This limits them to small datasets or few structures. We introduce GestaltHeart, a generative model that learns the whole heart from fragments. Each structure has its own slot of latent tokens. One diffusion model over all slots is trained on each case using only the slots its fragment fills. An unannotated structure is therefore never taken as absent. In a controlled experiment on simulated fragments, learning from the fragments loses only about 2 IoU points on structures never annotated together, compared with a fully observed oracle. Trained on 4 public datasets whose fragments never align, with 29 structures in 2,024 cases, it completes each case with the structures its dataset never annotated, generates whole hearts with all 29 structures, and transfers labels across datasets. In a blinded user study, a cardiac surgeon preferred its completed and generated hearts over those of strong baselines. Code and model weights are available through this https URL.",
+        "comment": "51 pages, 25 figures, 43 tables",
+        "abs": "https://arxiv.org/abs/2612.18406",
+        "pdf": "https://arxiv.org/pdf/2612.18406",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18461",
+      "title": "TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.18461",
+        "title": "TBDM: Temporal Boundary Distillation Module for Surgical Gesture Segmentation",
+        "authors": [
+          "Ezem Sura Ekmekci",
+          "S{é}batien Frey",
+          "Snehashis Majhi",
+          "Khodor Hamadi",
+          "Herv{é} Delingette",
+          "Wen Wei",
+          "Matthieu Durand",
+          "Pierre Berthet-Rayne",
+          "Francois Bremond",
+          "Nicholas Ayache"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Purpose: Achieving fine-grained understanding of surgical gestures remains a fundamental challenge in computer vision, due to the subtle and temporally overlapping nature of surgical motions. Gesture boundaries, where transitions between surgical actions occur, present challenges for precise temporal localization. We propose a temporal boundary analysis framework that improves overall surgical gesture segmentation by explicitly modeling transitions between actions. While most existing methods rely on both RGB and kinematic data, our approach operates on RGB-only video, without requiring additional annotations or computational overhead at inference. Methods: We introduce a Temporal Boundary Distillation Module (TBDM) that leverages privileged information during training to learn boundary-aware features. TBDM employs cross-attention between class-present and class-absent temporal regions derived from ground-truth annotations, explicitly encoding transition information. A lightweight projection layer learns boundary-aware features through knowledge distillation from TBDM, supervised by classification and distillation loss (MSE). At inference, only the trained projection layer is required, resulting in no additional computational cost. Results: We evaluated TBDM on CholecT50 and RARP-45 surgical datasets. TBDM consistently improved baseline models across all metrics, achieving up to +8.5 edit score improvement on CholecT50. On RARP-45, our approach achieved state-of-the-art edit score (81.4) and F1@50 (77.9), demonstrating effectiveness across different architectures and datasets. Conclusion: TBDM provides a generalized, plug-and-play framework for fine-grained surgical gesture segmentation, using RGB-only data. By explicitly modeling temporal boundaries, it achieves consistent improvement across multiple architectures and surgical datasets without increasing inference complexity. Code is publicly available at this https URL.",
+        "comment": "International Journal of Computer Assisted Radiology and Surgery, In press",
+        "abs": "https://arxiv.org/abs/2612.18461",
+        "pdf": "https://arxiv.org/pdf/2612.18461",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18471",
+      "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Whole-Slide",
+      "paper": {
+        "id": "2612.18471",
+        "title": "HistoGym: Benchmarking Whole-Slide Navigation Agents Against Pathologists under an Observation Budget",
+        "authors": [
+          "Zhi-Bo Liu",
+          "Yuchen Zhang",
+          "Jia Shen",
+          "Jizhao Wang",
+          "Qidong Liu",
+          "Chen Li"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Pathologists find a lesion by viewing a small part of a slide at changing magnifications, whereas most models read every high-magnification tile. Navigation models are proliferating, but they were tested on different data and tasks and cannot be compared with one another or with pathologists. We formulate whole-slide navigation as a sequential decision problem on the image pyramid: an agent pans and zooms from a starting window to a tumour tile at twenty-fold magnification, and its cost is the number of tiles it views. We present HistoGym, an open benchmark with verified-solvable episodes at nine starting-window sizes and three lesion sizes on public breast-cancer lymph-node slides. It compares six families of methods with the recorded viewing of nineteen pathologists on the same slides. The results reveal a divide. Methods that score candidate regions with a tile-level tumour classifier find more lesions the more they view, reaching 87% near the budget at which pathologists bring the lesion into view in 77% of readings. Agents trained by reinforcement or imitation learning, or driven by vision-language models, find at most 24% of lesions from the whole slide, and all fall below 50% once the starting window reaches 8 mm. One low-magnification view shows whether tumour lies below it but not which way to move; direction comes from comparing candidates, which these agents do not learn. As this explanation predicts, scoring every tile at a magnification where small lesions are visible raises classifier-guided search from 34% to 87%. HistoGym is available on GitHub (this https URL).",
+        "comment": "10 pages, 6 figures, 6 tables. Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.18471",
+        "pdf": "https://arxiv.org/pdf/2612.18471",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18500",
+      "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Earth Observation",
+      "paper": {
+        "id": "2612.18500",
+        "title": "EO-DINO: Self-Distillation with No Labels for Earth Observation",
+        "authors": [
+          "Gajesh Ladhar",
+          "Shashank Vasisht",
+          "Bharati Khanijo",
+          "Prajwal S",
+          "Rohit Singh"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "summary": "We introduce EO-DINO, an Earth observation foundation model that extends DINO-style self-distillation to optical and radar imagery through sensor-specific inputs and a shared encoder. The model combines a shared vision encoder with three lightweight sensor-specific input adapters. A wavelength-conditioned dynamic hypernetwork supports different optical band configurations when wavelengths are provided, such as Sentinel-2 and Landsat; dedicated RGB and convolutional SAR adapters process high-resolution RGB and dual-polarization radar imagery. Training follows a teacher-student framework using an exponential-moving-average teacher and augmented global and local views. Sketched Isotropic Gaussian Regularization (SIGReg) complements self-distillation by encouraging the learned image representations to follow an isotropic Gaussian distribution, while masked patch prediction preserves spatial information. Together, these objectives learn image-level and local representations without labels. Pretraining uses multispectral optical and dual-polarization SAR observations alongside sub-meter-resolution RGB imagery, without requiring paired acquisitions across sensors. Across 18 classification, segmentation, and change-detection tasks, EO-DINO achieves the best average rank among the evaluated models and leads on six tasks, supporting high-resolution RGB, multispectral, and radar inputs within one model.",
+        "comment": "20 pages, including supplementary material",
+        "abs": "https://arxiv.org/abs/2612.18500",
+        "pdf": "https://arxiv.org/pdf/2612.18500",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18609",
+      "title": "Decoding JEPAs in Ultrasound Imaging",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "clinical",
+      "paper": {
+        "id": "2612.18609",
+        "title": "Decoding JEPAs in Ultrasound Imaging",
+        "authors": [
+          "Marina Crespo-Aguirre",
+          "Simon Böhi",
+          "Paul Fischer",
+          "Julia E. Vogt",
+          "Thomas M. Sutter",
+          "Ece Ozkan"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Ultrasound (US) is a routinely acquired imaging modality in clinical practice, due to its low cost, portability and non-invasive nature. However, US-based clinical decision-making relies on fine-grained visual features that can be degraded by speckle and acquisition-dependent artifacts (i.e. depth attenuation, acoustic shadowing, and blur). Masked Autoencoders (MAEs) learn robust representations from only a few image patches, but rely solely on pixel-based reconstruction, learning redundant low-level features and remaining sensitive to pixel-level noise. In contrast, Joint Embedding Predictive Architectures (JEPAs) learn higher-level representations by predicting directly in the latent space, but overlook low-level spatial details, limiting the encoder's ability to capture subtle visual patterns crucial for accurate diagnosis. We propose DecJEPA, a Decoded-JEPA pretraining framework that combines latent-space prediction with pixel-level reconstruction, enhancing attention to fine-grained visual information while retaining the benefits of latent-based learning. Moreover, we extend pretraining with a spectral-masking data augmentation strategy that injects robustness and generalization into the encoder. By aligning the representations of corrupted regions with high-quality target regions, we enhance the encoder's ability to decode structure from noise. On external datasets, our method achieves the strongest overall performance among methods of similar architecture size, and remains competitive with larger state-of-the-art baselines. Under simulated acquisition artifacts, our approach achieves the highest overall performance, with the largest gains under severe corruptions. These findings highlight the potential of combining pixel-level reconstruction and latent-space prediction to improve the discriminative capabilities and corruption robustness of ultrasound image representations.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.18609",
+        "pdf": "https://arxiv.org/pdf/2612.18609",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18621",
+      "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "abstract_intro",
+      "matched_text": "Aerial images",
+      "paper": {
+        "id": "2612.18621",
+        "title": "DAMoE-DETR: Adaptive Mixture-of-Experts Feature Transformation for Density-Heterogeneous Tiny Object Detection",
+        "authors": [
+          "Chao Dong",
+          "Xi Xu",
+          "Song-Liang Pan",
+          "Sichuang Li",
+          "Bo-Wen Zhang",
+          "Junran Peng",
+          "Xiaobin Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Aerial images often contain crowded clusters and isolated tiny objects within the same scene, creating conflicting contextual requirements: dense regions require localized processing to separate adjacent instances, whereas sparse and background-dominated regions benefit from broader context to suppress false positives. Existing density-guided detectors mainly use density to reweight or select features or to adapt object queries, while retaining largely shared feature transformations across spatial locations. We therefore recast density from an importance cue into a routing signal that determines which feature transformation is applied at each location, and propose Density-Adaptive Mixture-of-Experts DETR (DAMoE-DETR). In the encoder, the Global-Local Adaptive Mixture-of-Experts (GLA-MoE) sparsely routes spatial tokens among multi-kernel experts using semantic and local spatial cues, with density-thresholded supervision favoring fine-grained processing in crowded clusters. Before decoding, the Density-Conditioned Mixture-of-Experts (DC-MoE) conditions encoder-memory projection on a predicted density prior, while the density pathway further supports feature refinement and dynamic query allocation. Routing analysis shows that the learned experts progressively favor smaller receptive fields as local density increases, while TIDE analysis shows reduced contributions from false-positive, false-negative, and missed-detection errors. DAMoE-DETR improves the D-FINE-S baseline by 5.5 AP on AI-TOD-v2, achieving 34.5 AP and 70.2 $\\mathrm{AP}_{50}$, and obtains 38.7 AP on VisDrone and 61.9 AP on HazyDet.",
+        "comment": "Accepted at AAAI-27. 19 pages, including 10 pages of supplementary material",
+        "abs": "https://arxiv.org/abs/2612.18621",
+        "pdf": "https://arxiv.org/pdf/2612.18621",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18634",
+      "title": "SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Radiology",
+      "paper": {
+        "id": "2612.18634",
+        "title": "SQuARe: Robust Study-Level Radiology Models from Any Frozen Volume Encoder",
+        "authors": [
+          "Lucien Auriol-Delpla",
+          "Baptiste Callard",
+          "Julien Khlaut",
+          "Corentin Dancette"
+        ],
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "summary": "A radiologist reads all volumes of an MRI or CT study before reporting its findings, such as a tumour or an infarct. However, most medical foundation encoders process a single volume. Extending them to whole studies is hard: the volumes of a clinical study are unregistered and vary in number, their sequences are often missing or mislabelled, and many ways of combining the volumes assume otherwise. While some models pretrained on whole studies encode all volumes jointly, doing so is costly in compute, both in training and at inference. We introduce SQuARe (Study QUery Attentive REadout), a readout that requires neither these assumptions nor joint encoding. A small set of learned queries cross-attends to the tokens of all volumes, each encoded separately, and turns any frozen single-volume encoder into a study-level finding classifier, with no pretraining on whole studies. Across eight encoders, SQuARe outperforms the alternatives on 11 of 13 encoder-dataset pairs, and stays on par or better with missing sequences or few training studies. On brain MRI, SQuARe raises macro AUC over 37 findings from 79.5 with one volume to 89.3 with all patch tokens, above every other readout and even above the study embedding of the same encoder, itself pretrained on whole studies (86.3). SQuARe's gradient-weighted attention highlights the volumes and regions behind each prediction: on expert-segmented lesions, its peak lies inside the lesion in 76% of studies, against 64% for the best alternative. Weights will be released upon acceptance.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.18634",
+        "pdf": "https://arxiv.org/pdf/2612.18634",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18657",
+      "title": "Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.18657",
+        "title": "Risk-Budgeted Action Posterior Matching for Semi-Supervised 3D Medical Image Segmentation",
+        "authors": [
+          "Dechen Hao",
+          "Jinfu Yang",
+          "Shiyu Yan",
+          "Fuji Fu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Three-dimensional medical image segmentation is an important topic in computer-aided diagnosis. However, using unlabeled data effectively with limited annotations remains challenging, particularly for sparse foreground structures and weak boundaries. Existing semi-supervised segmentation methods often assess pseudo-label quality using confidence scores or uncertainty estimates. These scalar criteria provide limited guidance on the different costs of omission and false inclusion. In this paper, we propose Risk-Budgeted Action Posterior Matching (RBAPM), which formulates unlabeled supervision as a class-conditional action decision problem. RBAPM estimates class-conditional action error statistics from labeled data and applies action-specific calibration to the false-inclusion and omission risks. It then infers an action-aware class posterior under a risk budget constraint, using the calibrated false-inclusion estimate to construct the inclusion cost. This mechanism assigns appropriate posterior mass to sparse foreground structures and weak boundaries while suppressing unreliable predictions. We further propose class-balanced posterior matching to supervise the student with the inferred posterior. Voxel weights account for risk estimation uncertainty and reliability, while class balancing reduces the influence of the background and large foreground structures. Experiments on multiple 3D medical image segmentation datasets under different annotation settings show that RBAPM effectively leverages unlabeled data and outperforms the evaluated semi-supervised methods.",
+        "comment": "Accepted at the 41st AAAI Conference on Artificial Intelligence (AAAI-27). 21 pages, 11 figures, including the technical appendix",
+        "abs": "https://arxiv.org/abs/2612.18657",
+        "pdf": "https://arxiv.org/pdf/2612.18657",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.18862",
+      "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "LesionCompass",
+      "paper": {
+        "id": "2612.18862",
+        "title": "LesionCompass: Probing Location Understanding in Text-Prompted 3D Medical Models",
+        "authors": [
+          "Théo Danielou",
+          "Antoine Saporta",
+          "Pierre Manceron",
+          "Corentin Dancette"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "In medical imaging, text-prompted 3D segmentation models and 3D vision--language models (VLMs) promise natural-language interaction for radiologists, yet their benchmarks name organs or lesion classes or use whole reports, so whether they use anything beyond a class name remains untested. We test this with prompts that differ only in the location they state, following radiological conventions. LesionCompass converts lesion segmentation datasets into prompts and questions built so that each designates exactly its target lesions, and a model ignoring the location is penalized. Applied to AbdomenAtlas 3.0 and LIDC-IDRI, it yields LesionLoc-BodyCT: 4,257 CT scans, 14,737 lesions across five thoracic and abdominal organs, 60,877 text--mask pairs and 37,167 questions. Zero-shot, most dedicated models we tested fail to use the stated location, whereas a frontier LLM agent can, and training on LesionLoc-BodyCT partly closes this gap. LesionCompass' code and LesionLoc-BodyCT's data are publicly available at this https URL.",
+        "comment": "Pre-Print",
+        "abs": "https://arxiv.org/abs/2612.18862",
+        "pdf": "https://arxiv.org/pdf/2612.18862",
+        "listing_date": "2026-12-14",
+        "listing_type": "new"
+      }
+    }
+  ]
+}
