@@ -1,0 +1,823 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules_sha256": "6096f5f60b2d0c73221aaba0adf74bc516c57f1e9ba44bc314bf3db177af10c1",
+  "input_sha256": "15edb0dc301254a158891ac5f419d2b8d20094de89cbf80f37e98bccf977bfca",
+  "input_count": 155,
+  "kept_count": 133,
+  "excluded_count": 22,
+  "counts_by_reason": {
+    "medical_biological": 16,
+    "remote_sensing": 4,
+    "agriculture_ecology": 2
+  },
+  "kept_ids": [
+    "2612.37775",
+    "2612.37777",
+    "2612.37845",
+    "2612.37847",
+    "2612.37863",
+    "2612.37877",
+    "2612.37912",
+    "2612.37919",
+    "2612.37933",
+    "2612.37952",
+    "2612.37957",
+    "2612.37990",
+    "2612.38003",
+    "2612.38095",
+    "2612.38113",
+    "2612.38131",
+    "2612.38161",
+    "2612.38162",
+    "2612.38176",
+    "2612.38192",
+    "2612.38220",
+    "2612.38222",
+    "2612.38237",
+    "2612.38240",
+    "2612.38242",
+    "2612.38249",
+    "2612.38254",
+    "2612.38261",
+    "2612.38290",
+    "2612.38300",
+    "2612.38305",
+    "2612.38307",
+    "2612.38324",
+    "2612.38325",
+    "2612.38330",
+    "2612.38336",
+    "2612.38339",
+    "2612.38340",
+    "2612.38367",
+    "2612.38390",
+    "2612.38396",
+    "2612.38400",
+    "2612.38406",
+    "2612.38414",
+    "2612.38416",
+    "2612.38425",
+    "2612.38443",
+    "2612.38455",
+    "2612.38456",
+    "2612.38465",
+    "2612.38470",
+    "2612.38521",
+    "2612.38530",
+    "2612.38532",
+    "2612.38546",
+    "2612.38553",
+    "2612.38559",
+    "2612.38585",
+    "2612.38588",
+    "2612.38595",
+    "2612.38620",
+    "2612.38632",
+    "2612.38642",
+    "2612.38650",
+    "2612.38659",
+    "2612.38684",
+    "2612.38685",
+    "2612.38695",
+    "2612.38729",
+    "2612.38739",
+    "2612.38762",
+    "2612.38768",
+    "2612.38784",
+    "2612.38818",
+    "2612.38821",
+    "2612.38838",
+    "2612.38857",
+    "2612.38864",
+    "2612.38876",
+    "2612.38897",
+    "2612.38949",
+    "2612.38977",
+    "2612.38982",
+    "2612.39026",
+    "2612.39032",
+    "2612.39090",
+    "2612.39108",
+    "2612.39117",
+    "2612.39119",
+    "2612.39141",
+    "2612.39166",
+    "2612.39190",
+    "2612.39192",
+    "2612.39200",
+    "2612.39262",
+    "2612.39266",
+    "2612.39278",
+    "2612.39371",
+    "2612.39400",
+    "2612.39426",
+    "2612.39430",
+    "2612.39435",
+    "2612.39449",
+    "2612.39455",
+    "2612.39461",
+    "2612.39462",
+    "2612.39466",
+    "2612.39476",
+    "2612.39485",
+    "2612.39524",
+    "2612.39544",
+    "2612.39566",
+    "2612.39578",
+    "2612.39597",
+    "2612.39604",
+    "2612.39637",
+    "2612.39658",
+    "2612.39669",
+    "2612.39734",
+    "2612.39740",
+    "2612.39765",
+    "2608.12860",
+    "2609.18789",
+    "2612.37756",
+    "2612.37926",
+    "2612.38041",
+    "2612.38127",
+    "2612.38133",
+    "2612.38342",
+    "2612.38688",
+    "2612.39169",
+    "2612.39173",
+    "2612.39384"
+  ],
+  "excluded": [
+    {
+      "id": "2612.37928",
+      "title": "Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM?",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "microscopy",
+      "paper": {
+        "id": "2612.37928",
+        "title": "Do Foundation Encoders Reduce Annotation Needed for Organelle Segmentation in Volume EM?",
+        "authors": [
+          "Zewen Zhuo",
+          "Alejandra Sierra",
+          "Jussi Tohka"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Volume electron microscopy (vEM) resolves organelles across whole cells but requires extensive slice-level segmentation. Although foundation encoders may reduce annotation requirements, previous EM studies focused mainly on mitochondria, used either full annotations or untrained models with sparse prompts, and lacked comparisons with networks trained from scratch on identical data. We address these gaps by comparing the ViT-Large encoders of DINOv3, SAM and {\\mu}SAM, frozen or adapted with low-rank adaptation (LoRA), with nnU-Net trained from scratch for segmenting mitochondria, insulin granules and the Golgi apparatus in FIB-SEM volumes of pancreatic \\b{eta} cells. We trained all models without augmentation on the same 5%, 25% or 100% of the training slices. Mitochondria were segmented well with 5% of the slices, and the models differed mainly on the Golgi. Frozen encoders performed worse than nnU-Net at 5% and 25%. LoRA-adapted DINOv3 matched nnU-Net at 5% with much less variation across seeds, and at 25% it came close to nnU-Net trained on all slices. Code and all slice subsets will be available at this https URL upon acceptance.",
+        "comment": "5 pages, 2 figures, under review at ISBI 2027",
+        "abs": "https://arxiv.org/abs/2612.37928",
+        "pdf": "https://arxiv.org/pdf/2612.37928",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.37986",
+      "title": "Automatic Head-to-MRI Registration for TMS Neuronavigation from Multi-view RGB-D",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.37986",
+        "title": "Automatic Head-to-MRI Registration for TMS Neuronavigation from Multi-view RGB-D",
+        "authors": [
+          "Jiaming Zhang",
+          "Boxun Hu",
+          "Rishik Puli",
+          "Ping Lu",
+          "Yihao Liu",
+          "Mehran Armand",
+          "Amir Kheradmand"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Neuronavigation is an image-guided technique that uses three-dimensional anatomical information, typically derived from an individual's MRI, to localize brain regions and guide procedures with spatial precision. A critical step is co-registration, which aligns the individual's physical head with the MRI-derived anatomical model. In navigated and robotic transcranial magnetic stimulation (TMS), this process typically requires an operator to manually identify and digitize predefined anatomical landmarks and scalp surface points using a tracked stylus, a time-consuming procedure that can account for up to 30 % of the session. Here we propose an automated, contactless co-registration workflow based on multi-view RGB-D: calibrated cameras capture the head surface, detected facial landmarks provide initial alignment, and a robust multi-scale iterative closest point (ICP) algorithm registers the head surface to the MRI-derived skin mesh, without operator intervention or skin contact. Following registration, a tracked optical head marker helps to maintain the spatial alignment, as in conventional neuronavigation. Validation using a phantom mounted on a linear stage demonstrated displacement recovery accuracy within 1.7 mm and 1.2 degrees. In simulations, the mean TMS target localization error was 1.4 mm for the proposed method, compared with 2.4 mm for purely markerless tracking, increasing to 3.8 mm for the latter under partial head occlusion. These findings support the feasibility of automated, contactless MRI-to-head co-registration for improving the efficiency and accuracy of neuronavigated procedures.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.37986",
+        "pdf": "https://arxiv.org/pdf/2612.37986",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38098",
+      "title": "MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Whole-Slide",
+      "paper": {
+        "id": "2612.38098",
+        "title": "MIMIR: Self-Supervised Whole-Slide Image Registration in Foundation-Model Feature Space",
+        "authors": [
+          "Roman Kinakh",
+          "Irene Felipe",
+          "Francisco X. Real",
+          "Dariusz Lachowski",
+          "Arrate Muñoz-Barrutia"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "We present MIMIR (Multiple Instance Microscopy Image Registration), a deep learning method that registers whole-slide images in the feature space of a frozen pathology foundation model (UNI). Its clone-warp-re-embed (CWR) training recipe creates registration pairs with known deformations from single slides, so training needs no serial sections or landmark annotations. Trained on 843 hematoxylin and eosin slides, MIMIR lowers the mean target registration error on the Kartasalo prostate stack from 27.3 micrometers after affine pre-registration to 13.6 micrometers, and without its stack prior the accumulated error from 323 to 107 micrometers. Across three stacks, it changes the local tissue shape by only 2.2-3.7% per link, against 15.5-23.0% for VALIS, and folds no section. The stack prior lowers the prostate stack anisotropy from 1.57 to 1.16 and raises the accumulated error to 189 micrometers. Pairwise metrics favour VALIS, yet in the planes perpendicular to the sections it straightens oblique structures into columns, while MIMIR keeps them more coherent. MIMIR accounts for only 5 of the 89 minutes needed to reconstruct the 260-section prostate stack on one GPU. Image loading and feature extraction account for 62 minutes, a cost that can be partially shared with downstream tissue analysis tasks. Without training or checkpoint selection on the images from the Automatic Non-rigid Histological Image Registration (ANHIR) challenge, MIMIR improves 223 of 230 cross-stain pairs over pre-registration and lowers the median relative landmark error from 0.0032 to 0.0024, and a short fine-tune on public cross-stain sections lowers it to 0.0022.",
+        "comment": "10 pages, 5 figures, 6 tables. Code available at this https URL",
+        "abs": "https://arxiv.org/abs/2612.38098",
+        "pdf": "https://arxiv.org/pdf/2612.38098",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38173",
+      "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Lesions",
+      "paper": {
+        "id": "2612.38173",
+        "title": "AR-ReasonSeg: Reasoning over Anatomical Relations for Joint Segmentation of Lesions and Associated Structures",
+        "authors": [
+          "Ziqian Wang",
+          "Chaoqun Wang",
+          "Shiyu Deng",
+          "Zhen Deng"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Accurate radiological assessment requires understanding not only lesions but also their clinically associated anatomical structures. However, existing medical segmentation and grounding methods are insufficient in clinical scenarios that require explicit modeling of lesion-structure relations. To bridge this gap, we introduce Anatomical Relation-Constrained Lesion-Structure Segmentation (AR-LSS), a novel task that requires jointly identifying and segmenting a primary lesion and its associated structure while inferring their anatomical relation. To address this challenge, we propose AR-ReasonSeg, a unified framework for anatomically grounded lesion-structure segmentation. Specifically, it infers clinically coherent lesion-structure relations and generates target-specific spatial prompts, which a frozen promptable segmentation model subsequently converts into accurate masks. To optimize anatomical relation reasoning and target-specific spatial prompt generation, we introduce Anatomical Relation-Spatial Alignment GRPO (ARSA-GRPO), thereby enabling clinically coherent relation prediction and accurate dual-target localization. Specifically, ARSA-GRPO employs clinically graded relation rewards and spatial feedback over both targets, while a complementary difficulty-aware resampling strategy prioritizes challenging lesion-structure interactions to reduce bias toward easy cases and improve robustness on difficult cases. To support this task, we construct AR-LSS-9K, the first benchmark designed for AR-LSS, enabling training and evaluation of anatomical reasoning and dense segmentation. Extensive experiments demonstrate that AR-ReasonSeg consistently outperforms state-of-the-art medical reasoning and segmentation methods, establishing a strong benchmark for anatomically grounded medical image understanding. Code: this https URL",
+        "comment": "Accepted to AAAI 2027",
+        "abs": "https://arxiv.org/abs/2612.38173",
+        "pdf": "https://arxiv.org/pdf/2612.38173",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38309",
+      "title": "Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "surgical",
+      "paper": {
+        "id": "2612.38309",
+        "title": "Seeing through the instrument: Online reconstruction of occluded 3D surgical scenes via tracking-guided multimodal inpainting",
+        "authors": [
+          "Wenzhi Yao",
+          "Ziteng Liu",
+          "Chenghong Zhang",
+          "Dongdong He",
+          "Zhichen Liu",
+          "Wenpeng Gao",
+          "Yili Fu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Surgical instruments frequently obstruct the endoscopic field of view, impairing visualization and increasing procedural risk. Joint image and depth inpainting can support the reconstruction of occluded scenes, but existing methods often require substantial computation, large datasets, or per-scene retraining. We present a tracking-guided online framework for 3D surgical scene reconstruction that combines a multi-task network for depth estimation and instrument segmentation with parallel inpainting pathways. A segmentation-prior embedded motion tracking (SPMA) module accelerates tissue deformation tracking, improving processing speed by 14.7% over the baseline. Inter-frame motion information is exploited through a piecewise affine deformation model and Poisson fusion, without bidirectional optical flow estimation. Experiments on synthetic and real endoscopic datasets show that the framework runs at 15.58 frames per second and achieves competitive image and depth inpainting performance. The method enables occlusion-free 3D scene reconstruction without per-scene retraining, supporting online surgical visualization.",
+        "comment": "5 pages, 3 figures, 4 tables",
+        "abs": "https://arxiv.org/abs/2612.38309",
+        "pdf": "https://arxiv.org/pdf/2612.38309",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38404",
+      "title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "UAV Imagery",
+      "paper": {
+        "id": "2612.38404",
+        "title": "UAV-MapVQA: Evaluating Foundation Models on Instance-to-Entity Grounding Question Answering across UAV Imagery and Vector Maps",
+        "authors": [
+          "Zhiyun Deng",
+          "Shuo Xing",
+          "Austin Case",
+          "Sichang Su",
+          "Zeping Liu",
+          "Qian Cao",
+          "Yutian Pang",
+          "John-Paul Clarke",
+          "Zhengzhong Tu",
+          "Gengchen Mai",
+          "Luis Sentis"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.RO"
+        ],
+        "summary": "Current aerial perception benchmarks largely evaluate class-level recognition within the image plane, such as detection, counting, and scene understanding, but do not test whether models can ground visual instances to their corresponding real-world entities in a vector map. This capability is critical for UAV applications that rely on vector maps as compact, structured world knowledge for linking observations to semantics, attributes, and spatial context. We introduce UAV-MapVQA, the first benchmark for cross-view instance-level grounding and geospatial reasoning between UAV images and vector maps. The benchmark contains 336K multiple-choice QA pairs generated from 14,000 real-world UAV images collected across 3 countries (USA, China, and Germany) and more than 1,000 km of flights, using an automatic registration and formally verified QA generation pipeline with human validation. It spans eight tasks across four levels. Each question is provided with two alternative representations of the same vector map (a rendered raster map and a structured entity table), enabling controlled study of how map representation affects cross-view grounding and geospatial reasoning. Evaluating 15 foundation models, we find that no zero-shot model exceeds 50% overall accuracy, against 94.8% for humans. Supervised fine-tuning on UAV-MapVQA raises Qwen2.5-VL-32B from 23.0% to 57.2%, surpassing all zero-shot models, yet a large gap to humans remains, and aligning the map to the UAV heading shows that orientation errors propagate into downstream reasoning but explain only part of this gap. Fine-tuning also raises Gemma 3 27B accuracy from 26.9% to 50.8% on Visual and from 30.1% to 48.5% on Tabular. These findings expose major gaps in cross-view instance grounding and map-conditioned geospatial reasoning, establishing UAV-MapVQA as a new evaluation and training resource for map-aware multimodal intelligence.",
+        "comment": "Accepted for publication at the International Conference on Learning Representations (ICLR 2027)",
+        "abs": "https://arxiv.org/abs/2612.38404",
+        "pdf": "https://arxiv.org/pdf/2612.38404",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38426",
+      "title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+      "exclude": true,
+      "reason": "agriculture_ecology",
+      "label": "农牧业与生态专项应用",
+      "field": "title",
+      "matched_text": "Agricultural",
+      "paper": {
+        "id": "2612.38426",
+        "title": "FiT-QA: A Crop-Calendar Visual Question Answering Resource for Agricultural Document Understanding",
+        "authors": [
+          "Kosuke Takahashi",
+          "Hayato Aida",
+          "Kazuki Miyawaki",
+          "Sumire Nakagawa",
+          "Yasutomo Kimura",
+          "Kazuma Kadowaki",
+          "Akio Kobayashi",
+          "Masahiro Otomo",
+          "Junichi Ishihara",
+          "Kenta Baba"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.CL"
+        ],
+        "summary": "Crop calendars are central to agricultural planning, but they are difficult for visual document QA because tables, figures, notes, and time-dependent operations are densely combined on a page. We present FiT-QA (Figures and Tables Question Answering), an image-grounded visual question answering resource for crop calendars. FiT-QA is designed to make two aspects of agricultural document understanding explicit: localized reading and integrated reasoning. It contains (1) easy-QA, where automatically generated QA pairs are manually edited and verified to balance scale and quality, and (2) difficult-QA, where QA pairs are manually authored from scratch to require multi-region reasoning. The dataset includes 1,941 Japanese QA pairs over 655 page images from 609 crop-calendar documents, with evidence regions for each item. Human evaluation of three strong VLMs reveals a consistent difficulty gap: mean scores are 0.861-0.909 on easy-QA but only 0.388-0.629 on difficult-QA. Further analysis identifies temporal reasoning, larger evidence regions, and multi-step calculation as major bottlenecks. FiT-QA provides a practical resource for studying evidence selection and document-structured reasoning in agricultural visual document QA.",
+        "comment": "12 pages, 1 figure, 7 tables. Dataset: this https URL",
+        "abs": "https://arxiv.org/abs/2612.38426",
+        "pdf": "https://arxiv.org/pdf/2612.38426",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38550",
+      "title": "DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "lesion",
+      "paper": {
+        "id": "2612.38550",
+        "title": "DDPM Inpainting and Segmentation Filtering for 18F-FDG PET/CT Imaging",
+        "authors": [
+          "Arnaud Bougaham",
+          "Maxence Bomo",
+          "Tom Paunet",
+          "Sidi Ahmed Mahmoudi",
+          "Denis Mariano-Goulart",
+          "Florentin Kucharczak"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Objective: Evaluate a dual-output PET/CT pipeline for hypermetabolic lesion detection: a refined lesion mask plus a synthetic normal-reconstructed image, for practitioner-in-the-loop review. Methods: On an AutoPET IV challenge subset (144 patients diagnosed with lymphoma), we trained a U-Net to segment gold-standard lesions and a diffusion model to reconstruct them with its normal estimated version. At inference, a first pass segmentation (pass1) flags suspicious regions, a diffusion model inpaints them with a normal reconstruction, and a second pass (pass2) highlights differences of this reconstruction compared to pass1. Shared patch features (SSIM/PSNR/RMSE and the soft masks) then follow two independent rules: slice screening (flag a slice) and lesion cleaning (voxel mask refinement). On the test set, we report: (i) slice screening before/after filtering, (ii) lesion Dice on GT>0 for pass1 vs pass1 cleaned, (iii) a recall-matched pass1 baseline. Results: Slice-screening F1 rises from 0.547 to 0.571 and false-positive slices are reduced by 16.7% relative to unfiltered pass1, with recall falling from 0.908 to 0.870. For lesion capture, relative to the same permissive pass1, Dice falls from 0.930 to 0.899 while FP voxels drop by 62% and recall from 0.868 to 0.817. At matched recall, a single-threshold pass1 baseline reaches Dice 0.895 with fewer FP than the cleaned pipeline. Conclusions: The pipeline is a dual-output generator (filtered mask + normal reconstructed). It reduces FP compared to a very sensitive segmentation, but does not outperform a carefully chosen pass1 threshold at matched recall.",
+        "comment": "17 pages",
+        "abs": "https://arxiv.org/abs/2612.38550",
+        "pdf": "https://arxiv.org/pdf/2612.38550",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38628",
+      "title": "A Pruned Multi-Scale Large-Kernel CNN for Data-Limited Brain Tumor MRI Classification",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Tumor",
+      "paper": {
+        "id": "2612.38628",
+        "title": "A Pruned Multi-Scale Large-Kernel CNN for Data-Limited Brain Tumor MRI Classification",
+        "authors": [
+          "Do-Gyeom Kim",
+          "Sung Hoon Jung"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Medical image classification often requires capturing both fine-grained lesion characteristics and long-range contextual information from limited labeled data. However, conventional CNN architectures primarily expand the receptive field through deeper networks and repeated downsampling, which limits effective multi-scale context modeling while increasing model complexity and the risk of overfitting. To address these challenges, we propose PMSLK-Net, a shallow pruned multi-scale large-kernel CNN specifically designed for data-limited medical image classification. PMSLK-Net employs parallel $3\\times3$, $9\\times9$, and $15\\times15$ convolutional branches to capture complementary local-to-regional features at early high-resolution stages. To improve parameter efficiency and reduce overfitting, magnitude-based unstructured pruning is applied to the large-kernel branches, followed by retraining. Experimental results on the cleaned BRISC2025 brain tumor MRI dataset demonstrate that PMSLK-Net achieves the highest mean performance among the evaluated CNN, Transformer, and hybrid models trained from scratch, reaching $97.90 \\pm 0.22$% accuracy and $97.94 \\pm 0.25$% macro-F1 score. Ablation and reduced-data studies confirm that our multi-scale design and pruning strategy maintain robust performance even under severe data scarcity. Furthermore, consistent improvements on the independent PMRAM brain MRI dataset, the Barcelona peripheral blood cell (PBC) dataset, and ImageNet subsets (Imagenette-4 and Imagewoof-4) demonstrate that PMSLK-Net learns highly generalizable local-to-regional representations that easily transfer across diverse visual domains.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.38628",
+        "pdf": "https://arxiv.org/pdf/2612.38628",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38638",
+      "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Alzheimer",
+      "paper": {
+        "id": "2612.38638",
+        "title": "Tau2Braak: MRI-Free Tau-PET Braak Staging via Discrete Flow Matching for Alzheimer's Disease",
+        "authors": [
+          "Saurav Dosi",
+          "Wanbin Tan",
+          "Hassan Rivaz",
+          "Gloria Chiang",
+          "Amir H. Goldan"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "physics.med-ph"
+        ],
+        "summary": "Most positron emission tomography (PET) studies of Alzheimer's disease report amyloid positivity, whereas Tau-PET Braak staging shows how far neurofibrillary tangles have spread. Automated Braak staging needs a structural MRI, a second scan that adds cost and is often unavailable, or replaces the subject's anatomy with a population template. We hypothesize that Tau-PET alone suffices and present Tau2Braak, which stages a single [18F]MK-6240 Tau-PET scan from Braak 0 to VI, with three novel contributions: (1) MRI-Free Braak Staging, (2) Generative Anatomy with Rule Rollouts and (3) Labeled Synthetic Tau-PET Generation (SynTauGen). Discrete flow matching samples plausible Braak anatomies from PET alone, and one ordinal network averages its prediction over them. Reading the expert rule on every sample certifies the stage when these rule rollouts agree and flags the rest for MRI, and synthetic scans balance and expand the training set. Against expert labels for 167 scans from two sites, in 5-fold cross-validation, Tau2Braak reaches 84.9% 7-stage and 89.6% 4-class accuracy in seconds per scan, on par with the MRI approach. Without retraining, it reaches 77.1% and 80.5% on ADNI4 and 69.8% and 72.8% on NACC.",
+        "comment": "35 pages, including supplementary material",
+        "abs": "https://arxiv.org/abs/2612.38638",
+        "pdf": "https://arxiv.org/pdf/2612.38638",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38717",
+      "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.38717",
+        "title": "DCSTD: Degradation-Conditioned Scale-Transition Distillation for Remote Sensing Image Dehazing",
+        "authors": [
+          "Zitong Wang",
+          "Jiahui Li",
+          "Xiulai Li",
+          "Chengchao Wang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Remote sensing images acquired under hazy atmospheric conditions often exhibit reduced contrast, color distortion, and weakened spatial details. Compact dehazing networks are attractive for deployment, but their reduced capacity can limit the preservation of structural information. This paper presents Degradation-Conditioned Scale-Transition Distillation (DCSTD), a teacher-student framework for remote sensing image dehazing. A Res2Net-based teacher guides a lightweight encoder-decoder student through normalized transitions between adjacent feature scales. Specifically, each feature tensor is converted into a channel-aggregated activation-energy map, spatially standardized, and differenced from the upsampled map at the adjacent coarser scale. To improve robustness to varying haze strengths, a stochastic atmospheric-scattering-inspired generator creates multiple degraded views from the same clear training image, and a cross-view consistency objective regularizes the student's scale-transition descriptors. The student is jointly optimized using paired reconstruction, cross-scale transition distillation, and multi-degradation consistency losses. Experimental results on both DHID and LHID demonstrate encouraging performance.",
+        "comment": "Accepted at IAIC 2027",
+        "abs": "https://arxiv.org/abs/2612.38717",
+        "pdf": "https://arxiv.org/pdf/2612.38717",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38809",
+      "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Land Cover",
+      "paper": {
+        "id": "2612.38809",
+        "title": "GEOID-Land: a Pan-European Dataset and Benchmark for Season-Robust Land Cover Mapping",
+        "authors": [
+          "Luca Barco",
+          "Marco Galatola",
+          "Andrea Bragagnolo",
+          "Gaetano Chiriaco",
+          "Edoardo Arnaudo",
+          "Paolo Garza"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Deep learning models have recently enabled the on-demand generation of land cover and land use maps: given any area and date, a map can be produced on the fly rather than waiting for a periodic product. This flexibility exposes a key weakness: requests may occur at any time of the year, not just during the season the model was trained on. For this reason, land cover mapping from satellite imagery must account for seasonal shifts: land cover appearance changes with phenology, and models trained on one season generalize poorly to others. We study this gap by introducing GEOID-LAND, a Sentinel-2 dataset covering 749 European cities across diverse climatic zones, with up to four cloudless seasonal mosaics paired over the same areas, and dense 10-class labels. With three segmentation architectures, we show that single-season training degrades sharply across seasons. We then compare alternative strategies that exploit seasonal information at different stages: (i) random season selection during training, (ii) multi-temporal fusion at the input, feature, or logit level, (iii) dense seasonal contrastive loss, and (iv) seasonal test-time augmentation that sums the per-season logits. Surprisingly, the simplest strategy (random season selection during training) already closes most of the gap. Specifically, one random season sample per area is a strong augmentation that recovers most of the loss within the same training budget and, for the larger backbones, matches the performance of the four season-specific models. Explicit integration of season information into models adds little beyond the random-season-selection training strategy.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.38809",
+        "pdf": "https://arxiv.org/pdf/2612.38809",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38891",
+      "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.38891",
+        "title": "Mitigating Dimensional Bottlenecks in Hybrid Quantum Vision Transformers for Medical Image Classification",
+        "authors": [
+          "Carlos Ribes-García",
+          "Yolanda Vives-Gilabert",
+          "José-David Martín-Guerrero"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "quant-ph"
+        ],
+        "summary": "Integrating Variational Quantum Circuits (VQCs) into classical neural networks offers theoretical expressivity advantages but is severely constrained by the dimensional bottlenecks of noisy intermediate-scale quantum (NISQ) devices. Scaling qubits to match standard Transformer embedding dimensions creates intractable computational overhead. In this paper, we systematically evaluate VQC substitutions for standard linear layers within a Vision Transformer (ViT) backbone on three MedMNIST benchmarks (Derma, Breast and Tissue), comparing every hybrid configuration with a classical counterpart of the same architecture over 30 independent runs. We further evaluate two structural modifications for managing the dimensional bottleneck: (1) attention-based filtering of non-salient patches, and (2) a Q-Stride architecture that processes the slices of a widened bottleneck with a shared shallow VQC. Under these matched conditions, shallow VQCs match the classical layer in almost every configuration and never significantly exceed it; however, circuits without trainable parameters perform almost as well, and entangling layers bring no measurable benefit, indicating that the classical projections around the circuit carry most of the learning. Attention filtering halves the number of tokens, and of circuit evaluations, at no measurable cost on two of the three datasets and costs about 0.3 AUC points on the third (Tissue). Q-Stride improves the AUC on TissueMNIST, but the classical counterpart improves comparably, so the gain stems from the widened classical projection rather than from the quantum layer. These results support shallow VQCs as drop-in replacements for classical layers under NISQ constraints, while showing that, at the scales studied, the benefits of both modifications are classical.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.38891",
+        "pdf": "https://arxiv.org/pdf/2612.38891",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38935",
+      "title": "Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Echocardiography",
+      "paper": {
+        "id": "2612.38935",
+        "title": "Multi-Scale Spatio-Temporal Alignment-Enhanced Mamba for End-diastolic and End-systolic Frame Detection in Echocardiography",
+        "authors": [
+          "Kangyang Cao",
+          "Rebecca Sin Tung Li",
+          "Kang Zhou",
+          "Yuhao Huang",
+          "Xue Li",
+          "Randolph Hung Leung Wong",
+          "Alex Pui Wai Lee",
+          "Kevin Kei Ching Hung",
+          "Ling Yan Leung",
+          "Colin A Graham",
+          "Hongbin Liu",
+          "Gaofeng Meng"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Clinical echocardiogram analysis relies on accurate identification of end-diastolic (ED) and end-systolic (ES) frames. Existing end-to-end ED/ES detection methods mainly focus on temporal modeling for sequence-level representations, but largely overlook multi-scale spatial cues, thereby limiting the effective exploitation of spatio-temporal information and overall performance. In this paper, we propose a Multi-scale Spatio-Temporal Alignment-enhanced Mamba (MSTA-Mamba) framework for ED detection in parasternal long-axis (PLAX) and ED/ES detection in apical 4-chamber (A4C) videos. Based on a MambaVision backbone, our MSTA-Mamba can naturally capture long-term temporal dependencies. We then design a Temporal Context Mixer (TCM) to model short-term motion patterns, while multi-scale spatial features are extracted from different stages of the backbone. A Spatio-Temporal Alignment (STA) module is further introduced to align temporal information across spatial scales. Finally, a Key Cycle Constraint Loss (KCCL) is proposed to enhance cardiac periodicity learning. Extensive experiments on two large datasets, including the in-house Point-of-Care Ultrasound (POCUS) and public EchoNet-Dynamic, demonstrate that MSTA-Mamba achieves superior performance over existing state-of-the-art methods. Compared with the strongest competing methods, MSTA-Mamba reduces ED localization MAE from 2.272 to 1.267 frames on POCUS, from 2.072 to 1.868 frames on EchoNet-Dynamic, and reduces EchoNet-Dynamic ES MAE from 2.348 to 2.036 frames. The code is publicly available at this https URL.",
+        "comment": "7 pages, 3 figures. Accepted at the 2026 IEEE International Conference on Bioinformatics and Biomedicine (BIBM 2026)",
+        "abs": "https://arxiv.org/abs/2612.38935",
+        "pdf": "https://arxiv.org/pdf/2612.38935",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38970",
+      "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+      "exclude": true,
+      "reason": "agriculture_ecology",
+      "label": "农牧业与生态专项应用",
+      "field": "abstract_intro",
+      "matched_text": "plant disease",
+      "paper": {
+        "id": "2612.38970",
+        "title": "Diffusion-Based Data Augmentation for Grapevine Disease Classification via Three-Level Token Conditioning",
+        "authors": [
+          "Ruben Pascual",
+          "Inés Hernández",
+          "Salvador Gutiérrez",
+          "Javier Tardaguila",
+          "Pedro Melo-Pinto",
+          "Daniel Paternain",
+          "Mikel Galar"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Limited access to annotated field images constrains deep learning for plant disease classification. Diffusion models offer a promising approach to expanding training datasets, but pretrained models may struggle to reproduce specialized disease symptoms without domain-specific adaptation. In this work, we propose DB3T, a three-level multi-token fine-tuning strategy for diffusion-based data augmentation in grapevine disease classification. The strategy assigns separate conditioning tokens to shared grapevine leaf characteristics, health conditions, and instance-specific morphology. This design learns all target classes within a single diffusion model and supports class-conditioned generation with diverse leaf appearances. We evaluate DB3T against single-token and two-level diffusion fine-tuning strategies, classical augmentation methods, GAN-based generation, and the diffusion-based dataset generation method DataDream, using convolutional and transformer-based classifiers at three input resolutions. Experiments cover healthy leaves and leaves affected by downy mildew or spider mite, with evaluation restricted to held-out leaf crops extracted from field-acquired canopy images. Training exclusively on synthetic images yields lower balanced accuracy than training on real images, whereas adding DB3T-generated samples to the real training set at a 1:1 ratio improves balanced accuracy with both classifiers (by 0.020 to 0.034 with ResNet-18 and by 0.009 to 0.011 with ViT-Tiny) and at all evaluated resolutions, outperforming all other evaluated augmentation methods. These results support the jointly trained three-level conditioning as an effective approach to generating complementary training data for grapevine disease classification.",
+        "comment": "21 pages, 6 figures, 6 tables. Submitted to Computers and Electronics in Agriculture",
+        "abs": "https://arxiv.org/abs/2612.38970",
+        "pdf": "https://arxiv.org/pdf/2612.38970",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39023",
+      "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Pathology",
+      "paper": {
+        "id": "2612.39023",
+        "title": "Radiology-Pathology Fusion for Multi-Task Glioma Characterization",
+        "authors": [
+          "Bokai Zhao",
+          "Yiyang Zhang",
+          "Zihao Yin",
+          "Ming Song",
+          "Zhenyu Zhang",
+          "Tianzi Jiang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Magnetic resonance imaging (MRI) and histopathology capture different features of gliomas. We investigated whether combining them improves prediction of molecular status and survival. We developed RPG to predict isocitrate dehydrogenase (IDH) mutation status, 1p/19q codeletion in patients with an IDH mutation, and overall survival (OS). A cross-scale adapter combines patch morphology with surrounding tissue structure. Each endpoint has a learned query that pools features from whole-slide images and four MRI sequences. We evaluated RPG in 1,848 patients using five-fold cross-validation with two random seeds in one development cohort and testing in three held-out cohorts. RPG had the highest mean score among four fusion methods for each endpoint in all four cohorts. In the External-1 cohort, the mean area under the precision-recall curve (PR-AUC) was 0.8587 for IDH and 0.7858 for 1p/19q. Harrell's C-index for OS averaged 0.6731. With paired inputs, joint training yielded higher mean scores than single-task training for all three endpoints in every cohort. Under joint training, the bimodal model achieved higher mean IDH PR-AUC than either unimodal model in all four cohorts.",
+        "comment": "9 pages, 1 figure, 2 tables",
+        "abs": "https://arxiv.org/abs/2612.39023",
+        "pdf": "https://arxiv.org/pdf/2612.39023",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39051",
+      "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "EEG",
+      "paper": {
+        "id": "2612.39051",
+        "title": "Rethinking EEG-to-Image Decoding: From Fine-Grained Temporal Encoding to Hierarchy-Consistent Design",
+        "authors": [
+          "Yuchen Wang",
+          "Yu Guo",
+          "Haonan Wang",
+          "Jingyu Lu",
+          "Xiaomeng Li"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Existing EEG-to-image methods commonly use specialized encoders, cross-modal alignment, and generative decoders, but it remains unclear what each stage actually requires or whether added model complexity helps. In this work, we systematically revisit each stage of this common pipeline and introduce TRACE (Temporal Resolution-Aware Complementary EEG Decoding) based on our analysis. At the encoder level, controlled comparisons reveal a counterintuitive trend where a minimal MLP outperforms Transformer-based and large pretrained baselines; our further analysis shows that decoding performance depends strongly on fine-grained temporal encoding, whereas increasing encoder capacity provides no systematic benefit. At the alignment and decoder levels, our analysis identifies unclear separation of level-specific evidence and hierarchical conditioning mismatches. We therefore propose Complementary Dual-Subspace Alignment to organize high-level and low-level visual cues into complementary subspaces, alongside Hierarchy-Consistent Injection to route them through a coarse-to-fine visual autoregressive (VAR) generator. On THINGS-EEG, TRACE achieves state-of-the-art retrieval and reconstruction performance. Averaged across ten subjects, it achieves the highest Top-1/Top-5 retrieval accuracy (77.5%/96.2%) and improves six of seven reconstruction metrics over prior methods. Code is available at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.39051",
+        "pdf": "https://arxiv.org/pdf/2612.39051",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39196",
+      "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Biomedical",
+      "paper": {
+        "id": "2612.39196",
+        "title": "ConWise-FT: Fine-Tuning and Blending the Image Projector for Few-Shot Biomedical VLM Adaptation",
+        "authors": [
+          "Alper Bahcekapili",
+          "Emre Akbas"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Recent methods for few-shot adaptation of biomedical vision-language models (VLMs) add prompts, prototype learners or adapters to the model. These additions complicate training and, in some methods, inference as well, often unnecessarily. We propose ConWise-FT, a new few-shot adaptation method that fine-tunes only the image projection layer of BiomedCLIP and adds no new parameters. It keeps the image encoder and the full text pipeline frozen and updates the image projection layer with a cross-entropy loss and a supervised contrastive term. Selecting hyperparameters on just a few validation examples is unreliable, and some few-shot methods avoid validation altogether. Since training is lightweight (fine-tuning only one layer, the projector, on cached features), ConWise-FT instead trains projectors for all configurations of a fixed hyperparameter grid in one batched run. Then, it blends each trained projector back towards the pre-trained weights with a mixing weight chosen on validation, and averages the blends into a single projector. Once the features are cached, the whole procedure takes a median of under two minutes on one GPU. The VLM's inference path is kept intact, so inference costs the same as zero-shot BiomedCLIP. On the 11-dataset BiomedCoOp benchmark and among methods that keep BiomedCLIP's inference path, including BiomedCoOp, CLIP-SVD and ProLIP, ConWise-FT has the highest average accuracy at every shot count when compared on the same datasets (67.70% on average over 1 to 16 shots, against 64.17% for BiomedCoOp). It also has the highest average accuracy on unseen target datasets (domain generalization) among the compared methods, and a higher base-to-novel harmonic mean than BiomedCoOp at some cost in novel-class accuracy. Code is publicly available at this https URL",
+        "comment": "19 pages, 1 figure, 11 tables. Submitted to MIDL 2027. Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.39196",
+        "pdf": "https://arxiv.org/pdf/2612.39196",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39286",
+      "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Polyp",
+      "paper": {
+        "id": "2612.39286",
+        "title": "Motion-Equivariant Pseudo-Video Augmentation: Video-Style Generalization from a Single Static Polyp Dataset",
+        "authors": [
+          "Zhuoyu Wu",
+          "Wenhui Ou",
+          "Qinchen Wu",
+          "Mingze Sun",
+          "Pei-Sze Tan",
+          "Wenqi Fang",
+          "Raphaël C.-W. Phan"
+        ],
+        "categories": [
+          "cs.CV",
+          "eess.IV"
+        ],
+        "summary": "Endoscopic polyp segmentation models are commonly trained as still-image segmenters, yet their clinical deployment faces video-style failures caused by camera displacement, motion blur, transient defocus, and quality fluctuation. Static augmentation can diversify appearances, but it still treats each manual mask as an isolated supervision event. We propose MEPVA, a motion-cued pseudo-video augmentation framework that turns one static image-mask pair into a short mask-consistent episode with controlled inter-frame displacement and motion-coupled degradation. Because the dominant displacement is known from the generator, the model can be trained with an explicit mask-propagation objective rather than relying on noisy estimated flow or real video annotation. The learned model remains an ordinary single-frame segmenter at test time, adding no parameters, temporal memory, optical-flow module, or multi-frame inference cost. Trained only on Kvasir-SEG and evaluated zero-shot on external polyp benchmarks, MEPVA improves degraded-set Dice from 0.652 with AugMix to 0.725 under three-seed SegFormer-B0 experiments, with consistent gains across multiple backbones. Under data scarcity, MEPVA remains effective with only 12.5% of the training images, supporting the view that pseudo-video episodes amortize scarce static annotations into richer motion-structured supervision. Ablations show that episode generation is the main source of robustness, while correct displacement cues provide targeted benefit on video-derived evaluation and expose a trade-off between context invariance and temporal consistency in augmentation design. Code is available at this https URL",
+        "comment": "Accepted at BMVC 2026. Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.39286",
+        "pdf": "https://arxiv.org/pdf/2612.39286",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39464",
+      "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.39464",
+        "title": "SegScale: Exploring Scaling Laws for Generalizable Medical Image Segmentation",
+        "authors": [
+          "Sicheng Yang",
+          "Hongqiu Wang",
+          "Haipeng Zhou",
+          "Fei Song",
+          "Jiashu Xu",
+          "Rui Tang",
+          "Long Bai",
+          "Guang Yang",
+          "Nassir Navab",
+          "Yike Guo",
+          "Lei Zhu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Medical image segmentation involves outlining structures across diverse imaging modalities and organs. Existing approaches often rely on task-specific networks or dedicated mask decoders to predict whether each pixel belongs to the target. We found that tracing a boundary one point at a time naturally aligns with the autoregressive generation of large language models. We developed SegScale, a vision-language model that takes an image and a text prompt as input and generates the target's boundary coordinates directly as text. Training and evaluation spanned 270 datasets across 12 imaging modalities. During the training stage, we used 3.62 million images with 16.15 million annotations drawn from 246 datasets after filtering and deduplication. We tested SegScale on 774,619 image-target pairs from 34 public subsets, 77 internal subsets and 24 external datasets. Our results suggest that larger models and more training data improve segmentation performance. We improved mask overlap through reinforcement learning and visualised how the model's attention shifted as it traced each boundary. SegScale demonstrated strong segmentation performance across all three benchmarks. By framing segmentation as next-token prediction, SegScale offers a simple and effective way to make segmentation a native capability of vision-language models, enabling it to benefit directly from advances in training, post-training and inference within the rapidly evolving large language model ecosystem.",
+        "comment": "GitHub: this https URL ; Hugging Face: this https URL",
+        "abs": "https://arxiv.org/abs/2612.39464",
+        "pdf": "https://arxiv.org/pdf/2612.39464",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.39584",
+      "title": "When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Lesion",
+      "paper": {
+        "id": "2612.39584",
+        "title": "When the Data Pipeline Decides the Architecture: A Controlled Study of Mask Conditioning for Dermoscopic Lesion Classification",
+        "authors": [
+          "Anastasia Agafina",
+          "Dmitry Ryabtsev",
+          "Hadi Saleh",
+          "Kamilla Gazizullina"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Segmentation-then-classification is a common medical-imaging pipeline, justified in dermoscopy by a documented failure mode: classifiers latch onto background skin, rulers and ink marks instead of the lesion. A predicted mask should suppress those cues, yet the evidence is thin: few mechanisms, single runs, in-distribution data only. We compare twelve ResNet50 configurations: an image-only baseline, nine mask-conditioning mechanisms, and two pre-specified controls (a mask-free attention module, and a variant using the mask only inside augmentation), under two training-corpus configurations, three seeds, one internal and two external test sets, with paired lesion-level bootstrap CIs. Four results follow. First, on a homogeneous corpus, mask conditioning yields no reliable in-distribution gain, and mechanisms that erase image content cost up to 9.0 out-of-distribution AUROC. Second, the mask-free control outperforms the image-only baseline externally with single-source training data (+2.77, 95% CI [+0.99, +4.70]) and underperforms it with externally balanced data (-5.01, [-7.90, -2.42]): the sign of an architectural effect is set by a data-collection decision. Third, that balancing practice, a standard remedy for class imbalance, is invisible internally (-1.08, [-2.52, +0.30]) but costs 17.7 AUROC points externally and raises expected calibration error from 5.8 to 71.8, so any validation-chosen threshold is unusable. Fourth, the best out-of-distribution configurations are not the ones validation selects, and the mechanism it selects is significantly worse than a plain baseline externally; under honest selection, no mask-conditioning gain remains. We report all comparisons performed, distinguish pre-specified contrasts from post-hoc observations, and release the per-image predictions.",
+        "comment": "19 pages, 9 tables, 3 figures",
+        "abs": "https://arxiv.org/abs/2612.39584",
+        "pdf": "https://arxiv.org/pdf/2612.39584",
+        "listing_date": "2026-12-24",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.38689",
+      "title": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Aerial Image",
+      "paper": {
+        "id": "2612.38689",
+        "title": "IC$^2$: Imagine-Compare-Correct Planning with World Models for Aerial Image-Goal Navigation",
+        "authors": [
+          "Hong Hong",
+          "Feiyu Liao",
+          "Haitao Wang",
+          "Guowei Zou",
+          "Yukun Qian",
+          "Hejun Wu"
+        ],
+        "categories": [
+          "cs.RO",
+          "cs.CV"
+        ],
+        "summary": "Aerial image-goal navigation requires a drone to fly to the location where a single goal image was taken. Existing world-model-based methods imagine the future views of many candidate trajectories, score each one against the goal image, and select the best. However, this score compresses the visual discrepancy between the imagined view and the goal image into a scalar, discarding the direction in which the trajectory should be corrected. As a result, these methods must evaluate many candidates to compensate, which leads to heavy computation and high planning latency. To address this limitation, we propose Imagine-Compare-Correct (IC$^2$), which reformulates trajectory planning as discrepancy-guided trajectory correction. Specifically, IC$^2$ imagines a trajectory's endpoint view with a frozen world model, and a lightweight comparator predicts a position and heading correction from its discrepancy with the goal image. This lets IC$^2$ directly use the directional information in the visual discrepancy to correct the trajectory, with very few world-model rollouts. Extensive offline and closed-loop simulation experiments show that IC$^2$ outperforms state-of-the-art methods, improving navigation performance substantially while using more than an order of magnitude fewer world-model rollouts.",
+        "comment": "19 pages. Project page: this https URL Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.38689",
+        "pdf": "https://arxiv.org/pdf/2612.38689",
+        "listing_date": "2026-12-24",
+        "listing_type": "cross_list"
+      }
+    }
+  ]
+}
