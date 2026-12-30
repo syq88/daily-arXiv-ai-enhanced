@@ -1,0 +1,871 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules_sha256": "6096f5f60b2d0c73221aaba0adf74bc516c57f1e9ba44bc314bf3db177af10c1",
+  "input_sha256": "a999a489adcb37bb904725cc21e7d25a86b894fcabb70a0def75b2ee83d6dbef",
+  "input_count": 146,
+  "kept_count": 124,
+  "excluded_count": 22,
+  "counts_by_reason": {
+    "medical_biological": 17,
+    "remote_sensing": 5
+  },
+  "kept_ids": [
+    "2612.45407",
+    "2612.45408",
+    "2612.45409",
+    "2612.45434",
+    "2612.45443",
+    "2612.45445",
+    "2612.45446",
+    "2612.45474",
+    "2612.45514",
+    "2612.45547",
+    "2612.45554",
+    "2612.45600",
+    "2612.45615",
+    "2612.45643",
+    "2612.45651",
+    "2612.45674",
+    "2612.45724",
+    "2612.45726",
+    "2612.45727",
+    "2612.45739",
+    "2612.45777",
+    "2612.45778",
+    "2612.45790",
+    "2612.45811",
+    "2612.45812",
+    "2612.45857",
+    "2612.45889",
+    "2612.45903",
+    "2612.45904",
+    "2612.45908",
+    "2612.45950",
+    "2612.45961",
+    "2612.45964",
+    "2612.46015",
+    "2612.46016",
+    "2612.46017",
+    "2612.46035",
+    "2612.46036",
+    "2612.46054",
+    "2612.46056",
+    "2612.46088",
+    "2612.46095",
+    "2612.46100",
+    "2612.46109",
+    "2612.46113",
+    "2612.46116",
+    "2612.46121",
+    "2612.46125",
+    "2612.46135",
+    "2612.46136",
+    "2612.46153",
+    "2612.46155",
+    "2612.46165",
+    "2612.46169",
+    "2612.46177",
+    "2612.46178",
+    "2612.46183",
+    "2612.46189",
+    "2612.46193",
+    "2612.46195",
+    "2612.46198",
+    "2612.46199",
+    "2612.46206",
+    "2612.46215",
+    "2612.46247",
+    "2612.46255",
+    "2612.46257",
+    "2612.46295",
+    "2612.46358",
+    "2612.46362",
+    "2612.46383",
+    "2612.46412",
+    "2612.46415",
+    "2612.46430",
+    "2612.46439",
+    "2612.46445",
+    "2612.46454",
+    "2612.46459",
+    "2612.46473",
+    "2612.46507",
+    "2612.46525",
+    "2612.46534",
+    "2612.46537",
+    "2612.46540",
+    "2612.46568",
+    "2612.46632",
+    "2612.46634",
+    "2612.46644",
+    "2612.46668",
+    "2612.46725",
+    "2612.46727",
+    "2612.46762",
+    "2612.46793",
+    "2612.46810",
+    "2612.46814",
+    "2612.46834",
+    "2612.46853",
+    "2612.46857",
+    "2612.46912",
+    "2612.46920",
+    "2612.46935",
+    "2612.46951",
+    "2612.46967",
+    "2612.46980",
+    "2612.46987",
+    "2612.46997",
+    "2612.47005",
+    "2612.47016",
+    "2612.47022",
+    "2612.47029",
+    "2612.47094",
+    "2612.47118",
+    "2612.47123",
+    "2612.47136",
+    "2612.47186",
+    "2612.47188",
+    "2612.47191",
+    "2612.45884",
+    "2612.46003",
+    "2612.46086",
+    "2612.46275",
+    "2612.46521",
+    "2612.46574",
+    "2612.46665"
+  ],
+  "excluded": [
+    {
+      "id": "2612.45441",
+      "title": "SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.45441",
+        "title": "SurgFlow: Discrete-Continuous Flow Matching for Plausible Surgical Scene Graphs",
+        "authors": [
+          "Pietro Palombini",
+          "Azade Farshad",
+          "Nassir Navab",
+          "Yousef Yeganeh"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Surgical scene graphs pair categorical semantics with continuous spatial layout, yet the distribution over scenes has not been modeled, so no prior exists to sample, complete, or query. We introduce SurgFlow, a hybrid flow matching framework that natively generates semantics and geometry. Node and edge labels evolve under continuous-time Markov chains, bounding boxes follow optimal-transport paths from noise, and a joint graph transformer captures their dependencies. Giving each modality its own noising time replaces the probability path with a probability surface over the unit square. We prove that the resulting sampler transports noise to data along any monotone clock across this surface, so conditioning and scoring reduce to inference-time clock choices. This yields exact population-level conditional samplers in both directions and, via a masked source, a scene-graph pseudo-likelihood. On Endoscapes-SG201, SurgFlow attains the best value on nine of eleven generation metrics (second on the other two), and the learned prior supplies synthetic graphs that improve relation prediction, separates corrupted from valid-but-unseen scenes, and ranks vision--language model predictions without reference annotations.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.45441",
+        "pdf": "https://arxiv.org/pdf/2612.45441",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45585",
+      "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "Biomedical",
+      "paper": {
+        "id": "2612.45585",
+        "title": "From Segmentation to Downstream Tasks: Agentic 3D Segmentation, Refinement, and Application in 3D Slicer",
+        "authors": [
+          "Letian Ai",
+          "Aravindan Kolandaivelu",
+          "Junichi Tokuda",
+          "Yue Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Biomedical imaging tasks, ranging from anatomical modeling to surgical planning, often require accurate 3D segmentations tailored to their specific objectives. Existing segmentation agents primarily focus on mask generation and provide limited support for combining task-specific refinement with downstream operations. We present SlicerAgentKit, an open-source toolkit that enables large language model (LLM) agents to perform 3D segmentation, refinement, and downstream tasks within a unified workflow. We develop four complementary tools for generating initial segmentations from free-text requests, removing disconnected artifacts, trimming unwanted regions, and recovering missing anatomy. The framework connects external LLM agents to 3D Slicer through an extensible interface, allowing users to combine these tools with existing imaging functions in reusable workflows. On Pediatric-CT-SEG, island removal followed by filling increased mean Dice from 76.18 to 78.59. Under simulated user input, refinement improved the mean Dice across all five evaluation datasets, with the largest relative gain of 15.43% on AortaSeg24. The framework was evaluated through four workflows involving cardiac modeling, lung tumor assessment, catheter navigation simulation, and liver resection planning. Distinct LLM agent frameworks executed the workflow, with all 80 runs satisfying predefined task-specific criteria. The four agentic tools supported task-specific segmentation and refinement across datasets, and different agent frameworks successfully completed representative biomedical imaging tasks. SlicerAgentKit bridges the gap between automated segmentation and downstream biomedical imaging applications, enabling LLM agents to orchestrate segmentation, refinement, and task-specific operations within a unified imaging environment. The source code is available at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.45585",
+        "pdf": "https://arxiv.org/pdf/2612.45585",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45707",
+      "title": "MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "echocardiography",
+      "paper": {
+        "id": "2612.45707",
+        "title": "MVAA: A Global Benchmark for Mitral Valve Segmentation Across Multi-modality Cardiac Imaging",
+        "authors": [
+          "Jieyun Bai",
+          "Jiake Li",
+          "Qinyuan Zeng",
+          "Bo Deng",
+          "Rodrigo Medell\\'ın-Robles",
+          "Chingyi Ho",
+          "Mohamed Hammad",
+          "Yashu Liu",
+          "Han Wu",
+          "Dinggang Shen",
+          "Jie Xu",
+          "Bowen Guo",
+          "Yi Guo",
+          "Yuanyuan Wang",
+          "Zeju Li",
+          "Matej Gazda",
+          "David Paik",
+          "Zhuohang Li",
+          "Hongshun Ling",
+          "Harshit Agrawal",
+          "Yue Qi",
+          "Xin Yang",
+          "Asuka Shin",
+          "Kazuyuki Inoue",
+          "Sida Chen",
+          "Bo Du",
+          "Hui Xu",
+          "Yue Zhao",
+          "Eirik Fagerbakke",
+          "Arian Ranjbar",
+          "Junxiao Chen",
+          "Sanket Kachole",
+          "Spyridon Bakas",
+          "Zi Yang",
+          "Yu Fu",
+          "Sidratul Montaha",
+          "Nilanjan Ray",
+          "Xinyu Yang",
+          "Shunsuke Kikuchi",
+          "Han Xu",
+          "Roland Eils",
+          "Xihe Qiu",
+          "Yingfa Li",
+          "Yu Gu",
+          "Julia Mellert",
+          "Anja Hennemuth",
+          "Jiansong Zhang",
+          "Linlin Shen",
+          "Durgesh Kumar Singh",
+          "Anne Schistad Solberg",
+          "Donglin Yang",
+          "Wei Hu",
+          "Hang Yang",
+          "Daoming Lyu",
+          "Meijing Li",
+          "Runnan He",
+          "Xiuyun Liu",
+          "Abdul Qayyum",
+          "Steven A. Niederer",
+          "Sihan Chen",
+          "Jianning Chi",
+          "Taiping Qu",
+          "Hongkai Zhang",
+          "Xiaowei Xu",
+          "Fangyijie Wang",
+          "Kathleen Curran",
+          "Hua Lu",
+          "Shengjie Liao",
+          "Yufei Zhan",
+          "Yu Zhang",
+          "Mohammad Yaqub",
+          "Karim Lekadir",
+          "Henggui Zhang",
+          "Guang Yang",
+          "Jichao Zhao",
+          "Xiaoshen Zhang",
+          "Shuo Li"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Accurate mitral valve (MV) segmentation is essential for quantitative anatomical assessment, patient-specific intervention planning, and intraoperative guidance. However, existing benchmarks predominantly focus on individual imaging modalities. We introduce the Mitral Valve Anatomy Analysis (MVAA) benchmark, a multimodal challenge covering cardiac computed tomography (CT), three-dimensional transesophageal echocardiography (3D TEE), and intraoperative surgical videos. The benchmark comprises 1,167 CT volumes (127 labelled), 175 labelled 3D TEE volumes, and 1,690 surgical video frames from 102 patients (311 labelled). A total of 171 participants from 56 teams registered for the challenge, with 35 teams completing the final evaluation. We systematically analyse the ten highest-ranked solutions through quantitative and qualitative evaluation, methodological comparison, and ranking sensitivity analysis. nnU-Net-based frameworks predominated in volumetric segmentation, whereas pretrained visual encoders, particularly DINO- and SAM-based models, were frequently adopted for surgical video analysis. Unlabelled data were extensively exploited in CT and surgical video tasks through self-supervised and semi-supervised learning strategies. The highest mean Dice similarity coefficients (DSCs) reached 0.8536, 0.9464, and 0.8546 for CT, 3D TEE, and surgical video, respectively. The overall winning team ranked first in 82.84% of 5,151 metric-weighting configurations, indicating substantial ranking stability under alternative evaluation schemes. MVAA provides a reproducible benchmark and systematic methodological insights into modality-specific segmentation strategies and annotation-efficient learning.",
+        "comment": "34 pages, 5 figures, 11 tables",
+        "abs": "https://arxiv.org/abs/2612.45707",
+        "pdf": "https://arxiv.org/pdf/2612.45707",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45735",
+      "title": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "dermatological",
+      "paper": {
+        "id": "2612.45735",
+        "title": "Rethinking Data, Annotation, and Targets in Deep Learning for Skin Image Analysis",
+        "authors": [
+          "Kumar Abhishek"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Deep learning for dermatological image analysis now rivals expert accuracy on standard benchmarks. That progress, however, rests on simplifying assumptions that ease benchmarking but diverge from the conditions of clinical practice. My doctoral research revisits one at each stage of the skin-lesion pipeline: that the standard training recipe suits scarce, imbalanced, and imperfectly labeled data; that a lesion has a single correct segmentation; and that the diagnosis is the only output worth predicting. On training, I introduce a Matthews correlation coefficient segmentation loss for severe class imbalance; $\\zeta$-mixup, a manifold-preserving generalization of mixup; and a quality-guided semi-supervised framework that grounds pseudolabel reliability in predicted segmentation quality rather than model confidence. On annotation, I discover plausible, diverse segmentation \"styles\" without annotator correspondence, and show that inter-annotator agreement is associated with malignancy, is predictable from the image alone, and, used as a \"soft\" clinical feature, improves diagnostic accuracy. On the target, I predict clinical management directly rather than inferring it from diagnosis, and recover lesion elevation, a property clinicians assess by palpation, from 2D images. Alongside these methods I release corrected benchmarks and the largest public multi-annotator skin lesion segmentation dataset. Together, this work treats data quality, annotator disagreement, and the choice of prediction target as design decisions rather than defaults, and provides the public resources needed to study them.",
+        "comment": "Published at the Medical Image Computing and Computer Assisted Intervention (MICCAI) 2026 Doctoral Symposium; 13 pages, 1 figure",
+        "abs": "https://arxiv.org/abs/2612.45735",
+        "pdf": "https://arxiv.org/pdf/2612.45735",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45770",
+      "title": "Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Lesion",
+      "paper": {
+        "id": "2612.45770",
+        "title": "Beyond Region Mixing: RetinaMorph for Constraint-Preserving Lesion Augmentation in Retinal OCT",
+        "authors": [
+          "Yue Zhang",
+          "Xiaoming Liu",
+          "Yicheng Qi",
+          "Jinxin Liang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Region-mixing augmentation, including CutMix, Copy-Paste, and LesionMix, transfers annotated local content across cases. In retinal optical coherence tomography (OCT), however, lesions occur in specific layer compartments and may displace several neighboring interfaces. Direct transfer can therefore produce samples in which the lesion appearance, layer boundaries, and lesion mask no longer describe the same anatomy. We present RetinaMorph, a structure-first framework that treats OCT lesion augmentation as the coupled construction of lesion-conditioned anatomy and its matched local observation. In real cases, RetinaMorph compares the observed retinal boundaries with their estimated positions in the absence of the lesion. The differences reveal how neighboring boundaries move together. RetinaMorph adapts these displacement patterns to the lesion shape and local layer configuration. It aligns normal OCT texture with the resulting anatomy and uses a same-class reference to guide local diffusion within the editable support. The resulting OCT image, complete layer labels, and lesion mask therefore share the same anatomical configuration. On DukeDME and Aier-AMD, RetinaMorph achieves the lowest thickness-distribution distance with zero observed boundary-order violations. It also achieves the best mean performance across all four segmentation metrics on both datasets.",
+        "comment": "Accepted at AAAI-27. 17 pages (8-page main paper and 9-page technical supplement), 3 figures",
+        "abs": "https://arxiv.org/abs/2612.45770",
+        "pdf": "https://arxiv.org/pdf/2612.45770",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45802",
+      "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Whole Slide",
+      "paper": {
+        "id": "2612.45802",
+        "title": "Universal-to-Specific: Dynamic Knowledge-Guided Multiple Instance Learning for Few-Shot Whole Slide Image Classification",
+        "authors": [
+          "Junjian Li",
+          "Hulin Kuang",
+          "Jin Liu",
+          "Hailin Yue",
+          "Mengshen He",
+          "Jianxin Wang"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Multiple Instance Learning (MIL) has emerged as the dominant paradigm for the analysis of gigapixel-scale Whole Slide Images (WSIs). However, recent methods leveraging guidance from Vision-Language Models often rely on static and universal pathological descriptions. This one-size-fits-all strategy fails to account for the vast morphological heterogeneity within individual WSIs, as its uniform guidance is not tailored to slide-specific visual evidence. To address this, we propose DyKo, a Dynamic Knowledge-guided MIL framework that adapts universal knowledge to slide-specific evidence for few-shot WSI classification. The core of DyKo is the WSI-Adaptive Knowledge Instantiation module (WAKI). WAKI begins by identifying key visual prototypes within a specific WSI's histology. These slide-specific prototypes then serve as queries to retrieve relevant concepts from a pathology knowledge base. This retrieved knowledge is then used to synthesize unique, knowledge-instantiated features for each instance, effectively instantiating tailored guidance at the patch level. To ensure fidelity and prevent semantic drift, we introduce a Structural Consistency loss that enforces alignment between knowledge-instantiated and visual features. Comprehensive experiments on four public real-world cancer datasets demonstrate that DyKo achieves superior performance over state-of-the-art methods in few-shot pathology diagnosis. Code is available at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.45802",
+        "pdf": "https://arxiv.org/pdf/2612.45802",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45907",
+      "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.45907",
+        "title": "MedRule: Rethinking rule-based medical image analysis in the era of large language models",
+        "authors": [
+          "Chulong Zhang",
+          "Chenghao Qiu",
+          "Feiyang Du",
+          "Zhenyu Yang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Classical medical image classifiers typically learn from a fixed set of measurements. We investigated whether large language models (LLMs) could design the measurements themselves and produce classical predictors competitive with modern neural networks. In MedRule, agents use whole images and class labels to revise both feature extraction code and statistical classifiers. The resulting programs run without an LLM or a neural feature extractor. We compared open-ended and hypothesis-driven searches, with separate sessions at limits of 5, 12 and 50 rounds of development feedback. We locked 190 prediction sets across seven source and three external cohorts before scoring. On two new internal holdouts, the 50-round open-ended programs achieved areas under the receiver operating characteristic curve (AUROCs) of 0.882 for melanoma on dermoscopy and 0.770 for SARS-CoV-2 PCR positivity on chest CT. The highest test AUROCs among networks trained from scratch were 0.874 and 0.763, respectively. The best average precision (AP) among these networks exceeded that of the corresponding program on both tasks. The five-round open-ended programs exceeded the development-selected fixed-feature classifiers on both AUROC and AP in all seven source cohorts. On external chest CT, the five-round open-ended and hypothesis-driven programs achieved AUROCs of 0.783 and 0.792, whereas transfer was weak for cardiac MRI. MedRule shows that LLMs can design competitive classical predictors while giving researchers explicit procedures for comparing color, spatial structure and motion.",
+        "comment": "42 pages, 14 figures, including supplementary material. OpenAI Codex assisted with manuscript drafting and editing",
+        "abs": "https://arxiv.org/abs/2612.45907",
+        "pdf": "https://arxiv.org/pdf/2612.45907",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45971",
+      "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.45971",
+        "title": "God-Hand: An Egocentric Hand Tracking Framework for Inaccurate Bounding-Box Labels",
+        "authors": [
+          "Dae Hyeon Choe",
+          "Eunji Lim",
+          "Woojin Lee",
+          "Taejoon Park"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Hand detection and tracking in egocentric video are crucial for medical applications such as surgery and emergency care. However, challenges such as noisy labels, occlusions, and rapid hand movements can hinder model performance. This study proposes God-Hand, an efficient hand-tracking framework using a glove classifier, real-time object detection, and multi-object tracking. A uniform video downsampling method reduces computation, while a Box Trimmer handles noisy annotations. Our method ranked first in the hand-tracking task of the MICCAI Trauma THOMPSON Challenge 2025 (MOTA 0.5088 on the hidden test set) and consistently improves detection accuracy and tracking stability. For instance, applying the Box Trimmer increased mAP@50 by 4.3%, and glove use improved tracking performance, with MOTA rising from 0.715 to 0.869. Our approach provides an effective solution for hand tracking in medical settings. The code is available at this https URL.",
+        "comment": "15 pages including appendix, 5 figures, 9 tables. First place in the hand-tracking task of the MICCAI 2025 Trauma THOMPSON Challenge. Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.45971",
+        "pdf": "https://arxiv.org/pdf/2612.45971",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.45984",
+      "title": "Where Should the Samples Go? Anchor-Guided Joint Reconstruction for Fast Quantitative MRI",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.45984",
+        "title": "Where Should the Samples Go? Anchor-Guided Joint Reconstruction for Fast Quantitative MRI",
+        "authors": [
+          "Md Hasibul Husain Hisham",
+          "Kaysen Hansen",
+          "Jason Kraig Mendes",
+          "Ganesh Adluru",
+          "Edward DiBella",
+          "Shireen Elhabian"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "High-resolution (1mm isotropic) 3D saturation-recovery $T_1$ mapping could significantly improve imaging of the thin left atrium compared to current methods. This approach requires multiple image contrasts to fit to obtain T1 maps. For fully sampled images at such high resolution, each image contrast takes on the order of 15 minutes in our preclinical free-breathing protocol. Accelerating such scans raises a basic question. Where should a fixed number of k-space samples go? We give more samples to the anchor image without preparation weighting and fewer to the two prepared images. We propose \\method{}, a joint unrolled network that uses the anchor to guide their reconstruction. It fuses features at matching locations and adapts to the sampling allocation. Soft data consistency keeps each estimate close to the measurements. We compare this design with uniform sampling at the same budget on 3D $T_1$ data from nine subjects and on public 2D $T_2$ data from 20 CMRxRecon test subjects. Without guidance the anchor-dense split performs worse than uniform sampling. Guidance helps the anchor-dense split more than the uniform split. With guidance its pixelwise MAE is lower than uniform sampling (16.55 against 17.42 ms for $T_1$ and 6.46 against 6.68 ms for $T_2$). This gap is borderline for $T_1$ and its interval includes zero for $T_2$. These results suggest that extra anchor samples are useful mainly when they guide the other images.",
+        "comment": "Under Review",
+        "abs": "https://arxiv.org/abs/2612.45984",
+        "pdf": "https://arxiv.org/pdf/2612.45984",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46077",
+      "title": "Landsat-LeJEPA: Temporal Generalization for Historical Land Cover Mapping with Contemporary Reference Data",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Land Cover",
+      "paper": {
+        "id": "2612.46077",
+        "title": "Landsat-LeJEPA: Temporal Generalization for Historical Land Cover Mapping with Contemporary Reference Data",
+        "authors": [
+          "Tackang Yang",
+          "Youngryel Ryu",
+          "Sungchan Jeong",
+          "Changhyun Choi",
+          "Wonseok Choi",
+          "Jooseo Lee",
+          "Seongwoo Jo",
+          "Ryoungseob Kwon"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "If models trained on contemporary data can be applied to the past, four decades of Landsat imagery could enable mapping of variables lacking historical reference data. However, differences in Landsat sensors and acquisition conditions can alter surface reflectance even when the land surface remains unchanged, limiting the temporal generalization of mapping models. We introduce Landsat-LeJEPA, a model that uses self-supervised pretraining to transform Landsat surface reflectance into temporally consistent pixel-level features, termed representations. We generated 128-dimensional annual representation maps at 30 m resolution across the Korean Peninsula for 1984-2023. We evaluated temporal generalization using the Republic of Korea's national reference maps of seven land cover classes for 1989, 1999, 2010, and 2019. We trained classifiers on the 2019 reference data and applied them without retraining to the three earlier years. We compared three inputs independently derived from Landsat surface reflectance for land cover classification: Landsat-LeJEPA representations, features obtained by fitting time series with the COntinuous Monitoring of Land Disturbance (COLD) algorithm, and time-series spectral metrics summarizing surface reflectance observations within a year. Over the longest transfer interval (2019 to 1989), Landsat-LeJEPA representations yielded nearly identical macro-averaged F1 (macro-F1) scores for classifiers trained in 1989 and 2019 (60.2% versus 59.4%). Landsat-LeJEPA substantially outperformed both conventional inputs after transfer, as macro-F1 fell from 64.2% to 49.7% with COLD features and from 62.2% to 36.9% with time-series spectral metrics. By providing temporally consistent inputs across four decades of the Landsat archive, Landsat-LeJEPA enabled a land cover classifier trained on contemporary reference data to generalize across three Landsat sensor generations.",
+        "comment": "43 pages, 9 figures, 5 tables, including supplementary material. Code available at this https URL",
+        "abs": "https://arxiv.org/abs/2612.46077",
+        "pdf": "https://arxiv.org/pdf/2612.46077",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46131",
+      "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Retinal",
+      "paper": {
+        "id": "2612.46131",
+        "title": "Frozen or Adapted? MedSAM and a Small U-Net for Retinal Vessel Segmentation on Unseen Datasets",
+        "authors": [
+          "Thanadon Piboonthummasak"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Medical foundation models such as MedSAM are often adapted to retinal vessels, but it is unclear when they beat a small convolutional network. We trained MedSAM with a frozen encoder, MedSAM with low-rank (LoRA) encoder updates, and a 4.4-million-parameter U-Net on one dataset (FIVES), with 32,000 image tiles and three seeds each. We tested them without adaptation on DRIVE, STARE, CHASE_DB1 and HRF. The two main comparisons and all settings were fixed before HRF was opened. On HRF (45 images), LoRA MedSAM had a higher clDice than the U-Net that received the image and a vesselness map (difference 0.039, 95% CI 0.035 to 0.042). Frozen MedSAM was slightly higher in clDice than this U-Net (0.005, 0.003 to 0.008), but lower in Dice. We then found that resizing had broken the HRF labels. Scoring against the full-size labels gave the same conclusions. An image-only U-Net was stronger than the U-Net with the map. It came within 0.003 clDice of LoRA MedSAM on average over the other three external datasets, but was 0.030 lower on HRF, and it was about 35 times faster. We also report what did not work: test-time adaptation with topology losses, prompting MedSAM again at gaps, and gap repair based on persistent homology added little once a simple clean-up or a better model was used. The results suggest that adapting the encoder, more than using a foundation model as such, decides whether MedSAM is worth its cost for this task.",
+        "comment": "19 pages, 13 figures, 10 tables. Code and results: this https URL",
+        "abs": "https://arxiv.org/abs/2612.46131",
+        "pdf": "https://arxiv.org/pdf/2612.46131",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46145",
+      "title": "MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.46145",
+        "title": "MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions",
+        "authors": [
+          "Daniel Kim",
+          "Yoonseok Choi",
+          "Dong-Hyun Kim",
+          "Kanghyun Ryu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Multi-sequence MRI offers complementary tissue contrasts, but images acquired with different pulse sequences often remain misaligned because of differences in acquisition protocols, patient motion, and imaging artifacts. Through-plane resolution mismatch between isotropic 3D and anisotropic 2D multi-slice acquisitions, together with moving-image degradation, destabilizes dense correspondence estimation and limits conventional deformable registration. We propose MIGS, a Moving-Image-Guided Synthesis framework that corrects residual misalignment through image synthesis rather than dense deformable registration. After initial rigid registration, MIGS uses the fixed image as an anatomical reference and applies Slice-Window Attention (SWA) to aggregate relevant contrast from a 2.5D moving-image stack. The resulting coarse Contrast Guidance Map (CGM) spatially modulates the multi-scale features of the synthesis network. Self-supervised training combines a structural consistency loss with a contextual appearance-preservation loss and requires no pixel-aligned targets. On controlled and real-world benchmarks, MIGS surpasses state-of-the-art registration methods, including Anatomix and ConvexAdam, across multiple alignment metrics while better preserving moving-image sharpness, generalizes to unseen degradations, and provides aligned training targets that improve downstream supervised synthesis.",
+        "comment": "Accepted at AAAI 2027 (Main Track). 12 pages, 8 figures, including 3 pages of supplementary material. Project page: this https URL",
+        "abs": "https://arxiv.org/abs/2612.46145",
+        "pdf": "https://arxiv.org/pdf/2612.46145",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46172",
+      "title": "Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "retinal",
+      "paper": {
+        "id": "2612.46172",
+        "title": "Macular Thickness and Centre-Involving Diabetic Macular Edema from Infrared Fundus Images: A Controlled Benchmark of OCT-Supervised Methods on Public Data",
+        "authors": [
+          "Sohaib Sulman",
+          "Akhtar Jamil",
+          "Muhammad Atif Saeed",
+          "Alaa Ali Hameed",
+          "Roland Aydin"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Background: Diabetic macular edema (DME) is defined by retinal thickening on optical coherence tomography (OCT). Spectralis devices record a near-infrared (IR) fundus image with every OCT scan, which allows measuring how much thickness information the IR image carries. Methods: A controlled benchmark was built on public OLIVES data (87 patients, 3,038 eye-visits, 759 with clinical central subfield thickness, CST). Thickness maps extracted automatically from the paired OCT volumes, refined to second-grader boundary accuracy, served as training targets, and three published methods were trained under the same protocol on the same patient-level folds. Because the two source trials differ strongly in prevalence, the comparison is based on within-trial results. All models were also scored once on an unseen external cohort (FairVision, 2,775 paired scanning-laser and OCT images). Results: An average of fifteen U-Net networks reached a trial-stratified AUROC of 0.891 for centre-involving DME (pooled 0.938), a CST correlation of 0.767 and an error of 29.4 um. A constant median prediction gave 33.7 um and was better than every model within the low-prevalence trial; the limits of agreement were +/-88 um. A fifteen-seed average of the strongest baseline was equally accurate, and training without biomarker labels did not reduce accuracy. On the external cohort, the predicted and OCT-derived central thickness correlated only weakly (r = 0.121; AUROC 0.660 for the thickest decile). Uncertainty-based referral showed no benefit over predicted thickness. Conclusions: IR images carry useful but limited thickness information that did not transfer to another site and protocol; among the tested U-Net variants, model averaging determined accuracy. The corrected index, folds, code and dated protocol are released at this https URL.",
+        "comment": "15 pages, 7 figures",
+        "abs": "https://arxiv.org/abs/2612.46172",
+        "pdf": "https://arxiv.org/pdf/2612.46172",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46327",
+      "title": "Cross-Patient Concept Views for Surgical Vision Encode",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.46327",
+        "title": "Cross-Patient Concept Views for Surgical Vision Encode",
+        "authors": [
+          "Jiajun Cheng",
+          "Shan Lin"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Surgical vision encoders are commonly pretrained with self-supervision or with the narration of surgical lectures, and they are judged on benchmarks with labels from many patients. There, it is enough that the features contain the needed information; with labels from a few patients, the information also has to be easy to read out. We analyse which information dominates the features of 11 encoders with the concept preference W: whether a clip lies nearer to the same surgical concept in another patient or to a different concept in the same patient. On four benchmarks, the patient wins in 39 of the 44 encoder-benchmark pairs, and the standard probe does not show it. We propose cross-patient concept views (CPV), which fine-tune a pretrained encoder with a JEPA objective on pairs of clips that share a concept, selected by the narration of surgical videos, but come from different videos and uploaders; the encoder never sees text. From each of the three surgical self-supervised encoders among the 11, CPV raises W on all four benchmarks and improves 8, 11 and 10 of the 11 official metrics; with labels from only one to eight patients, it is above its starting encoder in 67 of 72 cases (three encoders x six metrics x four label budgets). Aligning the same clips with their captions helps in fewer cases (56) and loses part of what the captions leave out: on the two metrics whose labels the narration almost never names, CPV is above alignment in 10, 9 and 10 of the 10 comparisons per encoder (two metrics x five label budgets).",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.46327",
+        "pdf": "https://arxiv.org/pdf/2612.46327",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46438",
+      "title": "Augmented Satellite Image Change Detection with Disentangled Invertible Networks",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Satellite Image",
+      "paper": {
+        "id": "2612.46438",
+        "title": "Augmented Satellite Image Change Detection with Disentangled Invertible Networks",
+        "authors": [
+          "Hichem Sahbi"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "This paper introduces a label-efficient data augmentation framework for satellite image change detection based on disentangled invertible neural networks. To maximize the utility of scarce labeled data, our framework projects bi-temporal imagery from an input (ambient) space into a structured latent space decomposed into three distinct subspaces: relevant changes, irrelevant variations, and invariant scene content. Leveraging exact invertibility and causal conditioning, we introduce two targeted augmentation operators strictly within the change subspaces while preserving the intrinsic scene content: (i) adversarial perturbation, which synthesizes hard samples to refine the learned change detection criteria, and (ii) crossover, which swaps invariant scene representations across samples to transfer observed changes onto new bi-temporal scenes. Mapping these augmented latent representations back into the ambient space substantially enriches the training distribution while preserving ground-truth labels. Extensive experiments on challenging change detection data demonstrate that our approach outperforms baselines and related methods.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.46438",
+        "pdf": "https://arxiv.org/pdf/2612.46438",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46472",
+      "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "EEG",
+      "paper": {
+        "id": "2612.46472",
+        "title": "Bio-MATR: Rhythm-Aware Spectral Encoding and Sensitivity-Guided Reconstruction for EEG Representation Learning",
+        "authors": [
+          "Xinyuan Hu",
+          "Liang Zhang",
+          "Han Zhang",
+          "Bingxue Du",
+          "Bei Zhu",
+          "Xuehao Gao",
+          "Tao Wei",
+          "Shijie Zhao",
+          "Junwei Han"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Electroencephalography abnormalities can manifest as transient waveform changes or sustained rhythmic alterations, requiring representations that capture both temporal morphology and spectral structure. Auxiliary reconstruction can help preserve this information, but pointwise errors do not distinguish perturbations according to their effects on temporal and spectral statistics. We propose Bio-MATR, a Bio-rhythmic Masked Attention and Temporal Reconstruction framework that uses an asymmetric architecture to couple rhythm-aware spectral encoding with auxiliary temporal reconstruction. Rhythmic Spectral Attention models channel dependencies within neurophysiological frequency bands, while multi-scale residual pathways and Temporal Convolutional Attention preserve and reconstruct waveform details. We introduce a Time--Frequency Consistency objective that combines spectral reconstruction with sensitivity-guided error penalization. The gradients of temporal and spectral dispersion define a subspace in which reconstruction errors receive additional penalties. A local analysis characterizes the resulting control over changes in the time--frequency uncertainty product. On binary epileptiform-event classification with TUEV and classification of Alzheimer's disease and related dementias with APAVA and ADFTD, Bio-MATR achieves macro-F1 scores of 92.51%, 84.27%, and 50.91%, exceeding the strongest evaluated baselines by 1.11, 2.34, and 1.75 percentage points, respectively. These results support sensitivity-guided auxiliary reconstruction for EEG classification across heterogeneous abnormality patterns.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.46472",
+        "pdf": "https://arxiv.org/pdf/2612.46472",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46500",
+      "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Hyperspectral",
+      "paper": {
+        "id": "2612.46500",
+        "title": "A Self-Learning Logical World Model for Hyperspectral Image Analysis: System Design and Initial Results",
+        "authors": [
+          "Jee Eun Kim",
+          "Donghyeon Choi",
+          "Sunho Lee",
+          "Seonhwa Kim",
+          "Jungin Jang",
+          "Woo Kyoung Han",
+          "Byeonghun Lee",
+          "Pureum Kim",
+          "Hyunmin Cho",
+          "Jiwon Kim",
+          "Dahoon Park",
+          "Yongjoo Jang",
+          "Donghun Lee",
+          "Yejun Choi",
+          "Yeeun Hong",
+          "Yunjae Moon",
+          "Seungmin Lim",
+          "Sangmin Lee",
+          "Duhyeon Kim",
+          "Seunghun Lee",
+          "Matthew Bodenham",
+          "Hojin Kim",
+          "Hamin Koo",
+          "Jinhyeong Kim",
+          "Beomsik Cho",
+          "Tae Hoon Lim",
+          "Dae Seoung Kim",
+          "Jaeha Kung",
+          "Jaehyung Kim",
+          "Hae Beom Lee",
+          "Kyong Hwan Jin"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "summary": "Hyperspectral data are scarce and costly to label. Building an end-to-end model for every new scene is therefore expensive. This report describes the design and an initial implementation of a self-learning logical world model for hyperspectral image analysis. The model keeps an explicit, revisable picture of the scene. A hyperspectral vision-language model (VLM) reads each image window and writes a small scene graph. Code converts the graph into propositions that are true, false or unknown and carry a probability. A knowledge layer stores a land-cover ontology and first-order rules that are hand-written or mined. It also holds a Markov logic network (MLN), a Bayesian memory for each region and a spectral knowledge bank. For each new detection, a language model answers one closed multiple-choice question instead of rewriting the state. Rules are checked only around changed facts. Conflicts stay in the state as weighted cases. Queries are designed to return a proof trace, or \"unknown\" with a window to inspect next. A root-cause-guided agent and recursive self-improvement rounds are designed to repair rules, the ontology and the graph parser. We tested the system on nine pre-registered streams from three public scenes. Deciding instead of rewriting left fewer wrong regions in the state (6.1 vs. 8.8 on average). This held in every scene in all six runs. Deciding also needed about 4 output tokens per window instead of 752. Rule checks kept the state consistent but did not make it correct. About 90% of the remaining wrong regions triggered no consistency rule. Preliminary experiments suggest that checks against the observed spectrum find far more of these errors (60% vs. 9% at matched false alarms, in two of three scenes). Consistency is therefore not correctness. A self-learning world model needs checks grounded in evidence and actions that repair errors.",
+        "comment": "Technical report. 22 pages, 3 figures, 9 tables",
+        "abs": "https://arxiv.org/abs/2612.46500",
+        "pdf": "https://arxiv.org/pdf/2612.46500",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46702",
+      "title": "Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.46702",
+        "title": "Region-Weighted Full-Volume 3D Regression for Medical Image Translation Across Contrast, Modality, and Sequence",
+        "authors": [
+          "Shao-Yang Hung",
+          "Chia Hsuan Chang",
+          "Zolnamar Dorjsembe",
+          "Furen Xiao"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Despite recent advances in medical image translation, achieving consistent performance across different imaging tasks and anatomical regions remains a major challenge. While diffusion models have become a leading approach to medical image synthesis, we investigate whether a single, simpler framework can achieve better synthesis accuracy and downstream segmentation performance across diverse medical image translation tasks without task-specific modifications. We propose a region-weighted 3D framework for medical image translation, designed to accommodate diverse translation tasks, including contrast, modality, and sequence translation. Experiments on seven test sets from four datasets covering five anatomical regions demonstrate consistent improvements over three diffusion- and flow-based baselines. Our method achieves a PSNR of 27.2 versus 25.1 dB for contrast synthesis and reduces CT synthesis MAE from 97 to 77 HU for the brain, from 106 to 74 HU for the pelvis, and from 159-195 to 126-147 HU for the head and neck, thorax, and abdomen. Beyond image synthesis accuracy, our method also improves downstream segmentation performance. White matter hyperintensity segmentation using synthetic FLAIR achieves a Dice score of 0.51 versus 0.36 (real FLAIR: 0.79) on 110 test cases. Brain tumour segmentation trained solely on synthetic images achieves a Dice score of 0.54 versus 0.38 (real T1CE: 0.65). These findings demonstrate that a single, simpler framework outperformed the three diffusion and flow baselines we evaluated across diverse medical image translation tasks while better preserving information relevant to downstream segmentation, reducing the need for complex and task-specific model designs. Code is available at this https URL.",
+        "comment": "14 pages, 5 figures, 8 tables. Code: this https URL",
+        "abs": "https://arxiv.org/abs/2612.46702",
+        "pdf": "https://arxiv.org/pdf/2612.46702",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46806",
+      "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "abstract_intro",
+      "matched_text": "satellite imagery",
+      "paper": {
+        "id": "2612.46806",
+        "title": "Tropical Cyclone Recurving Detection Using Deep Learning",
+        "authors": [
+          "Niladri B. Puhan",
+          "Hemant Kumar",
+          "P. S. Raghava Reddy",
+          "Sandeep Pattnaik",
+          "Smarth Bansal"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "This study investigates a deep learning-based temporal anomaly detection framework for identifying tropical cyclone recurving events from cyclone-centred infrared satellite imagery. A shared ImageNet-pretrained ResNet50 backbone extracts features from image pairs separated by three hours. The extracted features are concatenated, projected into a 2048-dimensional embedding space and $L_2$-normalized. Feature adaptation combines a compactness objective with an Elastic Weight Consolidation (EWC)-inspired regularizer to learn a normal-reference representation. Anomaly scores are then computed using the mean Euclidean distance to the two nearest reference embeddings. The framework is evaluated on twelve tropical cyclones, with four used for normal-reference training and eight for testing. For each test sequence, the maximum anomaly score is selected as a candidate temporal anchor and compared with the available reference recurving annotations. Exact temporal alignment is obtained for four cyclones, while seven exhibit a discrepancy of no more than three hours. These results indicate the potential of satellite-based temporal anomaly analysis using deep learning for retrospective recurving localization.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.46806",
+        "pdf": "https://arxiv.org/pdf/2612.46806",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.46926",
+      "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.46926",
+        "title": "A Multi-Metric, Cost-Sensitive, and Representation-Separability Transfer Learning Framework for MRI",
+        "authors": [
+          "Bilal Ahmad",
+          "Moeen Sandhub",
+          "Muhammad Awais"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Automated brain tumor classification from magnetic resonance imaging (MRI) is a critical component of modern computer-aided diagnosis, yet evaluating such systems solely through aggregate accuracy risks concealing clinically dangerous failure modes. This study presents a mathematically grounded deep-learning framework for the four-class classification of brain MRI scans; glioma, meningioma, pituitary tumor, and non-tumorous images, built upon convolutional neural network (CNN) feature learning with two-phase transfer learning. Beyond standard empirical pipelines, we formalize channel-wise intensity normalization, anatomically constrained affine transformations, a two-phase differential learning-rate optimization schedule, a cost-sensitive confusion-aware regularized loss function, a Fisher-style latent representation separability index (J_\"sep\" ), and a Bayes risk-calibrated clinical decision rule. Quantitative evaluation on the balanced BRISC 2025 benchmark (6,000 T1CE MRI scans) integrates overall accuracy, per-class precision, recall, F1-score, confusion-matrix error anatomy, and one-vs-rest ROC/AUC curves. Learning-curve diagnostics verify that the model generalizes without memorization, while confusion-matrix analysis identifies the specific class pairs driving residual misclassification. The final model achieved a test accuracy of 95.9% on an independent test set, with per-class AUC values between 0.97 and 0.99, strongest sensitivity on pituitary tumors (98.0% recall), and residual confusion concentrated between morphologically overlapping glioma and meningioma lesions. These results demonstrate that clinical MRI classifiers require coupling formal mathematical rigor in optimization and representation geometry with holistic, class-wise diagnostic evaluation.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.46926",
+        "pdf": "https://arxiv.org/pdf/2612.46926",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.47095",
+      "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "MRI",
+      "paper": {
+        "id": "2612.47095",
+        "title": "Trained Spatiotemporal Regularization for Perfusion MRI Deconvolution",
+        "authors": [
+          "Debarghya Nandi",
+          "Trishit Mukherjee",
+          "Kunal N. Chaudhury"
+        ],
+        "categories": [
+          "cs.CV",
+          "eess.IV",
+          "eess.SP",
+          "math.OC"
+        ],
+        "summary": "In dynamic susceptibility contrast MRI, cerebral perfusion is estimated by deconvolving tissue concentration curves using an arterial input function (AIF). This is an ill-conditioned inverse problem that is commonly addressed using regularization. Motivated by advances in denoiser-driven regularization, we propose using a trained denoiser to exploit spatiotemporal correlations in tissue impulse responses. The denoiser is trained independently of the AIF-based forward model, and its residual defines the gradient of a smooth, strongly convex regularizer. We incorporate this regularizer into a model-based reconstruction framework and enforce nonnegativity of tissue responses. The resulting variational problem has a unique minimizer, which can be recovered using projected gradient descent with guaranteed linear convergence. We evaluate the method on held-out synthetic perfusion data generated from bi-exponential and pharmacokinetic models. In the nominal-AIF comparison against the reconstruction baselines, our method achieves the lowest CBF, CBV, MTT, and tissue-response NRMSE errors for both response families. Unlike the end-to-end-trained baseline, it maintains reconstruction accuracy across varying AIFs without retraining or parameter retuning.",
+        "comment": "4 pages, 2 figures, 2 tables; preprint, under review",
+        "abs": "https://arxiv.org/abs/2612.47095",
+        "pdf": "https://arxiv.org/pdf/2612.47095",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.47097",
+      "title": "SlumMapVisionBR: A Dataset for Mapping Slums with Medium-Resolution Satellite Imagery",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Satellite Imagery",
+      "paper": {
+        "id": "2612.47097",
+        "title": "SlumMapVisionBR: A Dataset for Mapping Slums with Medium-Resolution Satellite Imagery",
+        "authors": [
+          "Agatha Mattos",
+          "Michela Bertolotto",
+          "Gavin McArdle"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "In this paper, we introduce SlumMapVisionBR, a new dataset composed of freely available medium-resolution images of over one hundred municipalities in Brazil and ground-truth data with slum areas for each location. To allow comparison with future studies, we benchmark this dataset utilising two machine learning methods: multispectral data paired with a random forest classifier and deep learning convolutional neural networks. We report our results using common metrics in slum mapping: accuracy and mean Intersection over Union. Our experiments show that deep learning performs better, on average, than multispectral data classification when both are evaluated using the same experimental setting. The average accuracy and mean Intersection over Union are 0.89 and 0.47 for the deep learning method, and 0.77 and 0.42 for multispectral data classification. Our dataset is available at this https URL and our code is available at this https URL",
+        "comment": "Adapted from Chapter 5 of the first author's PhD thesis (arXiv:2612.00453)",
+        "abs": "https://arxiv.org/abs/2612.47097",
+        "pdf": "https://arxiv.org/pdf/2612.47097",
+        "listing_date": "2026-12-30",
+        "listing_type": "new"
+      }
+    }
+  ]
+}
