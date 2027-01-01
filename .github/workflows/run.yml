@@ -14,8 +14,10 @@ concurrency:
 
 on:
   schedule:
-    # Run once per day at 10:17 Beijing (02:17 UTC).
+    # Avoid the hourly peak. Beijing: 10:17, with 11:47 and 14:17 fallbacks.
     - cron: "17 2 * * *"
+    - cron: "47 3 * * *"
+    - cron: "17 6 * * *"
   workflow_dispatch:
 
 
