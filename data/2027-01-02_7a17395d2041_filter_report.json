@@ -1,0 +1,679 @@
+{
+  "version": 1,
+  "enabled": true,
+  "rules_sha256": "6096f5f60b2d0c73221aaba0adf74bc516c57f1e9ba44bc314bf3db177af10c1",
+  "input_sha256": "7a17395d2041738468ec308943482fd21ccad8ea1ca749cc3d5f1db936671e1d",
+  "input_count": 131,
+  "kept_count": 113,
+  "excluded_count": 18,
+  "counts_by_reason": {
+    "industrial_applications": 2,
+    "medical_biological": 12,
+    "remote_sensing": 4
+  },
+  "kept_ids": [
+    "2612.49176",
+    "2612.49221",
+    "2612.49252",
+    "2612.49288",
+    "2612.49296",
+    "2612.49303",
+    "2612.49319",
+    "2612.49343",
+    "2612.49401",
+    "2612.49422",
+    "2612.49467",
+    "2612.49472",
+    "2612.49473",
+    "2612.49493",
+    "2612.49549",
+    "2612.49553",
+    "2612.49567",
+    "2612.49580",
+    "2612.49587",
+    "2612.49593",
+    "2612.49609",
+    "2612.49642",
+    "2612.49648",
+    "2612.49667",
+    "2612.49669",
+    "2612.49766",
+    "2612.49773",
+    "2612.49794",
+    "2612.49799",
+    "2612.49814",
+    "2612.49848",
+    "2612.49851",
+    "2612.49853",
+    "2612.49855",
+    "2612.49874",
+    "2612.49893",
+    "2612.49900",
+    "2612.49911",
+    "2612.49912",
+    "2612.49913",
+    "2612.49915",
+    "2612.49929",
+    "2612.49941",
+    "2612.49943",
+    "2612.49971",
+    "2612.49989",
+    "2612.49990",
+    "2612.49991",
+    "2612.50005",
+    "2612.50011",
+    "2612.50024",
+    "2612.50039",
+    "2612.50049",
+    "2612.50051",
+    "2612.50053",
+    "2612.50060",
+    "2612.50067",
+    "2612.50074",
+    "2612.50076",
+    "2612.50103",
+    "2612.50111",
+    "2612.50114",
+    "2612.50117",
+    "2612.50153",
+    "2612.50188",
+    "2612.50221",
+    "2612.50274",
+    "2612.50277",
+    "2612.50290",
+    "2612.50313",
+    "2612.50326",
+    "2612.50339",
+    "2612.50392",
+    "2612.50442",
+    "2612.50450",
+    "2612.50541",
+    "2612.50547",
+    "2612.50554",
+    "2612.50694",
+    "2612.50699",
+    "2612.50769",
+    "2612.50785",
+    "2612.50796",
+    "2612.50800",
+    "2612.50817",
+    "2612.50856",
+    "2612.50862",
+    "2612.50864",
+    "2612.50873",
+    "2612.50875",
+    "2612.50970",
+    "2612.50987",
+    "2612.51007",
+    "2612.51009",
+    "2612.51029",
+    "2612.51081",
+    "2612.51122",
+    "2612.51139",
+    "2612.51179",
+    "2612.51197",
+    "2612.51199",
+    "2612.49213",
+    "2612.49958",
+    "2612.49995",
+    "2612.50029",
+    "2612.50057",
+    "2612.50580",
+    "2612.50583",
+    "2612.50682",
+    "2612.50803",
+    "2612.50892",
+    "2612.50937",
+    "2612.51021"
+  ],
+  "excluded": [
+    {
+      "id": "2612.49219",
+      "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+      "exclude": true,
+      "reason": "industrial_applications",
+      "label": "工业检测与基础设施专项应用",
+      "field": "title",
+      "matched_text": "Crack Segmentation",
+      "paper": {
+        "id": "2612.49219",
+        "title": "XLoom: Weaving One Shared Transformer Through Encoder and Decoder for 0.1M-Parameter Crack Segmentation",
+        "authors": [
+          "Xin Xing",
+          "Zhexiao Xiong",
+          "Peng Jiang",
+          "Jong-Hoon Youn",
+          "Xiaomin Lin",
+          "Nathan Jacobs"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Crack segmentation is essential for structural inspection and maintenance, and a classic application of efficient AI on resource-constrained edge devices. Recent methods use Mamba-based state space models (SSMs) to balance accuracy and efficiency, but still require millions of parameters. We take a different path and ask how far a transformer can be shrunk through parameter sharing. Sharing the transformer removes 53.6% of the parameters with only a slight drop in performance. We therefore propose XLoom, an ultra-light crack segmentation model with only ~0.1M parameters. XLoom weaves one two-block transformer through two encoder and two decoder stages at two resolutions, each stage pooling its features into a fixed 14x14 token grid, so the transformer's cost does not grow with the input size. Inside the shared transformer, a routed multi-head subspace attention (RMSA) uses 47% fewer parameters than standard multi-head self-attention. Compared with 14 recent methods on four benchmarks, XLoom has the fewest parameters, achieves new state-of-the-art results on Crack500 (79.75% mIoU) and CrackMap (83.05% mIoU), and is competitive on DeepCrack and TUT. Code and checkpoints will be released upon publication.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.49219",
+        "pdf": "https://arxiv.org/pdf/2612.49219",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.49350",
+      "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.49350",
+        "title": "PAVE: Paired Asymmetric Views for Efficient and Unified Medical Image Representation Learning",
+        "authors": [
+          "Yiming Ma",
+          "Vicky Goh",
+          "Sebastien Ourselin",
+          "Michela Antonelli"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "DINOv3's multi-crop recipe makes its continued self-supervised learning (SSL) costly on high-resolution medical images. We introduce PAVE (Paired Asymmetric Views for Efficient continued SSL), which eliminates local crops and pairs a masked global view with an overlapping full-context view, reusing one grid of teacher patch targets for both. In the masked view, the student encodes only visible patches, and a lightweight predictor estimates prototype distributions for masked patches. In the full-context view, the student matches patch predictions to teacher targets interpolated at corresponding grid locations. Under frozen probing, PAVE significantly outperforms the DINOv3 recipe on all four single-modality benchmarks spanning MRI, CT, ultrasound, and chest X-ray, cutting peak GPU memory by 60% and step time by 22% at $768 \\times 768$. For joint multi-modal adaptation, PAVE-MoE mitigates cross-modal interference by progressively shifting expert routing from modality identity to token content. Cross-modal anatomical correspondence emerges from within-modality SSL losses alone. Deep-layer CT routing profiles most closely match their MRI counterparts for 8 of 11 AMOS22 abdominal structures. Trained jointly on 65 datasets, one PAVE-MoE encoder surpasses four modality-specific PAVE encoders with 47.5% fewer parameters in total, and significantly outperforms the DINOv3 recipe on seven of eight benchmarks, including all six segmentation tasks. Our code is available at this https URL",
+        "comment": "32 pages, 10 figures, 16 tables, including appendices",
+        "abs": "https://arxiv.org/abs/2612.49350",
+        "pdf": "https://arxiv.org/pdf/2612.49350",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.49405",
+      "title": "Spherical Beltrami Tensors: A Representation of Spherical Bijections for Map Compression and Cortical Registration",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.49405",
+        "title": "Spherical Beltrami Tensors: A Representation of Spherical Bijections for Map Compression and Cortical Registration",
+        "authors": [
+          "Zhehao Xu",
+          "Lok Ming Lui"
+        ],
+        "categories": [
+          "cs.CV",
+          "math.CV"
+        ],
+        "summary": "Spherical bijections enable the transfer and comparison of surface measurements on closed genus-zero structures in medical imaging and geometry processing. Compact storage and accurate registration under missing or lesioned surface geometry remain challenging, as manipulating vertex coordinates without geometric constraints can distort local geometry and introduce foldovers. We propose the spherical Beltrami tensor (SBT), a representation that encodes, on a pair of disk charts, the local geometric distortion of spherical quasiconformal mappings without requiring overlapping coordinate charts. We prove a one-to-one correspondence between weldable SBT equivalence classes and spherical quasiconformal homeomorphisms up to Möbius post-composition, and develop welding-based reconstruction algorithms under three-point normalization and multiple soft landmarks. Building on this representation, we derive a cosine--Fourier spectral compression scheme with perturbation error bounds. For cortical surface registration, we predict SBT fields and soft landmarks from complete or partially observed cortical geometry, which are used to reconstruct a bijective map for parcellation and sulcal landmark transfer. Experiments on synthetic and cortical surface datasets demonstrate fold-free reconstructions across all compression and registration benchmarks while achieving lower compression error and faster, more accurate cortical registration and anatomical transfer than competing baselines.",
+        "comment": "30 pages, 9 figures, 3 tables. The 40-page Supplementary Material (complete theoretical proofs and extended experiment details) is provided as an ancillary file (this http URL)",
+        "abs": "https://arxiv.org/abs/2612.49405",
+        "pdf": "https://arxiv.org/pdf/2612.49405",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.49459",
+      "title": "MultiGraph-PA: Morphology-Aware Hierarchical Graph Learning for Whole-Slide Image Survival Prediction",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Whole-Slide",
+      "paper": {
+        "id": "2612.49459",
+        "title": "MultiGraph-PA: Morphology-Aware Hierarchical Graph Learning for Whole-Slide Image Survival Prediction",
+        "authors": [
+          "Faezeh Moradi",
+          "Puria Azadi Moghadam",
+          "Ali Khajegili Mirabadi",
+          "Maryam Asadi",
+          "Behnam Maneshgar",
+          "Ali Bashashati",
+          "Carlos R. Hernandez-Castillo"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Survival prediction from whole-slide images (WSIs) requires modeling complex spatial interactions among heterogeneous tissue structures. Existing graph-based multiple instance learning (MIL) methods assume homogeneous tissue composition, while prototype-based methods summarize morphological patterns without modeling the relationships between them. We present MultiGraph-PA, a morphology-aware hierarchical graph neural network that models morphological heterogeneity without predefined tissue annotations. It clusters foundation-model patch embeddings into morphological subtypes, learns their spatial organization with subtype-specific graphs, and captures inter-subtype relationships through Prototype-Conditioned Relational Attention (PCRA), yielding an explicit representation of both within-subtype organization and relationships across subtypes. By grounding survival prediction in morphological subtypes and their learned interactions, MultiGraph-PA enables inspection of which subtypes are present, where the model focuses within each, and how inter-subtype relations vary with predicted risk. Across six TCGA cancer cohorts, MultiGraph-PA achieves the highest mean C-index (0.64) compared with seven attention-based, graph-based and prototype-based MIL baselines, with best or tied-best performance in five cohorts and statistically significant improvements over the strongest baseline in LUSC, PAAD and BRCA. We further evaluate MultiGraph-PA on a prostate cancer tissue microarray cohort from the Vancouver Prostate Centre (VPC), showing its applicability beyond whole-slide images. Code is available at this https URL",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.49459",
+        "pdf": "https://arxiv.org/pdf/2612.49459",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.49600",
+      "title": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "EEG",
+      "paper": {
+        "id": "2612.49600",
+        "title": "Source-Supervised Reranking for EEG-to-Image Retrieval in Unseen Subjects",
+        "authors": [
+          "Yusuke Ohta",
+          "Kazuhiro Hotta"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Cross-subject EEG-to-image retrieval, a visual decoding task that aims to identify viewed objects from electroencephalography (EEG) signals, faces challenges in generalizing to unseen subjects due to differences in signal distributions across subjects and hubness, a phenomenon in which certain images are disproportionately retrieved at high ranks for many EEG queries. Furthermore, Cross-domain Similarity Local Scaling (CSLS), a similarity correction method, relies on a single retrieval score and therefore cannot fully exploit multiple ranking signals associated with candidate images. To address these limitations, we propose a reranking method that employs a learning-to-rank model (hereafter referred to as the Ranker) trained in a supervised manner using only source subjects to rerank candidate images for unseen target subjects. In the proposed method, after aligning target-subject EEG features with the image-gallery feature space through SCORE-based orthogonal transformation, the Ranker integrates retrieval scores and ranking information obtained from multiple retrieval methods to rerank candidate images. We further investigate its combination with Test-Time Adaptation (TTA) without using target labels. Experimental results show that the proposed method improves Top-1 retrieval accuracy from 46.60\\% to 58.20\\% (+11.60 percentage points) and Top-5 retrieval accuracy from 79.28\\% to 82.73\\% (+3.45 percentage points), compared with the conventional method using SCORE and CSLS. The proposed method also outperforms reranking with a Ranker trained using only CSLS scores, which achieves a Top-1 retrieval accuracy of 46.63\\%, demonstrating the effectiveness of integrating multiple retrieval scores and ranking information.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.49600",
+        "pdf": "https://arxiv.org/pdf/2612.49600",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.49816",
+      "title": "SurgTree: Instrument-Part Trees for Stereo-Temporal Surgical Instrument Segmentation",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Surgical",
+      "paper": {
+        "id": "2612.49816",
+        "title": "SurgTree: Instrument-Part Trees for Stereo-Temporal Surgical Instrument Segmentation",
+        "authors": [
+          "Yahui Zhou",
+          "Xinning Yao",
+          "Tianhang Liu",
+          "Yanfei An",
+          "Jingjing Wang",
+          "Haozhe Cui",
+          "Fugen Zhou",
+          "Xiangzhi Bai",
+          "Bo Liu"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Surgical instruments often differ only in small parts, such as the wrist and clasper, that may be degraded in the current view yet visible in the other stereo view or an earlier frame. Exploiting such cues requires knowing which part belongs to which instrument across observations, which neither single-frame part-aware methods nor instrument-level stereo-temporal methods provide. We propose SurgTree, a causal stereo framework that represents each instrument as an instrument--part tree, whose root and parts refine each other, and uses these trees as the unit of evidence across views and time. The trees of each instrument form an evidence forest, whose part evidence, together with the matched historical roots, is read jointly with reliability-weighted attention and routed separately to recognition and localization, while masks are still decoded from current-frame features. SurgTree achieves the highest ChIoU and mcIoU among the compared methods on EndoVis 2018, EndoVis 2017, and GraSP, with the largest per-class gains on instruments that prior methods often misrecognize.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.49816",
+        "pdf": "https://arxiv.org/pdf/2612.49816",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50087",
+      "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+      "exclude": true,
+      "reason": "industrial_applications",
+      "label": "工业检测与基础设施专项应用",
+      "field": "title",
+      "matched_text": "Industrial Anomaly Detection",
+      "paper": {
+        "id": "2612.50087",
+        "title": "UniFlow-IAD: A Unified Multimodal Model for Industrial Anomaly Detection, Grounding, and Generation",
+        "authors": [
+          "Haoyu Zheng",
+          "Jiaqi Zhu",
+          "Wenqiao Zhang",
+          "Juncheng Li",
+          "Jun Xiao",
+          "Yueting Zhuang"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI",
+          "cs.LG"
+        ],
+        "summary": "A scratch interrupts the grain of wood. Finding the scratch and repairing it both require knowing how the grain should continue; deciding whether and where to intervene requires semantic understanding of the part. We connect both capabilities inside UniFlow-IAD, a single permanently merged pixel-flow model adapted on SenseNova-U1.5-8B-MoT strictly from public source categories with no target-domain training images or test-time weight switching. For inspection, we ask the generator to repair and to preserve the same noisy image given identical normal references; the pixelwise distance between its one-step predictions yields a symmetric counterfactual generative flow (CGF) map before any edit is made. For editing, the understanding branch interprets the request, grounds defects, and gates localized multi-step flow trajectories without modifying unrelated regions. Across four held-out industrial benchmarks, one model reaches 79.48% four-suite macro I-AUROC without external encoders (with frozen DINOv2-L, gated fusion reaches 82.28% I-AUROC and additive fusion achieves 36.20% P-AP), leads target-free defect synthesis on MVTec U-13 and VisA All-12, tops MMAD-BBox (32.96% ACC@0.5) while preserving MMAD-MCQ 4K (77.12%), ties 13B interactive routing (94.33%) with 0/224 false edits, and achieves selective multi-defect repair (+11.24 pp vs. shifted masks, 97.25% non-target retention). Project page: this https URL",
+        "comment": "22 pages",
+        "abs": "https://arxiv.org/abs/2612.50087",
+        "pdf": "https://arxiv.org/pdf/2612.50087",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50152",
+      "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Geospatial",
+      "paper": {
+        "id": "2612.50152",
+        "title": "Agentic Data Quality Control for Geospatial In-Situ Time Series",
+        "authors": [
+          "Patrick Ebel",
+          "Oleg Zlydenko",
+          "Amitay Sicherman",
+          "Justin Ginnetti",
+          "Frederik Kratzert",
+          "Grey Nearing",
+          "Gila Loike",
+          "Deborah Cohen",
+          "Shmulik Fronman",
+          "Reuven Sayag",
+          "Avinatan Hassidim",
+          "Yossi Matias",
+          "Martin Gauch"
+        ],
+        "categories": [
+          "cs.CV",
+          "physics.data-an"
+        ],
+        "summary": "Global in-situ sensor networks provide essential observations for environmental modeling and forecasting, yet station records suffer from diverse quality defects requiring careful preprocessing. Here we introduce an unsupervised two-stage detect-and-classify pipeline for automated quality control in geospatial in-situ time series. First, modular and interpretable programmatic detectors flag candidate anomalies. Second, an ensemble of vision-language model agents inspects diagnostic plots and classifies candidates into sensor corruptions, physical extremes, or benign fluctuations in a zero-shot manner. To corroborate their decisions, the agents access station metadata and autonomously query atmospheric reanalysis, hazard-warning, event-catalog, and web-search tools. We evaluate the quality control pipeline across three expert-labeled datasets spanning oceanography and hydrology: (1) global, real-time tide gauges at 1-minute resolution, (2) regional river gauge records at 15-minute resolution, and (3) global, multi-decadal hourly archives of sea level. Evaluated end-to-end against archival and blind expert verdicts, the pipeline achieves 0.71-0.93 F1 and reduces false-positive rates by 87.1%-97.3% at minor true-positive trade-offs. Agents retain 88.0%-98.5% of expert-annotated artifacts. Finally, as a byproduct of outlier classification, the pipeline compiles a database of time-series intervals linked to genuine physical extremes recorded in the respective datasets.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.50152",
+        "pdf": "https://arxiv.org/pdf/2612.50152",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50210",
+      "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Cancer",
+      "paper": {
+        "id": "2612.50210",
+        "title": "Learn Beyond Shortcuts, Teach With Selectivity: Multi-Omics Privileged Learning for Multitask Precision Oncology in Breast Cancer",
+        "authors": [
+          "Yufeng Jiang",
+          "Mengfan Li",
+          "Ge Ren",
+          "Yuanpeng Zhang",
+          "Fan Zhang",
+          "Qingpei Lai",
+          "Yao Lu",
+          "Tian Li",
+          "Xuan Zheng",
+          "Yong Yin",
+          "Haonan Xiao",
+          "Shuai Mu",
+          "Xinzhi Teng",
+          "Jing Cai"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG",
+          "eess.IV"
+        ],
+        "summary": "Precision oncology in breast cancer relies on molecular profiling, which is costly and slow, whereas pretreatment DCE-MRI is routine yet carries only indirect molecular signals. Learning using privileged information (LUPI) can use paired multi-omics during training to improve DCE-MRI-only prediction, yet prior methods implicitly equate teacher accuracy with teachability. A jointly trained multimodal teacher tends to take shortcuts through a few dominant features, and existing LUPI methods transfer its knowledge indiscriminately, including omics-exclusive signals unrecoverable from DCE-MRI, cross-task interference and patient-specific errors masked by in-sample optimism. We propose Multi-Omics Selective Teaching (MOST), a multitask framework that learns broadly and teaches selectively. A Saliency-Regularized Teacher (SRT) suppresses shortcuts with a saliency-guided consistency loss. An Information-Bottleneck Mixture of Experts (IB-MoE) isolates DCE-MRI-predictable representations and routes them to each endpoint, and cross-fitted Semiparametric Margin-Calibrated Gating (SMG) gates supervision per patient and endpoint using held-out teacher reliability and student-teacher margins. Developed on a multi-centre US trial cohort and tested across six external cohorts from the United States and China, a single MOST student outperformed 14 DCE-MRI-only baselines, raising the six-endpoint mean from 0.663 for state-of-the-art CLAT to 0.793 (pathological complete response AUC 0.830 vs. 0.715; distant recurrence-free survival C-index 0.719 vs. 0.522). SRT raised the student mean from 0.754 to 0.793, random masking that lowered teacher accuracy (mean AUC 0.837 vs. 0.862) still raised it to 0.768, and SMG outperformed in-sample gating (0.793 vs. 0.733). Effective privileged distillation therefore depends on learning broadly and teaching selectively, in addition to teacher accuracy.",
+        "comment": "38 pages (26 pages main text and 12 pages supplementary material), 6 figures, 9 tables",
+        "abs": "https://arxiv.org/abs/2612.50210",
+        "pdf": "https://arxiv.org/pdf/2612.50210",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50249",
+      "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Medical",
+      "paper": {
+        "id": "2612.50249",
+        "title": "The Return of Classical Operators: Medical Image Segmentation in the LLM Era",
+        "authors": [
+          "Qing Xu",
+          "Zhen Chen"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Deep neural networks have dominated medical image segmentation for a decade, yet their segmentation knowledge is implicit in millions of parameters, making each decision difficult to trace and correct. Classical operators express this knowledge explicitly as formulas, but were set aside because every formula had to be designed by hand. We argue that they were constrained not only by their expressiveness, but also by slow human exploration, a bottleneck that large language models (LLMs) can now ease. To this end, we propose ReClassic, an LLM-guided segmentation framework that discovers algorithms from classical operators. Our contributions are threefold. (1) Segmentation as Algorithm Search: We formulate segmentation as algorithm search, where each algorithm extracts evidence, forms regions, and adjusts boundaries with classical operators. (2) LLM-Guided Refinement: We design an iterative process that locates which of these three stages fails, and guides the LLM to revise its operators and formulas, while the coefficients are fitted by numerical optimization. (3) Complexity-Regularized Selection: We introduce an objective that balances accuracy against algorithm complexity, measured by the magnitude of its coefficients, and suppresses the formula terms whose accuracy gain cannot outweigh the complexity they add. At inference, the resulting algorithms require neither neural networks nor LLM calls. Remarkably, ReClassic matches or exceeds seven deep networks in Dice on ultrasound, microscopy, and laparoscopic images, while running at 15 to 32 ms per image on a single CPU thread. With one to five annotated images, it surpasses all seven networks on every dataset, and achieves the highest average Dice among all methods. These results suggest that, in the LLM era, classical operators can return as an accurate, transparent, and lightweight solution for medical image segmentation.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.50249",
+        "pdf": "https://arxiv.org/pdf/2612.50249",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50256",
+      "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Coronary",
+      "paper": {
+        "id": "2612.50256",
+        "title": "A Multiclass Dataset For Coronary Artery Segmentation With Segment-Level Anatomical Labels",
+        "authors": [
+          "César Acebes",
+          "Abdel Hakim Moustafa",
+          "Maite Garcia",
+          "Adrian Galdran",
+          "Oscar Camara"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Open-access coronary artery segmentation datasets often lack anatomical fidelity, exhibiting lumen discontinuities and missing clinically standardized regional labeling. These characteristics limit their utility for segment-specific reporting and hemodynamic simulations. We present the MACS-18 (Multiclass Anatomical Coronary Segmentation 18-segment) dataset, which provides continuous, topologically accurate lumen re-annotations for 40 coronary computed tomography angiography (CCTA) volumes from the ASOCA cohort. Ground truth labels were refined to ensure uninterrupted vessel connectivity from the aortic root to distal branches. Regional labeling follows the Society of Cardiovascular Computed Tomography 18-segment (SCCT-18) model, providing 760 segment-level masks across the cohort. A technical validation is included, in which the nnU-Net framework is trained and evaluated on both the original ASOCA annotations and the MACS-18 re-annotations, with volumetric and topological metrics reported globally and across primary, secondary and tertiary segments. The dataset supports development of automated tools for coronary reconstruction, segment-level stenosis localization, and hemodynamic assessment.",
+        "comment": "Under review pre-print",
+        "abs": "https://arxiv.org/abs/2612.50256",
+        "pdf": "https://arxiv.org/pdf/2612.50256",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50404",
+      "title": "SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.50404",
+        "title": "SFI-YOLO: Shallow Feature Injection for Detecting Closely Spaced Objects in Remote Sensing Imagery",
+        "authors": [
+          "Muyang Li"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Detecting closely spaced objects in remote sensing images requires resolving the narrow gaps between adjacent instances. Adding a detection head at stride 4 typically changes both the spatial detail available to the detector and the density of its prediction grid, obscuring the contribution of each. We propose SFI-YOLO, a detector based on YOLOv10n that allows the original heads to use shallow features independently of the additional head. Shallow feature injection (SFI) fuses backbone and neck features at stride 4 and returns the result to the neck at stride 8 through a residual connection. A high-resolution detection layer (HRDL) predicts directly from the same fused map before downsampling. On VisDrone test-dev, SFI alone improves mean average precision (mAP50:95) by 1.05 percentage points, and HRDL adds 0.66 points. Relative to YOLOv10n, SFI-YOLO gains 4.42 points on RS-STOD validation and 1.71 points on VisDrone test-dev, with larger gains for neighboring objects than for isolated ones on both datasets.",
+        "comment": "5 pages, 2 figures, 3 tables",
+        "abs": "https://arxiv.org/abs/2612.50404",
+        "pdf": "https://arxiv.org/pdf/2612.50404",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50407",
+      "title": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Tumor",
+      "paper": {
+        "id": "2612.50407",
+        "title": "Beyond Dataset Boundaries: Attention-Guided Brain Tumor Analysis with Nature-Inspired Fuzzy Optimization and Anatomical Feature Fusion",
+        "authors": [
+          "Pranshu Jena",
+          "Umesh C. Pati",
+          "Pankaj Kumar Sa"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "The two-stage segmentation and classification frameworks often yield crisp-boundary predictions that limit the ability of CNNs to address inter-class similarity and intra-class variability, as well as morphological feature-based tumor-class overlap, in brain tumor MRI. This remains susceptible to majority-class bias and dataset-specific overfitting, which collectively undermine its generalizability in clinically heterogeneous scenarios. To address this gap, our work proposes a morphologically fused Hand-Crafted (HC) deep feature classification task using a rule-based Fuzzy Classification Layer (FCL) and a nature-inspired Adam Leopard Hunting Optimization (ALHO) mechanism. An attentive segmentation-guided tumor RoI expansion strategy facilitates this framework, which is trained, evaluated, and tested, emphasizing cross-dataset-based generalization performance to overcome the poor generalizability of traditional two-stage frameworks, which lead to high failure rates. The proposed two-stage framework achieves an overall accuracy of 97.82%, improving on the baseline model by 2.33%. The inclusion of the HC block reduces the number of misclassified samples by 14, 59, and 10 on Figshare (Whole MRI), Sartaj, and Figshare (Segmented), respectively, compared to traditional deep feature extraction. These results demonstrate the feasibility of the two-stage framework for effectively addressing inter-class and intra-class issue, as well as bias towards the majority class.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.50407",
+        "pdf": "https://arxiv.org/pdf/2612.50407",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50501",
+      "title": "Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "title",
+      "matched_text": "Radiologist",
+      "paper": {
+        "id": "2612.50501",
+        "title": "Reading CT Like a Radiologist: Agentic Discovery of Interpretable CT Findings",
+        "authors": [
+          "Shaohui Zhang",
+          "Pedro R. A. S. Bassi",
+          "Wenxuan Li",
+          "Xiaoxi Chen",
+          "Xinze Zhou",
+          "Chuntung Zhuang",
+          "Kang Wang",
+          "Yang Yang",
+          "Jiancheng Yang",
+          "Yaoyao Liu",
+          "Yingying Li",
+          "Jing Huang",
+          "Zongwei Zhou"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Abdominal CT diagnosis rests on visual signs that radiologists judge by eye and describe in words, such as a dilated duct or a nodular liver surface. These words are not measurements: an uncertain sign can only be called \"suspicious\", and a report states only what its writer chose to name. We ask whether guidelines, literature, and reports can inspire quantitative imaging features that clinicians can check. Deep networks output only a label or a report, and radiomics uses one generic feature table fixed before the task. We propose SignQUEST: LLM agents in separate roles write task-specific formulas over the 3D scan and its automatically generated masks. They quantify described signs, vary or combine them, or propose signs that no description states, and every formula is verified. On 13 pancreatic and liver tasks (UCSF, Merlin, CancerVerse), SignQUEST keeps 171 distinct measurements: 49 rediscover known findings, 118 express known findings with new formulas, and 4 describe 3 new findings. Added to radiomics, they raise the mean AUC by 2.5 internally and 3.1 and 1.8 externally, and added to deep-network features, by 3.5, 4.6, and 5.7. Compared with the findings in radiology reports, the formulas measure 88% (liver) and 59% (pancreas) of the findings reports state, averaged over three datasets, and 56 capture something no report states. Adding them to the findings written in reports improves disease classification by 8.0 AUC points on average. Interactive demo can be found at this https URL",
+        "comment": "62 pages",
+        "abs": "https://arxiv.org/abs/2612.50501",
+        "pdf": "https://arxiv.org/pdf/2612.50501",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50793",
+      "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Remote Sensing",
+      "paper": {
+        "id": "2612.50793",
+        "title": "FRAC: Global-Local Evidence Fusion With Relation-Aware Signed Residual Correction for Low-Altitude Referring Remote Sensing Image Segmentation",
+        "authors": [
+          "Huaiyuan Peng",
+          "Bimei Wang",
+          "Jingwen Zhao",
+          "Wenjun Ma"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.AI"
+        ],
+        "summary": "Referring remote sensing image segmentation in low-altitude drone imagery requires both scene-level disambiguation and fine boundary delineation under small targets, oblique viewpoints, and cluttered backgrounds. Whole-image inference preserves global context but blurs small-target contours; crop-based inference sharpens local structure yet risks contextual drift. However, even spatially adaptive global-local fusion remains a pointwise convex combination and cannot correct shared errors, where all predictions fall on the wrong side of the decision threshold. We propose Fusion with Relation-Aware Correction (FRAC), a two-stage framework that decouples global-local evidence integration from residual error correction, adding only 1.37M parameters to a frozen foundation model. First, to reconcile the context-resolution trade-off, an adaptive evidence fusion stage reuses cropped visual features within a prediction-guided region of interest to generate three semantically conditioned mask hypotheses, which are fused with the whole-image prediction via pixel-wise weighting and multi-level acceptance gating to build a reliable fusion anchor. Second, to repair shared errors beyond the convex hull, a relation-aware signed residual correction stage encodes anchor-relative deviations together with directional and absolute inter-candidate conflicts, predicting gated signed logit-space updates for bidirectional foreground recovery and false-positive suppression. On DRSeg and RIS-LAD, FRAC achieves state-of-the-art results, reaching 79.82% generalized and 76.88% cumulative intersection-over-union (IoU) on DRSeg, and 55.04% mean and 58.41% overall IoU on RIS-LAD. Compared with matched global baselines, FRAC improves instance-level IoU by 2.10% and 2.49%, and raises precision at an IoU threshold of 0.9 by 7.26% and 10.72%, respectively. Code is available at this https URL.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.50793",
+        "pdf": "https://arxiv.org/pdf/2612.50793",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50882",
+      "title": "Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery",
+      "exclude": true,
+      "reason": "remote_sensing",
+      "label": "遥感与地球观测",
+      "field": "title",
+      "matched_text": "Land-Cover",
+      "paper": {
+        "id": "2612.50882",
+        "title": "Long-Tailed Land-Cover Segmentation in Single-Polarization SAR Imagery",
+        "authors": [
+          "Ali Caglayan",
+          "Nevrez Imamoglu",
+          "Hirokatsu Kataoka",
+          "Toru Kouyama",
+          "Begum Demir"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Synthetic aperture radar (SAR) imagery supports land-cover mapping where clouds limit optical observations, but rare categories may still occupy only a small number of labeled pixels even in training patches that contain them. We propose a framework for nine-class segmentation of ALOS-2/PALSAR-2 HH imagery over Japan to examine how patch selection and the training objective affect rare-category recognition. We systematically evaluate a SAR foundation model for the downstream task of long-tailed land-cover segmentation across head, medium, and tail categories. Our framework incorporates high-resolution features from an encoder pretrained with SAR-W-MixMAE into a multiscale decoder that alternates convolutional refinement with stepwise upsampling. During fine-tuning, we use class frequencies among labeled training pixels to adjust the logits in the cross-entropy term while retaining Dice loss. With training-set size and loss weights held fixed, our proposed category-aware sampling improves the mean test intersection over union (IoU) of the three tail classes by 5.81 percentage points over uniform sampling. Under the same category-aware sampling protocol, the final model consistently improves on the baseline, achieving an overall mean test IoU of 50.74\\% on the Japan-wide ALOS-2 LULC benchmark. Diagnostic analyses reveal persistent class-specific confusion, poor coverage of small annotated regions, and only modest gains from threshold adjustment. Our findings highlight the importance of training-sample selection and class-prior-aware optimization for rare-category recognition while identifying the recovery of small regions, particularly those associated with man-made structures, as a continuing challenge.",
+        "comment": "18 pages, 8 figures, 7 tables",
+        "abs": "https://arxiv.org/abs/2612.50882",
+        "pdf": "https://arxiv.org/pdf/2612.50882",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.50884",
+      "title": "Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "medical",
+      "paper": {
+        "id": "2612.50884",
+        "title": "Towards Explainable and Generative AI for Fetal Ultrasound Image Analysis",
+        "authors": [
+          "Paraskevas Pegios"
+        ],
+        "categories": [
+          "cs.CV"
+        ],
+        "summary": "Artificial intelligence (AI) has transformed medical imaging and is becoming the standard for fetal ultrasound image preprocessing and analysis. However, responsible clinical deployment remains challenging due to concerns about transparency, bias, and robustness. This thesis adopts a human-centered perspective on explainable AI as a practical toolkit that can help people understand the strengths and limitations of AI models and datasets, supporting the responsible deployment of robust and fair AI systems. Motivated by the power of counterfactual explanations that explore realistic ``what-if'' scenarios and bridge explainable and generative AI, we focus on developing novel methods for counterfactual generation that serve both model-centric and data-centric analysis to understand model decisions and reveal biases in the data. Building on this perspective, we leverage modern generative diffusion models to build practical tools for unsupervised fetal brain anomaly detection and counterfactual generation in fetal image quality assessment, enabling downstream applications such as diagnosis of rare fetal brain cases and personalised training for novice sonographers. In addition, we advance the state-of-the-art in predicting spontaneous preterm deliveries from transvaginal ultrasound while enhancing explainability through actionable, clinician-oriented AI feedback. We hope our contributions outline a practical path toward establishing explainable and generative AI in fetal ultrasound image analysis and prenatal care.",
+        "comment": "PhD thesis, Technical University of Denmark (DTU), Department of Applied Mathematics and Computer Science. This version includes the core contributions alongside the abstracts for the individual papers. Full version available via the DTU Research Database",
+        "abs": "https://arxiv.org/abs/2612.50884",
+        "pdf": "https://arxiv.org/pdf/2612.50884",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    },
+    {
+      "id": "2612.51005",
+      "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+      "exclude": true,
+      "reason": "medical_biological",
+      "label": "医学影像与生物应用",
+      "field": "abstract_intro",
+      "matched_text": "pathology",
+      "paper": {
+        "id": "2612.51005",
+        "title": "DeepSeg Human-Curated PDAC (DHCP): A Human-Curated Benchmark Dataset for Image Segmentation Tasks",
+        "authors": [
+          "Xin Xing",
+          "William Gasper",
+          "Zhikai Chi",
+          "Megan B. Wachsmann",
+          "Matteo Ligorio",
+          "Dario Ghersi"
+        ],
+        "categories": [
+          "cs.CV",
+          "cs.LG"
+        ],
+        "summary": "Digital pathology has the potential to transform clinical practice by enabling quantitative, reproducible characterization of tissue architecture from hematoxylin and eosin (H&E) stained whole-slide images (WSIs). However, progress in semantic segmentation -- a key step for many downstream analyses -- has been limited by the scarcity of large, densely annotated, and expertly curated datasets. This limitation is particularly acute in pancreatic ductal adenocarcinoma (PDAC), a highly lethal cancer type where accurate characterization of tumor architecture is critical for understanding disease progression and informing clinical workflows and decision-making. We introduce DeepSeg Human-Curated PDAC (DHCP), the first large-scale, multi-class, expert-curated segmentation dataset for PDAC histology. DHCP comprises 223 WSIs from 168 patients, drawn from the publicly available CPTAC-PDA cohort and a neoadjuvant-treated cohort, and is released as 75,519 non-overlapping 1024x1024 tiles with pixel-level labels for tumor, artery, vessel, nerve, and additional tissue classes, totaling 144,474 annotated structures. To enable exhaustive annotation at WSI scale, we developed a human-in-the-loop pipeline that combines automated segmentation with expert-guided refinement. Using DHCP, we benchmark a representative set of segmentation models, including U-Net, DeepLabV3+, SegFormer, and SwinUNet, as well as two foundation models: the medical foundation model MedSAM2, evaluated under both prompt-free and point-prompt settings, and the pathology-specific foundation model PathSegmentor. Upon publication, we will release the dataset, patient-level splits, baseline models, and evaluation code to support research in WSI segmentation and advance computational pathology.",
+        "comment": null,
+        "abs": "https://arxiv.org/abs/2612.51005",
+        "pdf": "https://arxiv.org/pdf/2612.51005",
+        "listing_date": "2027-01-01",
+        "listing_type": "new"
+      }
+    }
+  ]
+}
